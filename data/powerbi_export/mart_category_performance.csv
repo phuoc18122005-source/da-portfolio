@@ -1,0 +1,7 @@
+product_category,orders,units_sold,revenue,revenue_share_pct,return_rate_pct,avg_unit_price
+Home,1713,3696,872647.68,17.2,5.08,250.3
+Electronics,1694,3586,866727.83,17.09,5.08,255.77
+Beauty,1682,3617,844569.71,16.65,5.29,247.65
+Toys,1666,3552,841902.04,16.6,4.8,250.09
+Books,1625,3404,824962.78,16.26,4.74,255.34
+Clothing,1620,3392,821939.21,16.2,5.12,256.39

@@ -1,0 +1,16 @@
+device_type,payment_method,orders,revenue,return_rate_pct
+Desktop,Apple Pay,720,371554.1,5.0
+Tablet,Google Pay,655,351731.9,6.72
+Tablet,Debit Card,701,350531.28,5.28
+Desktop,Google Pay,674,350151.96,6.08
+Mobile,PayPal,669,349200.65,3.74
+Desktop,Credit Card,669,341315.47,5.53
+Mobile,Credit Card,648,338109.27,3.55
+Desktop,PayPal,663,336418.14,4.07
+Mobile,Google Pay,657,335440.38,5.18
+Desktop,Debit Card,657,333323.97,4.26
+Tablet,Apple Pay,688,330823.92,4.94
+Mobile,Debit Card,644,326536.72,5.43
+Mobile,Apple Pay,660,319456.44,5.15
+Tablet,Credit Card,650,319244.18,5.08
+Tablet,PayPal,645,318910.87,5.27

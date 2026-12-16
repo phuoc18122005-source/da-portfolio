@@ -1,0 +1,2682 @@
+customer_key,primary_channel,primary_device,recency_days,frequency,monetary,r_score,f_score,m_score,rfm_code,rfm_segment
+2630,Organic,Mobile,158,1,6.29,2,1,1,211,Hibernating / Lost
+2558,Social,Tablet,249,1,11.31,1,1,1,111,Hibernating / Lost
+1918,Email,Mobile,209,1,12.13,1,1,1,111,Hibernating / Lost
+2059,Paid Search,Tablet,115,1,12.35,2,1,1,211,Hibernating / Lost
+2409,Paid Search,Tablet,345,1,13.06,1,1,1,111,Hibernating / Lost
+2011,Email,Mobile,67,1,15.33,3,1,1,311,Hibernating / Lost
+1874,Organic,Mobile,245,1,16.02,1,1,1,111,Hibernating / Lost
+1466,Paid Search,Mobile,127,1,18.63,2,1,1,211,Hibernating / Lost
+2369,Organic,Desktop,334,1,19.74,1,1,1,111,Hibernating / Lost
+2440,Social,Desktop,101,1,22.12,3,1,1,311,Hibernating / Lost
+2703,Social,Desktop,236,1,23.06,1,1,1,111,Hibernating / Lost
+1965,Email,Mobile,158,1,23.16,2,1,1,211,Hibernating / Lost
+1640,Paid Search,Mobile,186,1,23.49,2,1,1,211,Hibernating / Lost
+1340,Email,Mobile,164,1,23.52,2,1,1,211,Hibernating / Lost
+800,Email,Desktop,360,1,23.84,1,1,1,111,Hibernating / Lost
+1867,Organic,Mobile,212,1,23.97,1,1,1,111,Hibernating / Lost
+1675,Paid Search,Tablet,100,1,24.5,3,1,1,311,Hibernating / Lost
+1631,Paid Search,Desktop,323,1,27.56,1,1,1,111,Hibernating / Lost
+2429,Paid Search,Desktop,128,1,28.8,2,1,1,211,Hibernating / Lost
+1847,Paid Search,Mobile,332,1,28.85,1,1,1,111,Hibernating / Lost
+2499,Email,Tablet,67,1,29.2,3,1,1,311,Hibernating / Lost
+917,Email,Mobile,82,1,30.19,3,1,1,311,Hibernating / Lost
+2373,Paid Search,Desktop,278,1,33.36,1,1,1,111,Hibernating / Lost
+1998,Social,Tablet,202,1,34.36,1,1,1,111,Hibernating / Lost
+409,Social,Tablet,162,1,35.75,2,1,1,211,Hibernating / Lost
+2217,Email,Tablet,149,1,37.99,2,1,1,211,Hibernating / Lost
+1870,Social,Tablet,212,1,38.18,1,1,1,111,Hibernating / Lost
+2808,Organic,Desktop,91,1,38.97,3,1,1,311,Hibernating / Lost
+1288,Organic,Mobile,280,1,41.04,1,1,1,111,Hibernating / Lost
+1360,Organic,Mobile,151,1,41.85,2,1,1,211,Hibernating / Lost
+1272,Social,Tablet,128,1,42.8,2,1,1,211,Hibernating / Lost
+2714,Organic,Tablet,250,2,44.15,1,2,1,121,About to Sleep
+1229,Paid Search,Mobile,87,1,44.55,3,1,1,311,Hibernating / Lost
+2946,Paid Search,Tablet,187,1,44.78,2,1,1,211,Hibernating / Lost
+2994,Social,Desktop,292,1,46.12,1,1,1,111,Hibernating / Lost
+2925,Social,Tablet,363,1,46.68,1,1,1,111,Hibernating / Lost
+2887,Paid Search,Tablet,32,1,47.36,4,1,1,411,Recent Customers
+1958,Organic,Mobile,357,1,48.71,1,1,1,111,Hibernating / Lost
+2162,Email,Tablet,350,1,49.13,1,1,1,111,Hibernating / Lost
+1755,Social,Mobile,251,1,49.66,1,1,1,111,Hibernating / Lost
+2005,Paid Search,Mobile,154,2,50.58,2,2,1,221,Needs Attention
+1852,Social,Mobile,319,1,51.18,1,1,1,111,Hibernating / Lost
+1522,Email,Desktop,149,1,51.67,2,1,1,211,Hibernating / Lost
+2631,Social,Desktop,183,1,52.96,2,1,1,211,Hibernating / Lost
+1923,Social,Mobile,11,1,53.7,5,1,1,511,Recent Customers
+1070,Paid Search,Tablet,16,1,54.82,5,1,1,511,Recent Customers
+1938,Organic,Tablet,362,1,56.32,1,1,1,111,Hibernating / Lost
+1477,Social,Mobile,279,1,57.28,1,1,1,111,Hibernating / Lost
+1907,Social,Desktop,320,1,59.49,1,1,1,111,Hibernating / Lost
+853,Organic,Mobile,147,2,60.82,2,2,1,221,Needs Attention
+1131,Email,Mobile,105,1,63.64,3,1,1,311,Hibernating / Lost
+2999,Social,Tablet,196,1,66.38,1,1,1,111,Hibernating / Lost
+1399,Email,Tablet,267,1,66.56,1,1,1,111,Hibernating / Lost
+1899,Email,Tablet,55,1,67.12,4,1,1,411,Recent Customers
+2576,Email,Mobile,283,1,67.8,1,1,1,111,Hibernating / Lost
+1159,Paid Search,Desktop,81,1,70.57,3,1,1,311,Hibernating / Lost
+1239,Paid Search,Mobile,277,1,70.71,1,1,1,111,Hibernating / Lost
+2826,Email,Mobile,71,1,71.64,3,1,1,311,Hibernating / Lost
+2212,Paid Search,Tablet,316,1,71.91,1,1,1,111,Hibernating / Lost
+2167,Social,Mobile,67,1,73.5,3,1,1,311,Hibernating / Lost
+1088,Email,Tablet,138,2,73.55,2,2,1,221,Needs Attention
+2785,Organic,Tablet,255,2,74.5,1,2,1,121,About to Sleep
+2231,Social,Tablet,256,1,75.69,1,1,1,111,Hibernating / Lost
+2862,Email,Tablet,164,1,76.36,2,1,1,211,Hibernating / Lost
+476,Organic,Tablet,290,1,77.49,1,1,1,111,Hibernating / Lost
+2131,Paid Search,Mobile,308,1,77.51,1,1,1,111,Hibernating / Lost
+1580,Organic,Mobile,155,1,77.96,2,1,1,211,Hibernating / Lost
+1407,Paid Search,Tablet,71,1,78.54,3,1,1,311,Hibernating / Lost
+1501,Organic,Desktop,185,1,80.34,2,1,1,211,Hibernating / Lost
+2234,Organic,Tablet,136,1,86.06,2,1,1,211,Hibernating / Lost
+808,Email,Tablet,341,1,86.91,1,1,1,111,Hibernating / Lost
+925,Social,Desktop,52,1,87.35,4,1,1,411,Recent Customers
+2950,Social,Mobile,183,1,88.11,2,1,1,211,Hibernating / Lost
+1536,Email,Mobile,291,1,89.52,1,1,1,111,Hibernating / Lost
+1992,Email,Tablet,328,1,91.14,1,1,1,111,Hibernating / Lost
+698,Email,Tablet,320,1,92.84,1,1,1,111,Hibernating / Lost
+674,Organic,Tablet,255,1,93.75,1,1,1,111,Hibernating / Lost
+2347,Email,Desktop,162,1,96.96,2,1,1,211,Hibernating / Lost
+1766,Email,Tablet,86,1,97.26,3,1,1,311,Hibernating / Lost
+2014,Paid Search,Desktop,300,1,97.6,1,1,1,111,Hibernating / Lost
+2054,Paid Search,Tablet,238,1,98.82,1,1,1,111,Hibernating / Lost
+475,Social,Tablet,188,1,100.71,2,1,1,211,Hibernating / Lost
+2720,Organic,Desktop,21,1,102.66,5,1,1,511,Recent Customers
+2913,Social,Tablet,258,1,103.3,1,1,1,111,Hibernating / Lost
+529,Organic,Tablet,348,1,103.31,1,1,1,111,Hibernating / Lost
+2847,Social,Mobile,288,1,103.68,1,1,1,111,Hibernating / Lost
+1491,Paid Search,Mobile,198,2,107.13,1,2,1,121,About to Sleep
+1661,Organic,Tablet,262,1,107.42,1,1,1,111,Hibernating / Lost
+2508,Email,Tablet,146,1,107.44,2,1,1,211,Hibernating / Lost
+1236,Organic,Mobile,40,1,108.18,4,1,1,411,Recent Customers
+1510,Organic,Mobile,190,1,108.81,1,1,1,111,Hibernating / Lost
+2818,Email,Tablet,282,1,110.92,1,1,1,111,Hibernating / Lost
+2242,Organic,Mobile,252,1,112.71,1,1,1,111,Hibernating / Lost
+1248,Email,Tablet,319,1,113.89,1,1,1,111,Hibernating / Lost
+1264,Paid Search,Desktop,335,1,114.75,1,1,1,111,Hibernating / Lost
+1895,Paid Search,Tablet,153,1,114.91,2,1,1,211,Hibernating / Lost
+2484,Paid Search,Tablet,241,1,115.32,1,1,1,111,Hibernating / Lost
+2987,Paid Search,Tablet,204,1,116.82,1,1,1,111,Hibernating / Lost
+2313,Organic,Desktop,78,1,117.56,3,1,1,311,Hibernating / Lost
+1858,Email,Tablet,103,2,118.78,3,2,1,321,Needs Attention
+2411,Social,Tablet,191,1,119.07,1,1,1,111,Hibernating / Lost
+2255,Organic,Desktop,185,1,119.75,2,1,1,211,Hibernating / Lost
+713,Organic,Desktop,272,1,120.6,1,1,1,111,Hibernating / Lost
+1589,Paid Search,Desktop,105,1,122.13,3,1,1,311,Hibernating / Lost
+2156,Social,Desktop,12,1,124.03,5,1,1,511,Recent Customers
+2567,Organic,Tablet,268,1,124.29,1,1,1,111,Hibernating / Lost
+2453,Paid Search,Tablet,234,1,125.34,1,1,1,111,Hibernating / Lost
+1883,Social,Desktop,16,1,125.42,5,1,1,511,Recent Customers
+1076,Paid Search,Tablet,105,1,125.91,3,1,1,311,Hibernating / Lost
+1405,Organic,Desktop,91,2,126.38,3,2,1,321,Needs Attention
+2747,Email,Desktop,361,1,126.51,1,1,1,111,Hibernating / Lost
+749,Social,Mobile,257,1,127.56,1,1,1,111,Hibernating / Lost
+1643,Social,Tablet,224,1,129.52,1,1,1,111,Hibernating / Lost
+1741,Social,Tablet,150,1,130.61,2,1,1,211,Hibernating / Lost
+1812,Organic,Desktop,259,1,131.83,1,1,1,111,Hibernating / Lost
+985,Paid Search,Tablet,167,1,133.61,2,1,1,211,Hibernating / Lost
+732,Social,Desktop,6,1,135.64,5,1,1,511,Recent Customers
+2150,Paid Search,Desktop,321,1,135.72,1,1,1,111,Hibernating / Lost
+1349,Paid Search,Tablet,22,1,136.08,5,1,1,511,Recent Customers
+1855,Social,Tablet,181,2,136.16,2,2,1,221,Needs Attention
+1182,Email,Desktop,90,1,140.88,3,1,1,311,Hibernating / Lost
+2046,Email,Desktop,83,1,140.92,3,1,1,311,Hibernating / Lost
+1917,Email,Tablet,227,1,142.34,1,1,1,111,Hibernating / Lost
+799,Social,Mobile,234,2,144.56,1,2,1,121,About to Sleep
+2641,Email,Desktop,158,1,144.66,2,1,1,211,Hibernating / Lost
+932,Paid Search,Tablet,209,1,144.9,1,1,1,111,Hibernating / Lost
+2452,Paid Search,Desktop,241,1,145.49,1,1,1,111,Hibernating / Lost
+2813,Social,Tablet,38,2,145.78,4,2,1,421,Potential Loyalists
+2814,Paid Search,Tablet,193,1,146.51,1,1,1,111,Hibernating / Lost
+1364,Social,Mobile,364,1,146.7,1,1,1,111,Hibernating / Lost
+2389,Social,Tablet,154,2,147.14,2,2,1,221,Needs Attention
+2311,Organic,Mobile,9,3,147.82,5,3,1,531,Potential Loyalists
+2492,Social,Desktop,103,1,149.93,3,1,1,311,Hibernating / Lost
+1127,Social,Desktop,114,1,150.4,2,1,1,211,Hibernating / Lost
+1298,Social,Tablet,347,1,152.4,1,1,1,111,Hibernating / Lost
+1862,Social,Mobile,228,1,155.14,1,1,1,111,Hibernating / Lost
+1701,Social,Mobile,297,1,157.34,1,1,1,111,Hibernating / Lost
+414,Paid Search,Tablet,361,1,158.44,1,1,1,111,Hibernating / Lost
+1383,Email,Tablet,203,1,160.09,1,1,1,111,Hibernating / Lost
+1461,Social,Tablet,102,1,166.75,3,1,1,311,Hibernating / Lost
+2851,Social,Desktop,138,2,166.76,2,2,1,221,Needs Attention
+2712,Email,Mobile,145,2,168.96,2,2,1,221,Needs Attention
+2261,Social,Tablet,260,1,169.41,1,1,1,111,Hibernating / Lost
+2250,Organic,Tablet,306,1,170.0,1,1,1,111,Hibernating / Lost
+2623,Social,Tablet,28,1,170.12,4,1,1,411,Recent Customers
+2246,Paid Search,Tablet,133,1,171.39,2,1,1,211,Hibernating / Lost
+2006,Social,Desktop,325,1,172.28,1,1,1,111,Hibernating / Lost
+990,Paid Search,Mobile,55,1,172.3,4,1,1,411,Recent Customers
+2092,Organic,Tablet,237,1,174.48,1,1,1,111,Hibernating / Lost
+1082,Organic,Desktop,49,2,174.62,4,2,1,421,Potential Loyalists
+579,Email,Mobile,101,2,175.55,3,2,1,321,Needs Attention
+2841,Email,Tablet,342,1,176.7,1,1,1,111,Hibernating / Lost
+2479,Social,Desktop,217,2,177.42,1,2,1,121,About to Sleep
+2164,Social,Desktop,244,1,177.84,1,1,1,111,Hibernating / Lost
+2509,Social,Tablet,45,1,177.9,4,1,1,411,Recent Customers
+1406,Email,Tablet,100,2,178.65,3,2,1,321,Needs Attention
+1742,Paid Search,Tablet,277,1,178.68,1,1,1,111,Hibernating / Lost
+2136,Email,Tablet,91,1,179.84,3,1,1,311,Hibernating / Lost
+965,Organic,Mobile,129,1,180.31,2,1,1,211,Hibernating / Lost
+2533,Social,Tablet,345,1,182.12,1,1,1,111,Hibernating / Lost
+2695,Email,Mobile,194,2,182.44,1,2,1,121,About to Sleep
+1257,Organic,Desktop,23,1,182.79,5,1,1,511,Recent Customers
+478,Email,Tablet,76,3,183.0,3,3,1,331,Needs Attention
+1956,Organic,Mobile,351,1,183.24,1,1,1,111,Hibernating / Lost
+2812,Social,Desktop,83,1,183.25,3,1,1,311,Hibernating / Lost
+1641,Organic,Tablet,218,1,187.02,1,1,1,111,Hibernating / Lost
+2307,Organic,Tablet,270,1,191.27,1,1,1,111,Hibernating / Lost
+1554,Social,Tablet,331,1,192.94,1,1,1,111,Hibernating / Lost
+2978,Email,Desktop,358,1,195.91,1,1,1,111,Hibernating / Lost
+2546,Social,Tablet,138,1,196.53,2,1,1,211,Hibernating / Lost
+2602,Paid Search,Tablet,63,1,197.54,3,1,1,311,Hibernating / Lost
+1245,Email,Tablet,32,1,199.49,4,1,1,411,Recent Customers
+1875,Email,Tablet,318,1,201.66,1,1,1,111,Hibernating / Lost
+1442,Paid Search,Tablet,157,1,203.09,2,1,1,211,Hibernating / Lost
+1868,Paid Search,Mobile,215,1,203.19,1,1,1,111,Hibernating / Lost
+467,Organic,Mobile,56,1,203.23,4,1,1,411,Recent Customers
+2060,Email,Desktop,193,1,205.42,1,1,1,111,Hibernating / Lost
+1525,Organic,Tablet,105,2,205.75,3,2,1,321,Needs Attention
+2387,Social,Tablet,171,1,205.89,2,1,1,211,Hibernating / Lost
+1716,Paid Search,Desktop,8,2,208.32,5,2,1,521,Potential Loyalists
+2507,Email,Tablet,163,1,211.2,2,1,1,211,Hibernating / Lost
+1866,Paid Search,Mobile,295,1,211.76,1,1,1,111,Hibernating / Lost
+1084,Paid Search,Tablet,89,1,213.02,3,1,1,311,Hibernating / Lost
+1550,Social,Mobile,262,1,214.7,1,1,1,111,Hibernating / Lost
+2580,Organic,Mobile,84,1,216.22,3,1,1,311,Hibernating / Lost
+2454,Email,Desktop,24,1,216.41,5,1,1,511,Recent Customers
+2633,Social,Desktop,121,1,217.78,2,1,1,211,Hibernating / Lost
+1048,Paid Search,Tablet,290,2,219.43,1,2,1,121,About to Sleep
+2628,Email,Tablet,159,2,220.16,2,2,1,221,Needs Attention
+2112,Organic,Desktop,323,1,221.14,1,1,1,111,Hibernating / Lost
+2828,Organic,Mobile,71,3,221.41,3,3,1,331,Needs Attention
+2563,Email,Mobile,303,1,221.7,1,1,1,111,Hibernating / Lost
+1656,Organic,Tablet,6,2,222.59,5,2,1,521,Potential Loyalists
+1683,Paid Search,Desktop,347,1,224.46,1,1,1,111,Hibernating / Lost
+2980,Email,Tablet,79,1,225.36,3,1,1,311,Hibernating / Lost
+2363,Social,Mobile,252,1,225.59,1,1,1,111,Hibernating / Lost
+1943,Email,Tablet,331,1,226.53,1,1,1,111,Hibernating / Lost
+2292,Social,Tablet,35,1,229.24,4,1,1,411,Recent Customers
+2737,Paid Search,Tablet,299,1,230.09,1,1,1,111,Hibernating / Lost
+2531,Organic,Desktop,167,1,230.78,2,1,1,211,Hibernating / Lost
+962,Social,Tablet,144,1,231.08,2,1,1,211,Hibernating / Lost
+2125,Paid Search,Tablet,265,1,231.44,1,1,1,111,Hibernating / Lost
+2689,Email,Desktop,275,1,232.0,1,1,1,111,Hibernating / Lost
+2372,Paid Search,Tablet,142,1,232.07,2,1,1,211,Hibernating / Lost
+1008,Paid Search,Desktop,196,1,232.18,1,1,1,111,Hibernating / Lost
+1714,Email,Tablet,130,1,232.26,2,1,1,211,Hibernating / Lost
+512,Organic,Desktop,294,1,232.61,1,1,1,111,Hibernating / Lost
+1680,Organic,Desktop,333,1,233.34,1,1,1,111,Hibernating / Lost
+1212,Organic,Tablet,295,1,235.3,1,1,1,111,Hibernating / Lost
+2332,Social,Mobile,266,1,236.0,1,1,1,111,Hibernating / Lost
+1764,Paid Search,Tablet,200,1,237.71,1,1,1,111,Hibernating / Lost
+1668,Social,Mobile,36,2,238.01,4,2,1,421,Potential Loyalists
+1210,Social,Tablet,64,1,238.04,3,1,1,311,Hibernating / Lost
+2646,Email,Mobile,59,2,238.57,3,2,1,321,Needs Attention
+2993,Social,Tablet,96,2,238.87,3,2,1,321,Needs Attention
+2209,Organic,Tablet,160,2,239.74,2,2,1,221,Needs Attention
+1639,Paid Search,Tablet,94,2,239.74,3,2,1,321,Needs Attention
+2380,Organic,Desktop,12,1,240.42,5,1,1,511,Recent Customers
+2843,Paid Search,Desktop,276,1,240.5,1,1,1,111,Hibernating / Lost
+2956,Social,Desktop,323,1,241.35,1,1,1,111,Hibernating / Lost
+2194,Organic,Tablet,115,2,241.79,2,2,1,221,Needs Attention
+1949,Organic,Desktop,187,1,241.98,2,1,1,211,Hibernating / Lost
+2788,Social,Desktop,157,1,242.28,2,1,1,211,Hibernating / Lost
+2984,Email,Tablet,145,1,242.66,2,1,1,211,Hibernating / Lost
+1520,Paid Search,Desktop,45,1,243.04,4,1,1,411,Recent Customers
+1610,Paid Search,Mobile,86,1,243.26,3,1,1,311,Hibernating / Lost
+1556,Organic,Desktop,53,1,244.5,4,1,1,411,Recent Customers
+2589,Social,Desktop,19,1,245.42,5,1,1,511,Recent Customers
+1303,Paid Search,Desktop,148,2,246.42,2,2,1,221,Needs Attention
+2010,Paid Search,Mobile,50,1,247.44,4,1,1,411,Recent Customers
+2884,Email,Mobile,54,1,247.93,4,1,1,411,Recent Customers
+2039,Email,Mobile,53,1,249.69,4,1,1,411,Recent Customers
+2971,Organic,Mobile,346,1,249.85,1,1,1,111,Hibernating / Lost
+1361,Social,Tablet,269,1,251.33,1,1,1,111,Hibernating / Lost
+2943,Paid Search,Tablet,156,1,251.36,2,1,1,211,Hibernating / Lost
+2230,Organic,Tablet,71,1,251.53,3,1,1,311,Hibernating / Lost
+2233,Email,Tablet,147,2,251.73,2,2,1,221,Needs Attention
+2811,Paid Search,Tablet,106,1,251.92,2,1,1,211,Hibernating / Lost
+837,Social,Tablet,112,2,252.27,2,2,1,221,Needs Attention
+1951,Email,Tablet,9,1,253.04,5,1,1,511,Recent Customers
+2550,Social,Mobile,268,1,254.42,1,1,1,111,Hibernating / Lost
+2745,Paid Search,Desktop,105,1,254.49,3,1,1,311,Hibernating / Lost
+1099,Email,Desktop,107,1,254.86,2,1,1,211,Hibernating / Lost
+1911,Email,Mobile,249,3,257.99,1,3,1,131,About to Sleep
+1485,Social,Desktop,205,2,258.25,1,2,1,121,About to Sleep
+1202,Email,Desktop,303,1,259.59,1,1,1,111,Hibernating / Lost
+701,Paid Search,Desktop,139,1,259.74,2,1,1,211,Hibernating / Lost
+1779,Social,Mobile,251,1,260.48,1,1,1,111,Hibernating / Lost
+1412,Email,Mobile,55,1,263.32,4,1,1,411,Recent Customers
+1571,Email,Mobile,21,2,267.52,5,2,1,521,Potential Loyalists
+546,Organic,Desktop,273,2,268.57,1,2,1,121,About to Sleep
+2910,Social,Desktop,272,1,268.6,1,1,1,111,Hibernating / Lost
+2664,Social,Tablet,310,1,269.01,1,1,1,111,Hibernating / Lost
+1767,Email,Desktop,267,1,269.68,1,1,1,111,Hibernating / Lost
+1296,Social,Mobile,215,1,269.95,1,1,1,111,Hibernating / Lost
+2538,Organic,Mobile,259,1,270.87,1,1,1,111,Hibernating / Lost
+2496,Paid Search,Mobile,204,1,270.87,1,1,1,111,Hibernating / Lost
+1775,Paid Search,Desktop,293,1,273.6,1,1,1,111,Hibernating / Lost
+350,Paid Search,Tablet,159,1,273.66,2,1,1,211,Hibernating / Lost
+1403,Social,Desktop,259,1,274.57,1,1,1,111,Hibernating / Lost
+2791,Organic,Mobile,25,1,276.13,4,1,1,411,Recent Customers
+2706,Email,Mobile,254,1,276.24,1,1,1,111,Hibernating / Lost
+2780,Social,Desktop,9,1,277.23,5,1,1,511,Recent Customers
+1813,Email,Desktop,354,1,277.44,1,1,1,111,Hibernating / Lost
+2598,Paid Search,Mobile,67,1,277.48,3,1,1,311,Hibernating / Lost
+1546,Paid Search,Mobile,146,1,277.99,2,1,1,211,Hibernating / Lost
+1889,Email,Desktop,103,1,278.66,3,1,1,311,Hibernating / Lost
+1027,Paid Search,Mobile,78,1,279.12,3,1,1,311,Hibernating / Lost
+828,Organic,Tablet,219,2,280.02,1,2,1,121,About to Sleep
+1533,Email,Mobile,108,3,282.08,2,3,1,231,Needs Attention
+1535,Social,Desktop,87,2,282.56,3,2,1,321,Needs Attention
+2503,Email,Tablet,63,1,282.88,3,1,1,311,Hibernating / Lost
+1490,Social,Mobile,224,1,283.62,1,1,1,111,Hibernating / Lost
+237,Paid Search,Desktop,138,3,285.17,2,3,1,231,Needs Attention
+1476,Organic,Tablet,321,1,285.24,1,1,1,111,Hibernating / Lost
+342,Paid Search,Tablet,187,1,285.4,2,1,1,211,Hibernating / Lost
+1429,Paid Search,Tablet,91,2,285.71,3,2,1,321,Needs Attention
+2755,Organic,Mobile,320,1,286.02,1,1,1,111,Hibernating / Lost
+652,Email,Desktop,59,1,286.52,3,1,1,311,Hibernating / Lost
+1986,Paid Search,Mobile,194,1,287.74,1,1,1,111,Hibernating / Lost
+1500,Social,Mobile,178,1,289.44,2,1,1,211,Hibernating / Lost
+2916,Email,Desktop,253,1,290.08,1,1,1,111,Hibernating / Lost
+572,Organic,Tablet,272,1,290.1,1,1,1,111,Hibernating / Lost
+1638,Paid Search,Desktop,239,1,292.0,1,1,1,111,Hibernating / Lost
+2819,Email,Desktop,252,1,292.84,1,1,1,111,Hibernating / Lost
+1581,Email,Mobile,139,1,295.52,2,1,1,211,Hibernating / Lost
+2344,Organic,Tablet,320,1,296.43,1,1,1,111,Hibernating / Lost
+849,Organic,Desktop,29,3,297.61,4,3,1,431,Potential Loyalists
+2371,Paid Search,Mobile,16,1,298.1,5,1,1,511,Recent Customers
+986,Social,Desktop,321,1,298.38,1,1,1,111,Hibernating / Lost
+919,Email,Mobile,198,2,298.46,1,2,1,121,About to Sleep
+1637,Organic,Desktop,62,1,299.22,3,1,1,311,Hibernating / Lost
+2840,Email,Desktop,185,1,300.25,2,1,1,211,Hibernating / Lost
+1087,Email,Tablet,75,1,300.96,3,1,1,311,Hibernating / Lost
+1555,Social,Desktop,159,1,302.31,2,1,1,211,Hibernating / Lost
+594,Organic,Desktop,228,2,302.32,1,2,1,121,About to Sleep
+2476,Organic,Mobile,342,1,302.6,1,1,1,111,Hibernating / Lost
+1922,Paid Search,Desktop,130,1,302.64,2,1,1,211,Hibernating / Lost
+466,Organic,Tablet,358,1,302.92,1,1,1,111,Hibernating / Lost
+2431,Organic,Desktop,136,1,303.13,2,1,1,211,Hibernating / Lost
+2611,Paid Search,Desktop,16,1,304.45,5,1,1,511,Recent Customers
+1693,Paid Search,Tablet,9,3,304.47,5,3,1,531,Potential Loyalists
+2035,Paid Search,Mobile,313,1,306.28,1,1,1,111,Hibernating / Lost
+1395,Email,Tablet,180,1,309.24,2,1,1,211,Hibernating / Lost
+2413,Social,Tablet,11,3,309.85,5,3,1,531,Potential Loyalists
+1527,Email,Tablet,277,1,310.16,1,1,1,111,Hibernating / Lost
+2402,Organic,Desktop,28,2,310.25,4,2,1,421,Potential Loyalists
+2756,Organic,Tablet,82,1,312.01,3,1,1,311,Hibernating / Lost
+1559,Paid Search,Tablet,295,1,313.02,1,1,1,111,Hibernating / Lost
+2478,Social,Mobile,161,1,316.6,2,1,1,211,Hibernating / Lost
+1301,Social,Desktop,74,1,316.6,3,1,1,311,Hibernating / Lost
+533,Organic,Desktop,232,1,317.13,1,1,1,111,Hibernating / Lost
+2824,Email,Tablet,343,1,317.31,1,1,1,111,Hibernating / Lost
+926,Organic,Mobile,125,2,318.35,2,2,1,221,Needs Attention
+1980,Social,Mobile,61,1,319.41,3,1,1,311,Hibernating / Lost
+1344,Paid Search,Desktop,305,1,319.62,1,1,1,111,Hibernating / Lost
+2062,Email,Tablet,140,1,321.13,2,1,1,211,Hibernating / Lost
+2705,Paid Search,Tablet,196,1,321.2,1,1,1,111,Hibernating / Lost
+2451,Paid Search,Desktop,206,1,321.73,1,1,1,111,Hibernating / Lost
+2772,Paid Search,Desktop,230,1,321.89,1,1,1,111,Hibernating / Lost
+739,Organic,Mobile,297,1,321.92,1,1,1,111,Hibernating / Lost
+1432,Social,Mobile,120,1,322.3,2,1,1,211,Hibernating / Lost
+2497,Social,Desktop,5,2,322.71,5,2,1,521,Potential Loyalists
+2685,Organic,Tablet,348,1,322.8,1,1,1,111,Hibernating / Lost
+2857,Organic,Mobile,217,1,324.16,1,1,1,111,Hibernating / Lost
+2375,Organic,Mobile,146,1,324.6,2,1,1,211,Hibernating / Lost
+1258,Paid Search,Mobile,342,1,324.98,1,1,1,111,Hibernating / Lost
+2905,Email,Mobile,24,2,325.39,5,2,1,521,Potential Loyalists
+1977,Email,Desktop,249,2,325.45,1,2,1,121,About to Sleep
+1620,Paid Search,Desktop,219,1,326.05,1,1,1,111,Hibernating / Lost
+2527,Organic,Mobile,313,1,326.15,1,1,1,111,Hibernating / Lost
+2842,Social,Mobile,5,1,326.26,5,1,1,511,Recent Customers
+2082,Organic,Tablet,340,1,326.52,1,1,1,111,Hibernating / Lost
+1377,Social,Mobile,68,1,326.69,3,1,1,311,Hibernating / Lost
+2238,Organic,Desktop,202,3,326.91,1,3,1,131,About to Sleep
+1231,Social,Tablet,17,2,327.0,5,2,1,521,Potential Loyalists
+1328,Organic,Desktop,341,1,327.88,1,1,1,111,Hibernating / Lost
+1925,Social,Tablet,58,1,328.64,3,1,1,311,Hibernating / Lost
+1503,Organic,Desktop,19,2,328.79,5,2,1,521,Potential Loyalists
+2559,Social,Desktop,102,1,330.48,3,1,1,311,Hibernating / Lost
+2835,Social,Desktop,339,1,331.59,1,1,1,111,Hibernating / Lost
+654,Organic,Desktop,247,1,332.18,1,1,1,111,Hibernating / Lost
+1195,Social,Desktop,36,1,332.35,4,1,1,411,Recent Customers
+2606,Social,Mobile,78,2,332.74,3,2,1,321,Needs Attention
+1496,Organic,Desktop,69,2,333.06,3,2,1,321,Needs Attention
+1153,Organic,Tablet,248,2,333.14,1,2,1,121,About to Sleep
+2652,Email,Tablet,176,1,333.9,2,1,1,211,Hibernating / Lost
+2206,Organic,Desktop,105,2,334.02,3,2,1,321,Needs Attention
+2040,Paid Search,Mobile,40,2,334.14,4,2,1,421,Potential Loyalists
+2588,Email,Tablet,40,1,334.62,4,1,1,411,Recent Customers
+1274,Paid Search,Tablet,330,1,334.83,1,1,1,111,Hibernating / Lost
+2378,Organic,Desktop,311,2,335.5,1,2,1,121,About to Sleep
+2076,Social,Desktop,233,1,335.78,1,1,1,111,Hibernating / Lost
+2776,Social,Tablet,71,2,339.14,3,2,1,321,Needs Attention
+1873,Email,Desktop,314,1,340.74,1,1,1,111,Hibernating / Lost
+1578,Email,Tablet,38,2,341.36,4,2,1,421,Potential Loyalists
+884,Paid Search,Mobile,157,1,341.57,2,1,1,211,Hibernating / Lost
+2879,Paid Search,Tablet,21,1,342.18,5,1,1,511,Recent Customers
+1582,Paid Search,Mobile,280,1,342.6,1,1,1,111,Hibernating / Lost
+1783,Organic,Desktop,40,2,343.64,4,2,1,421,Potential Loyalists
+2448,Email,Mobile,26,1,345.2,4,1,1,411,Recent Customers
+1228,Organic,Desktop,153,3,346.27,2,3,1,231,Needs Attention
+2124,Email,Mobile,167,1,347.07,2,1,1,211,Hibernating / Lost
+530,Paid Search,Desktop,22,2,352.52,5,2,1,521,Potential Loyalists
+1514,Organic,Tablet,131,3,353.09,2,3,1,231,Needs Attention
+2420,Social,Tablet,94,1,353.97,3,1,1,311,Hibernating / Lost
+2085,Email,Mobile,29,1,356.5,4,1,1,411,Recent Customers
+689,Paid Search,Desktop,106,2,356.51,2,2,1,221,Needs Attention
+1207,Social,Tablet,91,2,357.32,3,2,1,321,Needs Attention
+334,Paid Search,Mobile,56,2,357.61,4,2,1,421,Potential Loyalists
+2195,Organic,Desktop,24,1,357.8,5,1,1,511,Recent Customers
+2823,Email,Mobile,227,1,361.71,1,1,1,111,Hibernating / Lost
+736,Paid Search,Mobile,18,2,362.68,5,2,1,521,Potential Loyalists
+1792,Paid Search,Mobile,1,2,363.68,5,2,1,521,Potential Loyalists
+2135,Social,Mobile,338,1,363.75,1,1,1,111,Hibernating / Lost
+2587,Social,Tablet,322,1,364.44,1,1,1,111,Hibernating / Lost
+392,Paid Search,Tablet,127,2,365.71,2,2,1,221,Needs Attention
+969,Social,Tablet,311,2,365.83,1,2,1,121,About to Sleep
+2110,Social,Mobile,214,1,366.09,1,1,1,111,Hibernating / Lost
+340,Organic,Mobile,103,1,366.4,3,1,1,311,Hibernating / Lost
+2684,Email,Mobile,260,1,368.01,1,1,1,111,Hibernating / Lost
+2872,Social,Mobile,16,1,369.22,5,1,1,511,Recent Customers
+2571,Social,Tablet,122,2,369.42,2,2,1,221,Needs Attention
+1371,Paid Search,Mobile,198,1,369.67,1,1,1,111,Hibernating / Lost
+2875,Email,Mobile,256,1,370.68,1,1,1,111,Hibernating / Lost
+2202,Social,Mobile,216,1,371.86,1,1,1,111,Hibernating / Lost
+2512,Organic,Tablet,61,1,372.48,3,1,1,311,Hibernating / Lost
+2880,Organic,Tablet,139,2,373.16,2,2,1,221,Needs Attention
+1459,Paid Search,Tablet,198,2,373.26,1,2,1,121,About to Sleep
+1796,Paid Search,Desktop,68,2,373.76,3,2,1,321,Needs Attention
+2401,Organic,Mobile,43,1,375.98,4,1,1,411,Recent Customers
+2302,Social,Tablet,271,1,376.88,1,1,1,111,Hibernating / Lost
+2838,Organic,Desktop,81,2,377.7,3,2,1,321,Needs Attention
+1215,Paid Search,Desktop,181,2,377.97,2,2,1,221,Needs Attention
+1856,Social,Tablet,42,2,378.95,4,2,1,421,Potential Loyalists
+1591,Email,Mobile,13,2,379.32,5,2,1,521,Potential Loyalists
+398,Paid Search,Desktop,123,2,379.55,2,2,1,221,Needs Attention
+1336,Email,Tablet,37,2,380.22,4,2,1,421,Potential Loyalists
+1114,Social,Tablet,231,1,380.95,1,1,1,111,Hibernating / Lost
+1548,Organic,Mobile,317,1,381.64,1,1,1,111,Hibernating / Lost
+2308,Organic,Desktop,145,1,382.08,2,1,1,211,Hibernating / Lost
+2240,Social,Mobile,18,2,382.81,5,2,1,521,Potential Loyalists
+370,Email,Mobile,33,2,384.02,4,2,1,421,Potential Loyalists
+2266,Paid Search,Desktop,92,1,384.47,3,1,1,311,Hibernating / Lost
+776,Social,Tablet,57,2,385.26,3,2,1,321,Needs Attention
+2790,Social,Mobile,204,1,385.29,1,1,1,111,Hibernating / Lost
+2749,Email,Mobile,87,1,385.77,3,1,1,311,Hibernating / Lost
+2677,Paid Search,Tablet,147,2,388.32,2,2,1,221,Needs Attention
+907,Email,Mobile,141,1,389.75,2,1,1,211,Hibernating / Lost
+2751,Email,Desktop,306,1,389.76,1,1,1,111,Hibernating / Lost
+282,Social,Mobile,10,2,390.24,5,2,1,521,Potential Loyalists
+2952,Paid Search,Mobile,155,1,390.8,2,1,1,211,Hibernating / Lost
+2608,Social,Mobile,100,1,391.36,3,1,1,311,Hibernating / Lost
+821,Paid Search,Desktop,121,2,392.24,2,2,1,221,Needs Attention
+2219,Organic,Tablet,281,1,392.99,1,1,1,111,Hibernating / Lost
+1991,Organic,Desktop,306,1,393.1,1,1,1,111,Hibernating / Lost
+2944,Paid Search,Mobile,204,1,396.55,1,1,1,111,Hibernating / Lost
+269,Social,Tablet,216,2,396.62,1,2,1,121,About to Sleep
+2441,Paid Search,Mobile,101,1,396.68,3,1,1,311,Hibernating / Lost
+948,Social,Tablet,24,1,398.36,5,1,1,511,Recent Customers
+1552,Organic,Mobile,52,2,400.18,4,2,1,421,Potential Loyalists
+785,Email,Tablet,103,1,400.44,3,1,1,311,Hibernating / Lost
+2501,Social,Desktop,252,1,401.25,1,1,1,111,Hibernating / Lost
+2485,Email,Tablet,104,1,401.4,3,1,1,311,Hibernating / Lost
+1543,Organic,Tablet,8,2,401.55,5,2,1,521,Potential Loyalists
+2889,Paid Search,Tablet,188,2,401.86,2,2,1,221,Needs Attention
+2858,Organic,Desktop,121,2,402.35,2,2,1,221,Needs Attention
+1670,Paid Search,Desktop,19,2,402.54,5,2,1,521,Potential Loyalists
+2698,Email,Desktop,55,2,403.53,4,2,1,421,Potential Loyalists
+901,Organic,Desktop,170,1,404.22,2,1,1,211,Hibernating / Lost
+927,Organic,Tablet,244,1,404.38,1,1,1,111,Hibernating / Lost
+2348,Email,Tablet,116,1,404.87,2,1,1,211,Hibernating / Lost
+1761,Email,Desktop,181,1,405.06,2,1,1,211,Hibernating / Lost
+833,Organic,Desktop,189,1,405.07,2,1,1,211,Hibernating / Lost
+2833,Email,Mobile,360,1,405.57,1,1,1,111,Hibernating / Lost
+1462,Social,Tablet,317,1,405.74,1,1,1,111,Hibernating / Lost
+1478,Organic,Desktop,280,1,406.46,1,1,1,111,Hibernating / Lost
+1470,Organic,Mobile,53,1,406.52,4,1,1,411,Recent Customers
+1456,Social,Mobile,274,1,409.08,1,1,1,111,Hibernating / Lost
+556,Email,Desktop,61,2,410.43,3,2,1,321,Needs Attention
+1504,Social,Desktop,230,2,410.61,1,2,1,121,About to Sleep
+1919,Organic,Desktop,335,1,411.0,1,1,1,111,Hibernating / Lost
+1449,Organic,Desktop,48,2,411.6,4,2,1,421,Potential Loyalists
+2382,Organic,Tablet,10,2,412.98,5,2,1,521,Potential Loyalists
+1765,Email,Desktop,169,2,413.37,2,2,1,221,Needs Attention
+2642,Social,Mobile,42,1,414.54,4,1,1,411,Recent Customers
+603,Email,Desktop,206,1,414.76,1,1,1,111,Hibernating / Lost
+1523,Email,Desktop,314,1,417.2,1,1,1,111,Hibernating / Lost
+2222,Paid Search,Tablet,214,1,418.37,1,1,1,111,Hibernating / Lost
+1393,Organic,Desktop,343,1,418.4,1,1,1,111,Hibernating / Lost
+2185,Email,Tablet,41,1,420.44,4,1,1,411,Recent Customers
+2797,Social,Desktop,37,1,421.24,4,1,1,411,Recent Customers
+2264,Social,Tablet,108,1,421.36,2,1,1,211,Hibernating / Lost
+2229,Organic,Tablet,325,2,421.37,1,2,1,121,About to Sleep
+1601,Social,Desktop,31,1,421.7,4,1,1,411,Recent Customers
+844,Organic,Tablet,141,1,421.81,2,1,1,211,Hibernating / Lost
+2013,Email,Desktop,28,2,422.08,4,2,1,421,Potential Loyalists
+914,Organic,Tablet,29,2,422.68,4,2,1,421,Potential Loyalists
+1455,Paid Search,Mobile,180,1,423.97,2,1,1,211,Hibernating / Lost
+2207,Social,Tablet,99,1,424.1,3,1,1,311,Hibernating / Lost
+2895,Paid Search,Desktop,223,1,424.24,1,1,1,111,Hibernating / Lost
+303,Organic,Mobile,45,1,425.45,4,1,1,411,Recent Customers
+2846,Paid Search,Tablet,186,1,425.46,2,1,1,211,Hibernating / Lost
+1568,Social,Mobile,151,1,426.71,2,1,1,211,Hibernating / Lost
+2636,Organic,Desktop,198,1,427.94,1,1,1,111,Hibernating / Lost
+775,Organic,Mobile,97,1,428.96,3,1,1,311,Hibernating / Lost
+1876,Paid Search,Desktop,128,1,429.02,2,1,1,211,Hibernating / Lost
+2991,Paid Search,Mobile,99,1,429.04,3,1,1,311,Hibernating / Lost
+2399,Paid Search,Tablet,116,2,429.63,2,2,1,221,Needs Attention
+1879,Social,Tablet,21,2,430.54,5,2,1,521,Potential Loyalists
+2286,Email,Tablet,87,3,430.59,3,3,1,331,Needs Attention
+2161,Social,Mobile,121,2,432.99,2,2,1,221,Needs Attention
+1083,Social,Desktop,232,2,433.2,1,2,1,121,About to Sleep
+2968,Organic,Tablet,250,1,434.11,1,1,1,111,Hibernating / Lost
+2081,Paid Search,Tablet,113,2,435.68,2,2,1,221,Needs Attention
+2466,Paid Search,Tablet,290,1,436.08,1,1,1,111,Hibernating / Lost
+1781,Organic,Mobile,311,1,436.92,1,1,1,111,Hibernating / Lost
+1352,Email,Mobile,82,2,438.42,3,2,1,321,Needs Attention
+2979,Social,Mobile,18,1,439.32,5,1,1,511,Recent Customers
+2748,Email,Tablet,310,1,440.83,1,1,1,111,Hibernating / Lost
+1095,Organic,Mobile,197,2,441.92,1,2,1,121,About to Sleep
+831,Paid Search,Mobile,159,1,442.14,2,1,1,211,Hibernating / Lost
+2753,Organic,Desktop,316,1,443.08,1,1,1,111,Hibernating / Lost
+2465,Organic,Mobile,79,2,444.11,3,2,1,321,Needs Attention
+963,Paid Search,Mobile,60,2,446.54,3,2,1,321,Needs Attention
+2227,Organic,Tablet,87,1,447.96,3,1,1,311,Hibernating / Lost
+1033,Organic,Mobile,43,2,448.32,4,2,1,421,Potential Loyalists
+1310,Paid Search,Desktop,198,2,450.8,1,2,1,121,About to Sleep
+241,Paid Search,Mobile,228,2,450.8,1,2,1,121,About to Sleep
+1728,Social,Mobile,305,1,451.66,1,1,1,111,Hibernating / Lost
+921,Paid Search,Desktop,152,2,453.45,2,2,1,221,Needs Attention
+482,Email,Desktop,48,3,455.3,4,3,1,431,Potential Loyalists
+1725,Email,Tablet,14,2,455.41,5,2,1,521,Potential Loyalists
+1677,Email,Mobile,308,1,456.0,1,1,1,111,Hibernating / Lost
+1718,Paid Search,Mobile,48,1,457.28,4,1,1,411,Recent Customers
+1339,Email,Tablet,295,1,458.0,1,1,1,111,Hibernating / Lost
+2086,Organic,Mobile,144,1,458.27,2,1,1,211,Hibernating / Lost
+2691,Organic,Desktop,115,1,458.94,2,1,1,211,Hibernating / Lost
+2471,Organic,Tablet,35,2,459.15,4,2,1,421,Potential Loyalists
+980,Social,Tablet,77,2,459.88,3,2,1,321,Needs Attention
+2930,Paid Search,Desktop,134,1,460.07,2,1,1,211,Hibernating / Lost
+2871,Organic,Mobile,162,2,460.37,2,2,1,221,Needs Attention
+2869,Email,Desktop,125,3,460.38,2,3,1,231,Needs Attention
+788,Social,Tablet,286,1,460.9,1,1,1,111,Hibernating / Lost
+852,Paid Search,Mobile,24,3,462.16,5,3,1,531,Potential Loyalists
+1155,Social,Desktop,61,2,462.23,3,2,1,321,Needs Attention
+2948,Email,Mobile,118,2,463.9,2,2,1,221,Needs Attention
+2761,Organic,Desktop,189,1,464.65,1,1,1,111,Hibernating / Lost
+1471,Social,Desktop,51,2,465.51,4,2,1,421,Potential Loyalists
+1853,Email,Mobile,69,2,465.94,3,2,1,321,Needs Attention
+824,Organic,Tablet,264,2,466.6,1,2,1,121,About to Sleep
+582,Organic,Desktop,93,2,468.22,3,2,1,321,Needs Attention
+1200,Organic,Mobile,243,2,469.39,1,2,1,121,About to Sleep
+479,Paid Search,Tablet,36,1,471.46,4,1,1,411,Recent Customers
+1814,Email,Tablet,90,2,471.7,3,2,1,321,Needs Attention
+2284,Organic,Desktop,34,2,473.56,4,2,1,421,Potential Loyalists
+1896,Social,Tablet,202,2,473.76,1,2,1,121,About to Sleep
+2312,Organic,Desktop,167,1,474.57,2,1,1,211,Hibernating / Lost
+1139,Paid Search,Desktop,157,2,477.85,2,2,1,221,Needs Attention
+2098,Organic,Desktop,3,1,480.96,5,1,1,511,Recent Customers
+390,Email,Mobile,63,1,481.3,3,1,1,311,Hibernating / Lost
+2845,Email,Mobile,99,2,481.68,3,2,1,321,Needs Attention
+2610,Email,Desktop,72,2,483.08,3,2,1,321,Needs Attention
+1743,Social,Tablet,84,2,484.85,3,2,1,321,Needs Attention
+1567,Organic,Mobile,189,2,485.4,1,2,1,121,About to Sleep
+2839,Social,Mobile,327,1,486.2,1,1,1,111,Hibernating / Lost
+819,Organic,Mobile,272,2,487.26,1,2,1,121,About to Sleep
+1711,Organic,Mobile,62,2,487.83,3,2,1,321,Needs Attention
+2901,Social,Tablet,81,2,488.06,3,2,1,321,Needs Attention
+2883,Organic,Tablet,185,2,488.3,2,2,1,221,Needs Attention
+1051,Organic,Tablet,207,2,489.57,1,2,1,121,About to Sleep
+2639,Organic,Desktop,346,1,489.8,1,1,1,111,Hibernating / Lost
+2364,Organic,Desktop,84,1,490.46,3,1,1,311,Hibernating / Lost
+906,Email,Desktop,334,1,493.3,1,1,1,111,Hibernating / Lost
+1681,Paid Search,Tablet,97,1,493.32,3,1,1,311,Hibernating / Lost
+1402,Email,Mobile,359,1,493.89,1,1,1,111,Hibernating / Lost
+2505,Social,Desktop,57,1,495.14,3,1,1,311,Hibernating / Lost
+2866,Social,Tablet,33,2,495.6,4,2,2,422,Potential Loyalists
+765,Organic,Desktop,218,1,496.02,1,1,2,112,Hibernating / Lost
+897,Social,Desktop,319,2,497.44,1,2,2,122,About to Sleep
+2469,Social,Mobile,268,1,498.64,1,1,2,112,Hibernating / Lost
+1053,Social,Desktop,270,2,499.26,1,2,2,122,About to Sleep
+1726,Organic,Mobile,63,1,499.41,3,1,2,312,Hibernating / Lost
+1966,Organic,Desktop,39,1,499.92,4,1,2,412,Recent Customers
+2271,Email,Mobile,2,2,500.01,5,2,2,522,Potential Loyalists
+1190,Social,Mobile,140,2,501.39,2,2,2,222,Needs Attention
+1757,Email,Tablet,125,2,501.83,2,2,2,222,Needs Attention
+255,Social,Mobile,110,2,505.24,2,2,2,222,Needs Attention
+2997,Paid Search,Tablet,110,2,506.79,2,2,2,222,Needs Attention
+2259,Social,Desktop,159,2,508.59,2,2,2,222,Needs Attention
+2539,Email,Mobile,211,1,508.68,1,1,2,112,Hibernating / Lost
+2802,Social,Desktop,194,2,510.8,1,2,2,122,About to Sleep
+2243,Paid Search,Desktop,191,2,511.7,1,2,2,122,About to Sleep
+2768,Social,Desktop,119,1,512.44,2,1,2,212,Hibernating / Lost
+1262,Email,Mobile,30,3,515.15,4,3,2,432,Potential Loyalists
+1359,Social,Tablet,90,2,515.16,3,2,2,322,Needs Attention
+1516,Organic,Tablet,260,2,515.91,1,2,2,122,About to Sleep
+2511,Social,Tablet,115,2,515.98,2,2,2,222,Needs Attention
+2556,Paid Search,Tablet,161,1,516.15,2,1,2,212,Hibernating / Lost
+1289,Email,Tablet,107,1,517.6,2,1,2,212,Hibernating / Lost
+1375,Organic,Mobile,251,2,518.39,1,2,2,122,About to Sleep
+2964,Email,Desktop,17,2,518.93,5,2,2,522,Potential Loyalists
+1453,Paid Search,Mobile,169,2,519.04,2,2,2,222,Needs Attention
+1307,Social,Desktop,12,2,519.28,5,2,2,522,Potential Loyalists
+2732,Email,Mobile,257,1,519.66,1,1,2,112,Hibernating / Lost
+1715,Email,Mobile,56,2,521.64,4,2,2,422,Potential Loyalists
+490,Email,Tablet,218,1,523.44,1,1,2,112,Hibernating / Lost
+509,Email,Desktop,10,2,523.56,5,2,2,522,Potential Loyalists
+978,Email,Desktop,163,1,524.8,2,1,2,212,Hibernating / Lost
+738,Social,Desktop,50,2,525.28,4,2,2,422,Potential Loyalists
+2169,Organic,Tablet,79,2,528.06,3,2,2,322,Needs Attention
+2918,Social,Desktop,204,2,529.73,1,2,2,122,About to Sleep
+1654,Paid Search,Desktop,146,2,530.37,2,2,2,222,Needs Attention
+1488,Social,Desktop,47,2,531.69,4,2,2,422,Potential Loyalists
+1646,Organic,Tablet,153,2,531.75,2,2,2,222,Needs Attention
+1119,Organic,Mobile,338,1,532.92,1,1,2,112,Hibernating / Lost
+463,Social,Desktop,69,2,535.59,3,2,2,322,Needs Attention
+2678,Paid Search,Tablet,209,2,536.35,1,2,2,122,About to Sleep
+2066,Organic,Mobile,89,2,537.07,3,2,2,322,Needs Attention
+2865,Organic,Mobile,133,2,537.08,2,2,2,222,Needs Attention
+2449,Organic,Mobile,94,1,537.38,3,1,2,312,Hibernating / Lost
+2782,Email,Mobile,109,2,537.45,2,2,2,222,Needs Attention
+1007,Paid Search,Mobile,300,2,539.0,1,2,2,122,About to Sleep
+1278,Organic,Tablet,29,2,539.88,4,2,2,422,Potential Loyalists
+491,Paid Search,Desktop,88,2,540.14,3,2,2,322,Needs Attention
+581,Organic,Mobile,23,2,541.65,5,2,2,522,Potential Loyalists
+2635,Paid Search,Desktop,82,2,541.85,3,2,2,322,Needs Attention
+1770,Email,Mobile,97,2,542.39,3,2,2,322,Needs Attention
+1151,Paid Search,Tablet,254,1,546.5,1,1,2,112,Hibernating / Lost
+2352,Organic,Mobile,237,1,547.65,1,1,2,112,Hibernating / Lost
+890,Email,Tablet,146,2,548.32,2,2,2,222,Needs Attention
+2368,Organic,Mobile,195,1,548.58,1,1,2,112,Hibernating / Lost
+1649,Paid Search,Mobile,223,2,548.91,1,2,2,122,About to Sleep
+2171,Social,Mobile,95,2,549.73,3,2,2,322,Needs Attention
+2522,Email,Desktop,83,1,549.87,3,1,2,312,Hibernating / Lost
+464,Social,Tablet,156,2,556.08,2,2,2,222,Needs Attention
+1176,Email,Mobile,88,2,560.69,3,2,2,322,Needs Attention
+653,Paid Search,Tablet,46,2,562.16,4,2,2,422,Potential Loyalists
+1712,Email,Desktop,99,1,562.23,3,1,2,312,Hibernating / Lost
+1435,Social,Tablet,244,2,563.18,1,2,2,122,About to Sleep
+1460,Social,Desktop,103,2,563.47,3,2,2,322,Needs Attention
+2965,Organic,Mobile,124,2,563.74,2,2,2,222,Needs Attention
+2019,Social,Tablet,347,1,565.0,1,1,2,112,Hibernating / Lost
+1376,Organic,Mobile,147,2,565.44,2,2,2,222,Needs Attention
+1628,Paid Search,Mobile,112,1,567.92,2,1,2,212,Hibernating / Lost
+1031,Social,Tablet,77,3,568.4,3,3,2,332,Needs Attention
+193,Paid Search,Mobile,250,3,569.29,1,3,2,132,About to Sleep
+2388,Social,Tablet,43,2,570.71,4,2,2,422,Potential Loyalists
+1924,Social,Mobile,35,2,571.34,4,2,2,422,Potential Loyalists
+2321,Social,Mobile,33,2,572.82,4,2,2,422,Potential Loyalists
+731,Email,Desktop,40,1,574.34,4,1,2,412,Recent Customers
+2909,Social,Desktop,14,1,575.46,5,1,2,512,Recent Customers
+2888,Email,Desktop,43,4,576.06,4,4,2,442,Loyal Customers
+1686,Email,Mobile,31,1,577.23,4,1,2,412,Recent Customers
+1702,Paid Search,Desktop,99,2,578.15,3,2,2,322,Needs Attention
+1740,Organic,Desktop,19,1,580.16,5,1,2,512,Recent Customers
+1660,Social,Desktop,121,2,581.36,2,2,2,222,Needs Attention
+2718,Email,Desktop,106,1,581.94,2,1,2,212,Hibernating / Lost
+1314,Email,Tablet,18,2,582.02,5,2,2,522,Potential Loyalists
+2759,Email,Desktop,95,2,582.11,3,2,2,322,Needs Attention
+2963,Social,Mobile,127,1,584.76,2,1,2,212,Hibernating / Lost
+2770,Paid Search,Tablet,5,2,585.07,5,2,2,522,Potential Loyalists
+2297,Social,Tablet,92,2,586.0,3,2,2,322,Needs Attention
+951,Social,Mobile,267,1,588.22,1,1,2,112,Hibernating / Lost
+1479,Social,Mobile,15,2,588.34,5,2,2,522,Potential Loyalists
+1316,Paid Search,Desktop,52,1,590.52,4,1,2,412,Recent Customers
+2970,Social,Desktop,60,2,594.21,3,2,2,322,Needs Attention
+1112,Paid Search,Mobile,212,1,596.19,1,1,2,112,Hibernating / Lost
+1325,Organic,Desktop,94,2,596.19,3,2,2,322,Needs Attention
+1458,Social,Tablet,39,2,597.02,4,2,2,422,Potential Loyalists
+2421,Paid Search,Mobile,16,2,597.6,5,2,2,522,Potential Loyalists
+2939,Social,Tablet,234,2,598.05,1,2,2,122,About to Sleep
+2515,Email,Tablet,266,1,598.2,1,1,2,112,Hibernating / Lost
+1703,Email,Desktop,271,2,598.25,1,2,2,122,About to Sleep
+2126,Paid Search,Mobile,181,1,599.3,2,1,2,212,Hibernating / Lost
+1699,Social,Mobile,83,1,602.62,3,1,2,312,Hibernating / Lost
+1747,Paid Search,Mobile,219,2,602.99,1,2,2,122,About to Sleep
+825,Paid Search,Desktop,134,1,605.32,2,1,2,212,Hibernating / Lost
+2458,Social,Mobile,306,1,608.07,1,1,2,112,Hibernating / Lost
+613,Paid Search,Mobile,8,3,609.68,5,3,2,532,Potential Loyalists
+636,Email,Desktop,165,2,611.07,2,2,2,222,Needs Attention
+1723,Organic,Mobile,23,4,614.29,5,4,2,542,Loyal Customers
+655,Email,Desktop,44,1,615.3,4,1,2,412,Recent Customers
+869,Social,Desktop,256,1,615.4,1,1,2,112,Hibernating / Lost
+1137,Social,Tablet,248,3,616.19,1,3,2,132,About to Sleep
+1152,Organic,Desktop,159,2,616.66,2,2,2,222,Needs Attention
+641,Email,Tablet,39,2,618.52,4,2,2,422,Potential Loyalists
+1776,Paid Search,Tablet,11,1,619.7,5,1,2,512,Recent Customers
+2113,Organic,Tablet,10,1,620.07,5,1,2,512,Recent Customers
+1499,Organic,Mobile,34,3,621.31,4,3,2,432,Potential Loyalists
+871,Organic,Desktop,209,3,622.64,1,3,2,132,About to Sleep
+706,Paid Search,Mobile,293,2,625.61,1,2,2,122,About to Sleep
+1216,Paid Search,Mobile,160,1,629.7,2,1,2,212,Hibernating / Lost
+1803,Organic,Desktop,80,3,632.06,3,3,2,332,Needs Attention
+1616,Paid Search,Mobile,14,2,632.12,5,2,2,522,Potential Loyalists
+1431,Organic,Desktop,71,1,633.28,3,1,2,312,Hibernating / Lost
+2750,Organic,Tablet,80,2,635.58,3,2,2,322,Needs Attention
+1280,Social,Desktop,10,1,637.42,5,1,2,512,Recent Customers
+1861,Organic,Mobile,290,1,637.59,1,1,2,112,Hibernating / Lost
+1570,Organic,Tablet,178,1,637.83,2,1,2,212,Hibernating / Lost
+485,Email,Tablet,205,1,639.06,1,1,2,112,Hibernating / Lost
+1253,Email,Tablet,289,1,639.14,1,1,2,112,Hibernating / Lost
+1221,Email,Mobile,200,2,640.0,1,2,2,122,About to Sleep
+2061,Social,Desktop,3,2,640.82,5,2,2,522,Potential Loyalists
+326,Paid Search,Desktop,185,3,643.55,2,3,2,232,Needs Attention
+1374,Email,Mobile,191,2,648.25,1,2,2,122,About to Sleep
+2665,Email,Tablet,125,1,649.32,2,1,2,212,Hibernating / Lost
+1181,Email,Desktop,13,2,649.34,5,2,2,522,Potential Loyalists
+2000,Organic,Desktop,2,3,649.58,5,3,2,532,Potential Loyalists
+1988,Email,Desktop,91,1,650.1,3,1,2,312,Hibernating / Lost
+1960,Organic,Desktop,105,4,650.32,3,4,2,342,Loyal Customers
+1265,Organic,Desktop,8,3,650.39,5,3,2,532,Potential Loyalists
+1483,Organic,Mobile,141,1,651.99,2,1,2,212,Hibernating / Lost
+798,Social,Mobile,19,2,652.38,5,2,2,522,Potential Loyalists
+1044,Paid Search,Desktop,53,1,652.74,4,1,2,412,Recent Customers
+1436,Email,Desktop,1,2,653.32,5,2,2,522,Potential Loyalists
+1882,Organic,Desktop,117,2,653.54,2,2,2,222,Needs Attention
+1254,Email,Desktop,103,3,653.85,3,3,2,332,Needs Attention
+1771,Email,Desktop,166,2,655.08,2,2,2,222,Needs Attention
+2593,Social,Tablet,158,2,655.78,2,2,2,222,Needs Attention
+2172,Paid Search,Tablet,239,2,656.92,1,2,2,122,About to Sleep
+2306,Paid Search,Mobile,34,2,657.04,4,2,2,422,Potential Loyalists
+991,Organic,Desktop,30,3,657.49,4,3,2,432,Potential Loyalists
+2063,Email,Mobile,208,2,659.31,1,2,2,122,About to Sleep
+979,Organic,Desktop,325,1,660.16,1,1,2,112,Hibernating / Lost
+1662,Social,Mobile,146,3,661.04,2,3,2,232,Needs Attention
+2099,Organic,Mobile,52,2,661.44,4,2,2,422,Potential Loyalists
+262,Organic,Desktop,184,5,661.73,2,4,2,242,At Risk (High Value)
+2184,Email,Tablet,243,1,663.81,1,1,2,112,Hibernating / Lost
+2118,Social,Mobile,91,1,669.04,3,1,2,312,Hibernating / Lost
+1192,Email,Mobile,136,2,669.39,2,2,2,222,Needs Attention
+2688,Email,Desktop,266,1,670.6,1,1,2,112,Hibernating / Lost
+1416,Paid Search,Tablet,54,2,672.24,4,2,2,422,Potential Loyalists
+2160,Email,Mobile,79,1,673.14,3,1,2,312,Hibernating / Lost
+787,Organic,Tablet,32,2,673.76,4,2,2,422,Potential Loyalists
+1932,Organic,Mobile,48,3,674.66,4,3,2,432,Potential Loyalists
+1186,Paid Search,Tablet,363,1,675.6,1,1,2,112,Hibernating / Lost
+2107,Email,Mobile,142,3,676.56,2,3,2,232,Needs Attention
+2390,Paid Search,Desktop,189,2,678.16,1,2,2,122,About to Sleep
+506,Email,Tablet,24,3,678.34,5,3,2,532,Potential Loyalists
+2853,Email,Desktop,67,1,679.04,3,1,2,312,Hibernating / Lost
+1134,Social,Tablet,34,2,679.34,4,2,2,422,Potential Loyalists
+577,Social,Desktop,38,2,679.89,4,2,2,422,Potential Loyalists
+1672,Email,Mobile,114,3,681.57,2,3,2,232,Needs Attention
+2462,Social,Mobile,201,3,682.6,1,3,2,132,About to Sleep
+561,Paid Search,Desktop,140,3,684.16,2,3,2,232,Needs Attention
+430,Social,Tablet,66,2,687.46,3,2,2,322,Needs Attention
+167,Social,Desktop,140,4,687.79,2,4,2,242,At Risk (High Value)
+2068,Paid Search,Desktop,69,3,687.94,3,3,2,332,Needs Attention
+2536,Social,Tablet,157,1,688.78,2,1,2,212,Hibernating / Lost
+2128,Organic,Desktop,82,2,690.95,3,2,2,322,Needs Attention
+1575,Social,Mobile,46,1,691.28,4,1,2,412,Recent Customers
+1806,Social,Tablet,313,1,692.62,1,1,2,112,Hibernating / Lost
+1691,Social,Tablet,91,2,693.42,3,2,2,322,Needs Attention
+1835,Social,Mobile,53,3,694.4,4,3,2,432,Potential Loyalists
+2091,Organic,Tablet,26,2,694.53,4,2,2,422,Potential Loyalists
+915,Organic,Tablet,43,3,694.57,4,3,2,432,Potential Loyalists
+1539,Organic,Desktop,137,2,695.0,2,2,2,222,Needs Attention
+1318,Paid Search,Mobile,191,1,695.46,1,1,2,112,Hibernating / Lost
+1122,Organic,Mobile,300,2,696.2,1,2,2,122,About to Sleep
+2657,Paid Search,Desktop,101,2,696.26,3,2,2,322,Needs Attention
+1850,Organic,Mobile,146,4,696.27,2,4,2,242,At Risk (High Value)
+2145,Organic,Tablet,352,1,697.18,1,1,2,112,Hibernating / Lost
+1217,Social,Desktop,198,2,697.51,1,2,2,122,About to Sleep
+1322,Paid Search,Desktop,146,3,698.06,2,3,2,232,Needs Attention
+2615,Email,Desktop,73,3,699.77,3,3,2,332,Needs Attention
+1650,Paid Search,Mobile,264,1,701.16,1,1,2,112,Hibernating / Lost
+2674,Organic,Tablet,100,3,703.15,3,3,2,332,Needs Attention
+391,Social,Mobile,105,3,704.22,3,3,2,332,Needs Attention
+2379,Email,Tablet,77,2,704.26,3,2,2,322,Needs Attention
+668,Paid Search,Tablet,188,2,704.32,2,2,2,222,Needs Attention
+2928,Email,Mobile,85,4,704.54,3,4,2,342,Loyal Customers
+468,Social,Tablet,276,3,705.15,1,3,2,132,About to Sleep
+2855,Social,Tablet,4,4,705.65,5,4,2,542,Loyal Customers
+2370,Organic,Tablet,60,2,705.88,3,2,2,322,Needs Attention
+2804,Organic,Mobile,32,2,707.06,4,2,2,422,Potential Loyalists
+2959,Social,Desktop,59,1,712.42,3,1,2,312,Hibernating / Lost
+2977,Social,Desktop,268,2,713.24,1,2,2,122,About to Sleep
+192,Paid Search,Desktop,237,2,714.0,1,2,2,122,About to Sleep
+2193,Email,Tablet,102,2,715.14,3,2,2,322,Needs Attention
+1786,Email,Tablet,164,1,715.72,2,1,2,212,Hibernating / Lost
+2269,Paid Search,Desktop,119,2,715.75,2,2,2,222,Needs Attention
+1746,Email,Tablet,187,2,716.08,2,2,2,222,Needs Attention
+163,Organic,Mobile,56,3,716.52,4,3,2,432,Potential Loyalists
+2020,Social,Mobile,223,1,717.12,1,1,2,112,Hibernating / Lost
+2052,Paid Search,Desktop,25,2,717.62,5,2,2,522,Potential Loyalists
+1045,Email,Tablet,163,2,719.05,2,2,2,222,Needs Attention
+2900,Paid Search,Tablet,1,1,720.58,5,1,2,512,Recent Customers
+2989,Paid Search,Tablet,91,2,721.46,3,2,2,322,Needs Attention
+2562,Organic,Tablet,156,2,722.6,2,2,2,222,Needs Attention
+2426,Social,Mobile,224,1,723.32,1,1,2,112,Hibernating / Lost
+2836,Social,Desktop,131,1,723.81,2,1,2,212,Hibernating / Lost
+870,Social,Desktop,113,1,725.02,2,1,2,212,Hibernating / Lost
+2396,Email,Tablet,47,2,725.19,4,2,2,422,Potential Loyalists
+1157,Social,Desktop,47,3,726.25,4,3,2,432,Potential Loyalists
+528,Email,Tablet,95,2,727.5,3,2,2,322,Needs Attention
+942,Paid Search,Tablet,77,2,727.84,3,2,2,322,Needs Attention
+2404,Paid Search,Desktop,65,3,730.13,3,3,2,332,Needs Attention
+1354,Email,Tablet,73,1,731.52,3,1,2,312,Hibernating / Lost
+627,Social,Desktop,145,2,735.14,2,2,2,222,Needs Attention
+2582,Organic,Mobile,10,2,735.61,5,2,2,522,Potential Loyalists
+764,Organic,Tablet,43,3,735.61,4,3,2,432,Potential Loyalists
+150,Social,Tablet,22,3,735.97,5,3,2,532,Potential Loyalists
+2279,Social,Desktop,76,1,736.16,3,1,2,312,Hibernating / Lost
+2516,Organic,Desktop,188,3,736.66,2,3,2,232,Needs Attention
+2729,Email,Tablet,357,1,737.18,1,1,2,112,Hibernating / Lost
+633,Organic,Mobile,182,3,737.19,2,3,2,232,Needs Attention
+566,Social,Tablet,149,1,737.98,2,1,2,212,Hibernating / Lost
+1071,Email,Desktop,229,1,739.18,1,1,2,112,Hibernating / Lost
+1512,Email,Tablet,255,2,739.3,1,2,2,122,About to Sleep
+2410,Email,Mobile,9,2,739.57,5,2,2,522,Potential Loyalists
+1626,Organic,Desktop,33,2,740.57,4,2,2,422,Potential Loyalists
+1863,Paid Search,Tablet,71,2,741.5,3,2,2,322,Needs Attention
+1249,Social,Tablet,53,2,742.19,4,2,2,422,Potential Loyalists
+354,Social,Desktop,270,1,742.56,1,1,2,112,Hibernating / Lost
+1356,Paid Search,Desktop,117,3,742.77,2,3,2,232,Needs Attention
+2464,Social,Mobile,47,2,742.82,4,2,2,422,Potential Loyalists
+227,Social,Mobile,72,3,743.42,3,3,2,332,Needs Attention
+554,Paid Search,Mobile,297,1,745.44,1,1,2,112,Hibernating / Lost
+2659,Social,Desktop,365,1,747.36,1,1,2,112,Hibernating / Lost
+1563,Social,Mobile,339,1,747.74,1,1,2,112,Hibernating / Lost
+2954,Email,Mobile,314,2,749.05,1,2,2,122,About to Sleep
+1242,Paid Search,Tablet,31,4,750.39,4,4,2,442,Loyal Customers
+1705,Email,Mobile,124,1,751.62,2,1,2,212,Hibernating / Lost
+2087,Social,Mobile,143,1,752.18,2,1,2,212,Hibernating / Lost
+2004,Paid Search,Desktop,91,2,753.02,3,2,2,322,Needs Attention
+2595,Email,Tablet,232,2,753.06,1,2,2,122,About to Sleep
+910,Organic,Tablet,234,2,753.2,1,2,2,122,About to Sleep
+1910,Paid Search,Tablet,48,1,753.24,4,1,2,412,Recent Customers
+1566,Organic,Tablet,115,1,755.32,2,1,2,212,Hibernating / Lost
+663,Organic,Desktop,28,3,755.42,4,3,2,432,Potential Loyalists
+865,Social,Desktop,41,3,755.66,4,3,2,432,Potential Loyalists
+470,Email,Tablet,133,2,756.96,2,2,2,222,Needs Attention
+1926,Email,Mobile,305,2,758.9,1,2,2,122,About to Sleep
+1050,Paid Search,Desktop,46,2,758.96,4,2,2,422,Potential Loyalists
+1511,Organic,Tablet,166,2,759.08,2,2,2,222,Needs Attention
+1942,Organic,Tablet,43,1,759.48,4,1,2,412,Recent Customers
+1864,Social,Tablet,292,2,759.93,1,2,2,122,About to Sleep
+2475,Email,Desktop,280,2,760.23,1,2,2,122,About to Sleep
+1671,Social,Mobile,166,2,760.26,2,2,2,222,Needs Attention
+524,Paid Search,Mobile,14,3,760.57,5,3,2,532,Potential Loyalists
+1839,Email,Tablet,226,1,761.62,1,1,2,112,Hibernating / Lost
+1384,Organic,Tablet,14,3,763.36,5,3,2,532,Potential Loyalists
+576,Organic,Mobile,25,1,765.12,5,1,2,512,Recent Customers
+2236,Organic,Tablet,60,2,765.74,3,2,2,322,Needs Attention
+862,Social,Mobile,74,3,766.07,3,3,2,332,Needs Attention
+1952,Email,Tablet,118,2,766.93,2,2,2,222,Needs Attention
+1092,Email,Desktop,141,3,768.45,2,3,2,232,Needs Attention
+834,Social,Desktop,101,2,768.84,3,2,2,322,Needs Attention
+525,Organic,Desktop,225,1,769.42,1,1,2,112,Hibernating / Lost
+2049,Email,Desktop,73,2,769.9,3,2,2,322,Needs Attention
+1944,Paid Search,Tablet,10,2,770.0,5,2,2,522,Potential Loyalists
+839,Paid Search,Tablet,185,2,770.14,2,2,2,222,Needs Attention
+1410,Social,Tablet,7,4,770.34,5,4,2,542,Loyal Customers
+896,Email,Tablet,206,1,773.24,1,1,2,112,Hibernating / Lost
+1888,Paid Search,Tablet,39,4,774.35,4,4,2,442,Loyal Customers
+2067,Email,Mobile,58,2,776.63,3,2,2,322,Needs Attention
+2078,Paid Search,Tablet,27,3,776.74,4,3,2,432,Potential Loyalists
+1635,Organic,Mobile,198,1,777.98,1,1,2,112,Hibernating / Lost
+447,Organic,Mobile,256,3,778.58,1,3,2,132,About to Sleep
+328,Organic,Tablet,189,2,779.12,2,2,2,222,Needs Attention
+1807,Social,Desktop,189,1,781.24,1,1,2,112,Hibernating / Lost
+2500,Organic,Desktop,17,3,781.88,5,3,2,532,Potential Loyalists
+1927,Paid Search,Desktop,311,1,784.68,1,1,2,112,Hibernating / Lost
+351,Email,Mobile,113,2,785.53,2,2,2,222,Needs Attention
+1474,Paid Search,Mobile,9,3,786.5,5,3,2,532,Potential Loyalists
+1685,Social,Desktop,11,3,786.92,5,3,2,532,Potential Loyalists
+2781,Email,Tablet,17,2,787.64,5,2,2,522,Potential Loyalists
+406,Paid Search,Desktop,3,3,787.75,5,3,2,532,Potential Loyalists
+867,Email,Mobile,202,2,788.57,1,2,2,122,About to Sleep
+1080,Paid Search,Mobile,289,1,789.16,1,1,2,112,Hibernating / Lost
+2293,Email,Desktop,77,1,792.34,3,1,2,312,Hibernating / Lost
+922,Paid Search,Mobile,66,3,792.51,3,3,2,332,Needs Attention
+2228,Social,Tablet,108,3,792.77,2,3,2,232,Needs Attention
+1452,Email,Desktop,51,1,793.56,4,1,2,412,Recent Customers
+2986,Email,Tablet,51,2,794.01,4,2,2,422,Potential Loyalists
+771,Social,Mobile,62,3,795.38,3,3,2,332,Needs Attention
+1682,Paid Search,Mobile,24,4,796.52,5,4,2,542,Loyal Customers
+2090,Social,Mobile,275,2,797.18,1,2,2,122,About to Sleep
+751,Social,Tablet,64,2,797.72,3,2,2,322,Needs Attention
+2327,Paid Search,Tablet,235,2,798.44,1,2,2,122,About to Sleep
+1513,Organic,Tablet,10,2,799.21,5,2,2,522,Potential Loyalists
+1604,Organic,Mobile,33,5,799.99,4,4,2,442,Loyal Customers
+2656,Email,Mobile,246,1,800.28,1,1,2,112,Hibernating / Lost
+1586,Paid Search,Mobile,7,3,800.75,5,3,2,532,Potential Loyalists
+434,Paid Search,Desktop,64,2,801.62,3,2,2,322,Needs Attention
+1243,Social,Mobile,233,3,801.92,1,3,2,132,About to Sleep
+2876,Email,Mobile,233,1,805.95,1,1,2,112,Hibernating / Lost
+726,Organic,Mobile,64,3,807.25,3,3,2,332,Needs Attention
+2069,Paid Search,Mobile,353,1,807.69,1,1,2,112,Hibernating / Lost
+935,Paid Search,Mobile,23,1,808.52,5,1,2,512,Recent Customers
+2056,Email,Tablet,40,2,808.65,4,2,2,422,Potential Loyalists
+2834,Organic,Tablet,268,2,811.61,1,2,2,122,About to Sleep
+1736,Email,Mobile,86,3,813.71,3,3,2,332,Needs Attention
+629,Email,Tablet,220,1,817.32,1,1,2,112,Hibernating / Lost
+499,Organic,Desktop,189,3,817.36,1,3,2,132,About to Sleep
+2384,Paid Search,Desktop,120,2,817.9,2,2,2,222,Needs Attention
+2583,Social,Mobile,164,2,819.12,2,2,2,222,Needs Attention
+2510,Social,Mobile,13,2,821.63,5,2,2,522,Potential Loyalists
+2294,Social,Mobile,213,1,821.72,1,1,2,112,Hibernating / Lost
+593,Paid Search,Mobile,49,2,824.28,4,2,2,422,Potential Loyalists
+1135,Organic,Desktop,76,2,824.5,3,2,2,322,Needs Attention
+2535,Email,Tablet,113,3,825.72,2,3,2,232,Needs Attention
+1068,Organic,Mobile,88,2,826.21,3,2,2,322,Needs Attention
+1434,Organic,Tablet,356,1,827.86,1,1,2,112,Hibernating / Lost
+2331,Social,Desktop,21,2,829.27,5,2,2,522,Potential Loyalists
+1645,Social,Desktop,233,2,830.12,1,2,2,122,About to Sleep
+2892,Social,Tablet,237,1,831.21,1,1,2,112,Hibernating / Lost
+1465,Paid Search,Desktop,6,3,831.63,5,3,2,532,Potential Loyalists
+2801,Organic,Tablet,103,2,832.02,3,2,2,322,Needs Attention
+2529,Paid Search,Tablet,234,2,833.63,1,2,2,122,About to Sleep
+709,Email,Desktop,67,3,834.42,3,3,2,332,Needs Attention
+1367,Paid Search,Tablet,115,2,834.73,2,2,2,222,Needs Attention
+492,Paid Search,Tablet,236,3,835.03,1,3,2,132,About to Sleep
+1961,Email,Tablet,224,1,835.06,1,1,2,112,Hibernating / Lost
+1267,Organic,Desktop,32,3,835.17,4,3,2,432,Potential Loyalists
+275,Email,Mobile,90,3,836.55,3,3,2,332,Needs Attention
+1357,Paid Search,Tablet,151,2,836.83,2,2,2,222,Needs Attention
+656,Organic,Tablet,209,2,837.6,1,2,2,122,About to Sleep
+809,Social,Mobile,48,3,838.61,4,3,2,432,Potential Loyalists
+2447,Paid Search,Tablet,300,1,838.68,1,1,2,112,Hibernating / Lost
+2949,Organic,Tablet,246,2,840.15,1,2,2,122,About to Sleep
+1009,Paid Search,Desktop,137,3,840.15,2,3,2,232,Needs Attention
+2146,Social,Desktop,345,2,842.78,1,2,2,122,About to Sleep
+2106,Paid Search,Desktop,41,3,843.95,4,3,2,432,Potential Loyalists
+1369,Email,Tablet,20,3,844.39,5,3,2,532,Potential Loyalists
+1142,Social,Tablet,43,1,844.41,4,1,2,412,Recent Customers
+767,Social,Tablet,58,3,848.28,3,3,2,332,Needs Attention
+2897,Email,Tablet,31,2,849.59,4,2,2,422,Potential Loyalists
+173,Email,Mobile,52,3,850.25,4,3,2,432,Potential Loyalists
+989,Email,Mobile,59,2,851.97,3,2,2,322,Needs Attention
+1054,Organic,Mobile,160,2,851.99,2,2,2,222,Needs Attention
+1613,Paid Search,Desktop,18,2,853.24,5,2,2,522,Potential Loyalists
+934,Paid Search,Tablet,164,3,855.06,2,3,2,232,Needs Attention
+2771,Paid Search,Tablet,216,2,857.5,1,2,2,122,About to Sleep
+805,Email,Tablet,56,4,857.85,4,4,2,442,Loyal Customers
+2283,Paid Search,Mobile,192,1,858.24,1,1,2,112,Hibernating / Lost
+1226,Social,Desktop,36,4,859.14,4,4,2,442,Loyal Customers
+848,Email,Desktop,62,2,860.62,3,2,2,322,Needs Attention
+226,Email,Desktop,146,3,861.01,2,3,2,232,Needs Attention
+2996,Social,Mobile,26,2,861.54,4,2,2,422,Potential Loyalists
+953,Paid Search,Mobile,4,2,862.31,5,2,2,522,Potential Loyalists
+806,Email,Desktop,34,1,862.44,4,1,2,412,Recent Customers
+2579,Social,Mobile,54,3,862.64,4,3,2,432,Potential Loyalists
+1168,Paid Search,Desktop,74,3,862.75,3,3,2,332,Needs Attention
+570,Email,Desktop,109,1,862.94,2,1,2,212,Hibernating / Lost
+2650,Paid Search,Desktop,84,2,863.11,3,2,2,322,Needs Attention
+1469,Paid Search,Desktop,83,3,864.01,3,3,2,332,Needs Attention
+2620,Paid Search,Mobile,95,2,864.74,3,2,2,322,Needs Attention
+2430,Paid Search,Mobile,6,2,864.84,5,2,2,522,Potential Loyalists
+2397,Email,Mobile,55,1,866.16,4,1,2,412,Recent Customers
+2541,Organic,Tablet,19,2,866.2,5,2,2,522,Potential Loyalists
+585,Email,Tablet,82,3,866.29,3,3,2,332,Needs Attention
+265,Social,Desktop,32,3,866.44,4,3,2,432,Potential Loyalists
+1790,Social,Mobile,81,2,867.14,3,2,2,322,Needs Attention
+1842,Social,Mobile,54,2,867.41,4,2,2,422,Potential Loyalists
+2903,Social,Tablet,215,2,868.48,1,2,2,122,About to Sleep
+840,Paid Search,Mobile,52,2,868.92,4,2,2,422,Potential Loyalists
+2912,Paid Search,Mobile,293,2,871.25,1,2,2,122,About to Sleep
+1110,Social,Desktop,63,3,872.69,3,3,2,332,Needs Attention
+2058,Paid Search,Tablet,129,3,872.86,2,3,2,232,Needs Attention
+1769,Email,Desktop,89,2,873.39,3,2,2,322,Needs Attention
+2111,Email,Tablet,245,4,875.12,1,4,2,142,At Risk (High Value)
+2141,Email,Desktop,38,1,875.48,4,1,2,412,Recent Customers
+567,Organic,Desktop,136,3,876.38,2,3,2,232,Needs Attention
+1194,Social,Desktop,210,2,877.91,1,2,2,122,About to Sleep
+2405,Paid Search,Desktop,131,4,878.47,2,4,2,242,At Risk (High Value)
+1308,Social,Desktop,9,2,880.8,5,2,2,522,Potential Loyalists
+1573,Email,Mobile,148,3,880.96,2,3,2,232,Needs Attention
+2210,Email,Tablet,15,2,881.57,5,2,2,522,Potential Loyalists
+1801,Social,Tablet,35,2,883.9,4,2,2,422,Potential Loyalists
+905,Social,Tablet,21,3,884.83,5,3,2,532,Potential Loyalists
+378,Paid Search,Tablet,3,1,885.44,5,1,2,512,Recent Customers
+2800,Paid Search,Tablet,65,2,886.39,3,2,2,322,Needs Attention
+2341,Paid Search,Tablet,24,1,886.68,5,1,2,512,Recent Customers
+2075,Paid Search,Desktop,155,3,887.76,2,3,2,232,Needs Attention
+1782,Email,Mobile,91,2,888.43,3,2,2,322,Needs Attention
+2488,Organic,Desktop,108,2,888.43,2,2,2,222,Needs Attention
+2288,Organic,Tablet,242,2,890.36,1,2,2,122,About to Sleep
+541,Social,Tablet,249,2,891.96,1,2,2,122,About to Sleep
+939,Social,Desktop,195,1,893.82,1,1,2,112,Hibernating / Lost
+1409,Social,Desktop,262,2,894.92,1,2,2,122,About to Sleep
+1224,Social,Mobile,93,2,897.0,3,2,2,322,Needs Attention
+697,Social,Tablet,43,2,898.8,4,2,2,422,Potential Loyalists
+423,Paid Search,Tablet,117,3,899.28,2,3,2,232,Needs Attention
+2176,Paid Search,Desktop,334,1,900.18,1,1,2,112,Hibernating / Lost
+2613,Email,Desktop,93,1,901.44,3,1,2,312,Hibernating / Lost
+1969,Email,Desktop,149,2,902.24,2,2,2,222,Needs Attention
+2215,Organic,Tablet,89,2,902.86,3,2,2,322,Needs Attention
+752,Organic,Tablet,178,3,902.92,2,3,2,232,Needs Attention
+886,Social,Desktop,7,1,904.0,5,1,2,512,Recent Customers
+923,Organic,Tablet,209,2,907.7,1,2,2,122,About to Sleep
+1259,Organic,Tablet,232,1,910.0,1,1,2,112,Hibernating / Lost
+1937,Organic,Tablet,45,2,911.02,4,2,2,422,Potential Loyalists
+2299,Email,Tablet,18,2,911.03,5,2,2,522,Potential Loyalists
+2920,Social,Tablet,216,2,911.38,1,2,2,122,About to Sleep
+1519,Organic,Tablet,96,4,912.17,3,4,2,342,Loyal Customers
+2080,Email,Mobile,12,3,912.67,5,3,2,532,Potential Loyalists
+2537,Organic,Desktop,240,1,915.3,1,1,2,112,Hibernating / Lost
+1355,Organic,Mobile,54,4,916.58,4,4,2,442,Loyal Customers
+2640,Organic,Tablet,5,2,916.73,5,2,2,522,Potential Loyalists
+2251,Email,Desktop,14,3,917.64,5,3,2,532,Potential Loyalists
+465,Paid Search,Desktop,97,4,918.09,3,4,2,342,Loyal Customers
+1828,Social,Mobile,102,3,918.24,3,3,2,332,Needs Attention
+2692,Organic,Desktop,45,2,918.92,4,2,2,422,Potential Loyalists
+2361,Paid Search,Tablet,69,2,919.31,3,2,2,322,Needs Attention
+2083,Social,Desktop,96,2,922.62,3,2,2,322,Needs Attention
+2400,Social,Desktop,178,1,923.88,2,1,2,212,Hibernating / Lost
+1721,Social,Mobile,60,3,927.35,3,3,2,332,Needs Attention
+1109,Paid Search,Mobile,151,3,928.86,2,3,2,232,Needs Attention
+2116,Social,Desktop,64,3,930.63,3,3,2,332,Needs Attention
+2566,Social,Mobile,196,1,931.62,1,1,2,112,Hibernating / Lost
+446,Social,Mobile,59,3,936.41,3,3,2,332,Needs Attention
+789,Organic,Desktop,242,2,938.77,1,2,2,122,About to Sleep
+2037,Paid Search,Desktop,183,1,939.68,2,1,2,212,Hibernating / Lost
+2601,Paid Search,Tablet,223,2,939.84,1,2,2,122,About to Sleep
+1760,Paid Search,Tablet,73,3,940.11,3,3,2,332,Needs Attention
+2200,Email,Desktop,76,3,943.02,3,3,2,332,Needs Attention
+1517,Organic,Mobile,86,6,943.97,3,5,2,352,Loyal Customers
+1373,Paid Search,Mobile,41,3,944.35,4,3,2,432,Potential Loyalists
+643,Email,Mobile,20,2,945.76,5,2,2,522,Potential Loyalists
+608,Social,Mobile,19,3,947.06,5,3,2,532,Potential Loyalists
+2328,Email,Desktop,125,1,947.94,2,1,2,212,Hibernating / Lost
+1897,Social,Desktop,65,2,948.97,3,2,2,322,Needs Attention
+2603,Social,Desktop,73,1,950.76,3,1,2,312,Hibernating / Lost
+958,Email,Desktop,242,2,951.83,1,2,2,122,About to Sleep
+816,Paid Search,Mobile,185,2,953.37,2,2,2,222,Needs Attention
+1417,Paid Search,Tablet,19,3,953.77,5,3,2,532,Potential Loyalists
+2985,Email,Mobile,112,1,953.84,2,1,2,212,Hibernating / Lost
+2922,Organic,Tablet,52,2,953.98,4,2,2,422,Potential Loyalists
+1335,Social,Desktop,40,5,955.02,4,4,2,442,Loyal Customers
+2423,Paid Search,Tablet,139,1,955.4,2,1,2,212,Hibernating / Lost
+2130,Paid Search,Desktop,87,2,955.7,3,2,2,322,Needs Attention
+1999,Social,Desktop,64,4,956.04,3,4,2,342,Loyal Customers
+676,Social,Desktop,55,3,956.67,4,3,2,432,Potential Loyalists
+2523,Social,Mobile,210,2,956.72,1,2,2,122,About to Sleep
+718,Social,Desktop,12,3,956.84,5,3,2,532,Potential Loyalists
+2109,Social,Desktop,230,2,957.61,1,2,2,122,About to Sleep
+1821,Organic,Desktop,12,2,957.92,5,2,2,522,Potential Loyalists
+1632,Email,Desktop,47,1,958.78,4,1,2,412,Recent Customers
+688,Paid Search,Tablet,40,3,958.84,4,3,2,432,Potential Loyalists
+258,Organic,Mobile,134,5,959.93,2,4,2,242,At Risk (High Value)
+2958,Paid Search,Desktop,261,2,960.76,1,2,2,122,About to Sleep
+2717,Organic,Desktop,298,1,960.84,1,1,2,112,Hibernating / Lost
+1414,Email,Mobile,246,2,960.84,1,2,2,122,About to Sleep
+1758,Social,Desktop,121,3,961.24,2,3,2,232,Needs Attention
+875,Paid Search,Mobile,168,2,961.48,2,2,2,222,Needs Attention
+2519,Paid Search,Mobile,99,3,961.6,3,3,2,332,Needs Attention
+2848,Paid Search,Tablet,144,1,961.71,2,1,2,212,Hibernating / Lost
+2752,Paid Search,Desktop,153,1,962.4,2,1,2,212,Hibernating / Lost
+2983,Paid Search,Mobile,194,1,963.96,1,1,2,112,Hibernating / Lost
+1898,Email,Desktop,79,2,966.35,3,2,2,322,Needs Attention
+2418,Organic,Tablet,170,2,968.29,2,2,2,222,Needs Attention
+2560,Paid Search,Tablet,247,3,969.68,1,3,2,132,About to Sleep
+1734,Paid Search,Desktop,13,1,970.42,5,1,2,512,Recent Customers
+2057,Social,Tablet,91,3,971.3,3,3,2,332,Needs Attention
+792,Social,Desktop,237,1,971.64,1,1,2,112,Hibernating / Lost
+954,Paid Search,Desktop,13,4,972.05,5,4,2,542,Loyal Customers
+743,Organic,Mobile,163,2,976.22,2,2,2,222,Needs Attention
+882,Paid Search,Desktop,304,2,976.85,1,2,2,122,About to Sleep
+685,Organic,Mobile,126,2,977.19,2,2,2,222,Needs Attention
+2643,Paid Search,Tablet,145,1,977.96,2,1,2,212,Hibernating / Lost
+1618,Social,Tablet,349,1,979.35,1,1,2,112,Hibernating / Lost
+2891,Organic,Desktop,201,2,981.28,1,2,2,122,About to Sleep
+1481,Email,Mobile,34,4,981.58,4,4,2,442,Loyal Customers
+1562,Email,Tablet,86,3,982.59,3,3,2,332,Needs Attention
+1438,Organic,Tablet,184,3,986.0,2,3,2,232,Needs Attention
+2982,Paid Search,Mobile,41,2,986.76,4,2,2,422,Potential Loyalists
+1565,Paid Search,Mobile,48,2,986.9,4,2,2,422,Potential Loyalists
+1105,Organic,Desktop,6,3,987.29,5,3,2,532,Potential Loyalists
+2592,Social,Mobile,30,3,990.82,4,3,2,432,Potential Loyalists
+1569,Organic,Tablet,58,2,991.93,3,2,2,322,Needs Attention
+1838,Email,Desktop,208,2,992.1,1,2,2,122,About to Sleep
+207,Paid Search,Mobile,126,3,992.17,2,3,2,232,Needs Attention
+2638,Email,Mobile,23,2,992.89,5,2,2,522,Potential Loyalists
+1171,Email,Tablet,334,1,993.22,1,1,2,112,Hibernating / Lost
+1133,Organic,Tablet,142,1,994.64,2,1,2,212,Hibernating / Lost
+1222,Paid Search,Desktop,249,2,995.34,1,2,2,122,About to Sleep
+838,Paid Search,Mobile,19,2,995.86,5,2,2,522,Potential Loyalists
+1199,Paid Search,Mobile,28,3,996.56,4,3,2,432,Potential Loyalists
+440,Social,Mobile,179,2,997.95,2,2,2,222,Needs Attention
+2873,Social,Mobile,4,1,998.08,5,1,2,512,Recent Customers
+2931,Social,Mobile,337,1,998.16,1,1,2,112,Hibernating / Lost
+2414,Paid Search,Desktop,70,1,998.46,3,1,2,312,Hibernating / Lost
+559,Paid Search,Desktop,181,3,998.93,2,3,2,232,Needs Attention
+2607,Paid Search,Tablet,23,3,999.37,5,3,2,532,Potential Loyalists
+2663,Email,Desktop,49,2,999.66,4,2,2,422,Potential Loyalists
+2377,Email,Mobile,122,2,999.93,2,2,2,222,Needs Attention
+1831,Social,Desktop,77,2,999.95,3,2,2,322,Needs Attention
+1063,Paid Search,Desktop,5,3,1002.19,5,3,2,532,Potential Loyalists
+457,Email,Desktop,185,4,1002.28,2,4,2,242,At Risk (High Value)
+2544,Organic,Desktop,30,2,1002.72,4,2,2,422,Potential Loyalists
+278,Social,Desktop,68,5,1003.4,3,4,2,342,Loyal Customers
+1840,Paid Search,Mobile,169,2,1003.51,2,2,2,222,Needs Attention
+2442,Paid Search,Mobile,281,1,1005.95,1,1,2,112,Hibernating / Lost
+1659,Social,Desktop,159,3,1006.56,2,3,2,232,Needs Attention
+1260,Organic,Tablet,25,2,1006.8,5,2,2,522,Potential Loyalists
+2422,Email,Desktop,279,2,1007.86,1,2,2,122,About to Sleep
+2300,Organic,Mobile,68,2,1008.92,3,2,2,322,Needs Attention
+2693,Email,Mobile,270,1,1011.05,1,1,2,112,Hibernating / Lost
+856,Email,Desktop,21,2,1014.33,5,2,2,522,Potential Loyalists
+377,Social,Mobile,86,2,1014.96,3,2,2,322,Needs Attention
+1494,Organic,Desktop,308,2,1015.68,1,2,2,122,About to Sleep
+1016,Organic,Mobile,128,3,1015.8,2,3,2,232,Needs Attention
+2008,Email,Mobile,156,2,1017.52,2,2,2,222,Needs Attention
+1994,Social,Tablet,103,2,1018.25,3,2,2,322,Needs Attention
+547,Social,Desktop,95,3,1019.4,3,3,2,332,Needs Attention
+2852,Email,Tablet,16,2,1019.8,5,2,2,522,Potential Loyalists
+2383,Social,Desktop,84,3,1020.81,3,3,2,332,Needs Attention
+940,Email,Tablet,88,3,1022.86,3,3,2,332,Needs Attention
+1058,Social,Desktop,85,3,1023.43,3,3,2,332,Needs Attention
+1657,Social,Desktop,129,2,1025.33,2,2,2,222,Needs Attention
+2119,Social,Mobile,178,3,1026.89,2,3,2,232,Needs Attention
+1427,Social,Mobile,140,2,1029.08,2,2,3,223,Needs Attention
+1024,Organic,Desktop,259,3,1029.63,1,3,3,133,About to Sleep
+1108,Social,Desktop,1,3,1029.96,5,3,3,533,Potential Loyalists
+2690,Social,Tablet,1,4,1031.32,5,4,3,543,Loyal Customers
+2914,Email,Desktop,195,2,1032.26,1,2,3,123,About to Sleep
+1558,Email,Mobile,102,3,1032.54,3,3,3,333,Needs Attention
+2517,Organic,Mobile,190,1,1036.95,1,1,3,113,Hibernating / Lost
+271,Paid Search,Mobile,233,3,1037.01,1,3,3,133,About to Sleep
+1789,Email,Mobile,233,1,1041.63,1,1,3,113,Hibernating / Lost
+1603,Social,Desktop,5,3,1045.28,5,3,3,533,Potential Loyalists
+2074,Organic,Mobile,88,3,1045.34,3,3,3,333,Needs Attention
+1744,Social,Mobile,6,3,1046.58,5,3,3,533,Potential Loyalists
+188,Organic,Tablet,49,6,1046.77,4,5,3,453,Loyal Customers
+1908,Email,Desktop,142,2,1046.78,2,2,3,223,Needs Attention
+811,Paid Search,Tablet,3,3,1047.6,5,3,3,533,Potential Loyalists
+1964,Social,Desktop,33,2,1048.43,4,2,3,423,Potential Loyalists
+2406,Paid Search,Tablet,24,1,1049.95,5,1,3,513,Recent Customers
+2784,Email,Tablet,314,1,1050.21,1,1,3,113,Hibernating / Lost
+2974,Organic,Desktop,18,2,1051.04,5,2,3,523,Potential Loyalists
+2053,Email,Tablet,5,2,1051.98,5,2,3,523,Potential Loyalists
+2850,Email,Tablet,231,1,1052.07,1,1,3,113,Hibernating / Lost
+1739,Social,Mobile,73,2,1052.11,3,2,3,323,Needs Attention
+185,Paid Search,Tablet,78,3,1053.07,3,3,3,333,Needs Attention
+1634,Paid Search,Mobile,184,2,1053.95,2,2,3,223,Needs Attention
+611,Social,Mobile,145,2,1055.75,2,2,3,223,Needs Attention
+1676,Organic,Tablet,14,2,1055.81,5,2,3,523,Potential Loyalists
+1251,Paid Search,Desktop,123,2,1056.33,2,2,3,223,Needs Attention
+2700,Organic,Tablet,4,2,1058.26,5,2,3,523,Potential Loyalists
+2947,Social,Desktop,67,2,1059.24,3,2,3,323,Needs Attention
+456,Organic,Desktop,11,3,1061.24,5,3,3,533,Potential Loyalists
+1209,Email,Tablet,53,1,1062.27,4,1,3,413,Recent Customers
+563,Social,Desktop,30,3,1062.82,4,3,3,433,Potential Loyalists
+1129,Social,Desktop,107,3,1063.22,2,3,3,233,Needs Attention
+1266,Paid Search,Tablet,12,3,1063.77,5,3,3,533,Potential Loyalists
+2163,Email,Mobile,8,1,1064.3,5,1,3,513,Recent Customers
+2436,Social,Desktop,10,5,1064.81,5,4,3,543,Loyal Customers
+1642,Email,Tablet,14,2,1066.35,5,2,3,523,Potential Loyalists
+1046,Social,Tablet,21,3,1067.18,5,3,3,533,Potential Loyalists
+2725,Paid Search,Tablet,83,2,1067.24,3,2,3,323,Needs Attention
+2097,Paid Search,Tablet,95,2,1067.25,3,2,3,323,Needs Attention
+201,Paid Search,Desktop,53,3,1067.85,4,3,3,433,Potential Loyalists
+843,Paid Search,Tablet,82,4,1069.57,3,4,3,343,Loyal Customers
+855,Paid Search,Tablet,44,2,1069.79,4,2,3,423,Potential Loyalists
+1069,Organic,Tablet,33,3,1070.95,4,3,3,433,Potential Loyalists
+1663,Email,Tablet,81,3,1071.0,3,3,3,333,Needs Attention
+1086,Organic,Tablet,75,2,1071.79,3,2,3,323,Needs Attention
+873,Email,Tablet,151,1,1071.96,2,1,3,213,Hibernating / Lost
+2070,Email,Tablet,116,3,1073.39,2,3,3,233,Needs Attention
+1185,Social,Mobile,118,2,1074.8,2,2,3,223,Needs Attention
+2859,Email,Tablet,272,2,1075.66,1,2,3,123,About to Sleep
+2108,Social,Desktop,109,2,1076.13,2,2,3,223,Needs Attention
+2778,Paid Search,Mobile,67,3,1076.15,3,3,3,333,Needs Attention
+2885,Paid Search,Desktop,61,2,1077.17,3,2,3,323,Needs Attention
+2504,Email,Mobile,49,2,1081.94,4,2,3,423,Potential Loyalists
+2349,Paid Search,Desktop,103,1,1082.08,3,1,3,313,Hibernating / Lost
+1173,Social,Tablet,3,4,1082.87,5,4,3,543,Loyal Customers
+2616,Organic,Desktop,158,2,1084.45,2,2,3,223,Needs Attention
+472,Organic,Tablet,27,6,1084.64,4,5,3,453,Loyal Customers
+920,Social,Desktop,157,3,1085.44,2,3,3,233,Needs Attention
+420,Organic,Mobile,29,3,1086.59,4,3,3,433,Potential Loyalists
+1102,Organic,Tablet,53,3,1087.18,4,3,3,433,Potential Loyalists
+2815,Organic,Desktop,51,3,1087.89,4,3,3,433,Potential Loyalists
+2552,Email,Mobile,6,3,1088.02,5,3,3,533,Potential Loyalists
+1799,Paid Search,Tablet,56,3,1088.85,4,3,3,433,Potential Loyalists
+2555,Email,Tablet,26,3,1089.6,4,3,3,433,Potential Loyalists
+1545,Social,Mobile,23,3,1090.23,5,3,3,533,Potential Loyalists
+1679,Organic,Tablet,55,1,1091.92,4,2,3,423,Potential Loyalists
+1022,Paid Search,Desktop,36,3,1092.64,4,3,3,433,Potential Loyalists
+1934,Paid Search,Tablet,96,2,1093.09,3,2,3,323,Needs Attention
+1704,Email,Mobile,38,2,1093.14,4,2,3,423,Potential Loyalists
+553,Organic,Tablet,243,3,1093.96,1,3,3,133,About to Sleep
+335,Organic,Desktop,44,5,1095.09,4,4,3,443,Loyal Customers
+2018,Paid Search,Tablet,26,2,1097.98,4,2,3,423,Potential Loyalists
+2330,Paid Search,Tablet,8,2,1098.33,5,2,3,523,Potential Loyalists
+1136,Social,Tablet,33,3,1098.94,4,3,3,433,Potential Loyalists
+2446,Social,Tablet,182,2,1100.04,2,2,3,223,Needs Attention
+587,Paid Search,Tablet,35,3,1100.17,4,3,3,433,Potential Loyalists
+1346,Email,Tablet,48,4,1100.24,4,4,3,443,Loyal Customers
+2618,Organic,Tablet,175,1,1101.12,2,2,3,223,Needs Attention
+1362,Email,Mobile,46,3,1103.43,4,3,3,433,Potential Loyalists
+2774,Paid Search,Tablet,172,2,1103.89,2,2,3,223,Needs Attention
+2472,Paid Search,Tablet,207,2,1105.02,1,2,3,123,About to Sleep
+222,Email,Mobile,39,4,1108.22,4,4,3,443,Loyal Customers
+696,Social,Desktop,68,2,1108.78,3,2,3,323,Needs Attention
+1324,Organic,Desktop,79,3,1111.78,3,3,3,333,Needs Attention
+1585,Email,Mobile,166,3,1112.45,2,3,3,233,Needs Attention
+1713,Organic,Desktop,192,2,1114.0,1,2,3,123,About to Sleep
+1981,Organic,Mobile,245,2,1114.31,1,2,3,123,About to Sleep
+984,Social,Tablet,203,2,1117.22,1,2,3,123,About to Sleep
+500,Organic,Desktop,208,2,1118.06,1,2,3,123,About to Sleep
+2927,Organic,Tablet,78,4,1120.17,3,4,3,343,Loyal Customers
+705,Email,Tablet,108,2,1120.56,2,2,3,223,Needs Attention
+1038,Paid Search,Mobile,204,4,1121.15,1,4,3,143,At Risk (High Value)
+1273,Email,Mobile,217,1,1122.9,1,2,3,123,About to Sleep
+2208,Email,Tablet,280,2,1123.14,1,2,3,123,About to Sleep
+1158,Email,Mobile,307,2,1124.29,1,2,3,123,About to Sleep
+2621,Email,Desktop,8,2,1128.17,5,2,3,523,Potential Loyalists
+1482,Organic,Desktop,57,3,1129.04,4,3,3,433,Potential Loyalists
+1052,Social,Desktop,32,3,1132.01,4,3,3,433,Potential Loyalists
+1286,Paid Search,Tablet,63,3,1133.17,3,3,3,333,Needs Attention
+695,Paid Search,Desktop,190,2,1134.17,1,2,3,123,About to Sleep
+2455,Social,Mobile,154,3,1135.56,2,3,3,233,Needs Attention
+1441,Social,Mobile,173,2,1136.2,2,2,3,223,Needs Attention
+2933,Paid Search,Mobile,158,1,1136.68,2,2,3,223,Needs Attention
+1206,Email,Tablet,136,2,1137.58,2,2,3,223,Needs Attention
+877,Paid Search,Desktop,168,4,1138.48,2,4,3,243,At Risk (High Value)
+2166,Paid Search,Tablet,281,2,1140.45,1,2,3,123,About to Sleep
+2345,Social,Desktop,5,3,1141.42,5,3,3,533,Potential Loyalists
+2704,Organic,Desktop,97,3,1142.83,3,3,3,333,Needs Attention
+2564,Email,Desktop,184,1,1143.72,2,2,3,223,Needs Attention
+2356,Organic,Tablet,160,2,1145.6,2,2,3,223,Needs Attention
+1651,Social,Mobile,140,2,1148.02,2,2,3,223,Needs Attention
+1950,Email,Desktop,104,3,1149.47,3,3,3,333,Needs Attention
+1696,Email,Tablet,165,3,1149.69,2,3,3,233,Needs Attention
+1577,Paid Search,Mobile,49,3,1149.96,4,3,3,433,Potential Loyalists
+1941,Organic,Mobile,177,3,1150.22,2,3,3,233,Needs Attention
+1684,Paid Search,Tablet,69,5,1151.2,3,4,3,343,Loyal Customers
+1025,Organic,Desktop,88,2,1152.12,3,2,3,323,Needs Attention
+385,Organic,Desktop,181,4,1153.04,2,4,3,243,At Risk (High Value)
+2180,Paid Search,Desktop,166,1,1154.0,2,2,3,223,Needs Attention
+2554,Social,Mobile,66,3,1154.72,3,3,3,333,Needs Attention
+1013,Email,Desktop,9,2,1155.35,5,2,3,523,Potential Loyalists
+1017,Social,Mobile,36,4,1155.98,4,4,3,443,Loyal Customers
+2867,Paid Search,Desktop,152,3,1157.46,2,3,3,233,Needs Attention
+692,Email,Tablet,17,4,1160.88,5,4,3,543,Loyal Customers
+1345,Organic,Mobile,317,1,1161.06,1,2,3,123,About to Sleep
+712,Email,Mobile,180,3,1162.73,2,3,3,233,Needs Attention
+1348,Social,Mobile,71,2,1163.3,3,2,3,323,Needs Attention
+575,Organic,Mobile,196,3,1163.83,1,3,3,133,About to Sleep
+1542,Email,Desktop,54,5,1164.57,4,4,3,443,Loyal Customers
+1332,Paid Search,Desktop,8,3,1165.22,5,3,3,533,Potential Loyalists
+777,Email,Desktop,18,4,1166.16,5,4,3,543,Loyal Customers
+2138,Email,Tablet,98,2,1167.56,3,2,3,323,Needs Attention
+1890,Social,Tablet,32,3,1167.73,4,3,3,433,Potential Loyalists
+2335,Organic,Mobile,31,1,1168.44,4,2,3,423,Potential Loyalists
+622,Social,Desktop,225,4,1168.97,1,4,3,143,At Risk (High Value)
+2034,Email,Tablet,296,2,1169.01,1,2,3,123,About to Sleep
+2687,Social,Desktop,21,3,1169.68,5,3,3,533,Potential Loyalists
+2065,Email,Desktop,141,1,1171.08,2,2,3,223,Needs Attention
+2183,Email,Mobile,31,3,1174.38,4,3,3,433,Potential Loyalists
+2310,Social,Desktop,191,2,1177.57,1,2,3,123,About to Sleep
+2787,Social,Mobile,53,2,1177.66,4,2,3,423,Potential Loyalists
+2680,Organic,Tablet,90,1,1179.87,3,2,3,323,Needs Attention
+496,Social,Desktop,102,3,1182.59,3,3,3,333,Needs Attention
+1593,Organic,Tablet,57,2,1182.7,3,2,3,323,Needs Attention
+1437,Email,Mobile,65,1,1184.08,3,2,3,323,Needs Attention
+851,Email,Mobile,28,3,1184.18,4,3,3,433,Potential Loyalists
+797,Email,Desktop,46,2,1185.36,4,2,3,423,Potential Loyalists
+2105,Organic,Desktop,25,2,1188.48,4,2,3,423,Potential Loyalists
+1810,Paid Search,Mobile,40,3,1188.66,4,3,3,433,Potential Loyalists
+2181,Organic,Tablet,27,2,1189.57,4,2,3,423,Potential Loyalists
+2878,Social,Desktop,35,2,1191.88,4,2,3,423,Potential Loyalists
+1425,Paid Search,Desktop,34,4,1192.12,4,4,3,443,Loyal Customers
+2893,Paid Search,Desktop,279,1,1192.68,1,2,3,123,About to Sleep
+1089,Organic,Desktop,53,2,1197.52,4,2,3,423,Potential Loyalists
+1971,Social,Desktop,72,2,1200.18,3,2,3,323,Needs Attention
+2032,Social,Mobile,309,2,1200.24,1,2,3,123,About to Sleep
+1175,Organic,Tablet,156,2,1200.45,2,2,3,223,Needs Attention
+699,Organic,Mobile,130,1,1200.78,2,2,3,223,Needs Attention
+2165,Paid Search,Tablet,73,3,1201.8,3,3,3,333,Needs Attention
+2247,Email,Mobile,203,1,1202.88,1,2,3,123,About to Sleep
+1365,Paid Search,Desktop,88,4,1202.98,3,4,3,343,Loyal Customers
+1187,Social,Desktop,33,3,1204.97,4,3,3,433,Potential Loyalists
+1196,Organic,Desktop,17,4,1205.06,5,4,3,543,Loyal Customers
+1321,Email,Desktop,19,5,1206.23,5,4,3,543,Loyal Customers
+1128,Paid Search,Mobile,84,2,1206.42,3,2,3,323,Needs Attention
+1078,Paid Search,Tablet,1,4,1206.42,5,4,3,543,Loyal Customers
+2490,Social,Tablet,16,4,1211.06,5,4,3,543,Loyal Customers
+1350,Organic,Mobile,37,4,1212.14,4,4,3,443,Loyal Customers
+510,Social,Desktop,19,5,1212.64,5,4,3,543,Loyal Customers
+2844,Email,Mobile,101,2,1213.29,3,2,3,323,Needs Attention
+2549,Organic,Desktop,189,1,1220.4,1,2,3,123,About to Sleep
+2374,Organic,Desktop,150,2,1220.98,2,2,3,223,Needs Attention
+2459,Social,Tablet,14,3,1223.41,5,3,3,533,Potential Loyalists
+1381,Email,Tablet,63,3,1225.9,3,3,3,333,Needs Attention
+2754,Social,Desktop,88,4,1229.7,3,4,3,343,Loyal Customers
+473,Email,Desktop,29,3,1232.3,4,3,3,433,Potential Loyalists
+2253,Paid Search,Desktop,228,1,1232.6,1,2,3,123,About to Sleep
+2463,Paid Search,Desktop,322,1,1234.14,1,2,3,123,About to Sleep
+2376,Email,Desktop,214,1,1234.38,1,2,3,123,About to Sleep
+717,Paid Search,Desktop,124,1,1236.48,2,2,3,223,Needs Attention
+1343,Email,Tablet,111,5,1236.83,2,4,3,243,At Risk (High Value)
+2089,Email,Tablet,156,3,1238.43,2,3,3,233,Needs Attention
+900,Organic,Desktop,216,2,1239.57,1,2,3,123,About to Sleep
+1430,Social,Desktop,210,2,1241.03,1,2,3,123,About to Sleep
+2329,Social,Mobile,164,2,1242.26,2,2,3,223,Needs Attention
+1255,Paid Search,Mobile,295,2,1242.95,1,2,3,123,About to Sleep
+2177,Organic,Mobile,90,3,1244.2,3,3,3,333,Needs Attention
+2190,Email,Mobile,36,2,1245.68,4,2,3,423,Potential Loyalists
+1486,Email,Mobile,178,1,1247.43,2,2,3,223,Needs Attention
+2707,Organic,Mobile,112,3,1248.06,2,3,3,233,Needs Attention
+437,Email,Tablet,29,4,1248.15,4,4,3,443,Loyal Customers
+1891,Email,Tablet,89,4,1249.04,3,4,3,343,Loyal Customers
+2358,Social,Tablet,96,2,1249.38,3,2,3,323,Needs Attention
+1270,Organic,Tablet,8,3,1252.44,5,3,3,533,Potential Loyalists
+1097,Paid Search,Desktop,151,4,1258.33,2,4,3,243,At Risk (High Value)
+1241,Email,Mobile,29,2,1260.0,4,2,3,423,Potential Loyalists
+719,Organic,Desktop,13,1,1260.6,5,2,3,523,Potential Loyalists
+171,Email,Mobile,92,5,1260.87,3,4,3,343,Loyal Customers
+324,Email,Tablet,80,3,1261.85,3,3,3,333,Needs Attention
+318,Email,Tablet,46,3,1263.38,4,3,3,433,Potential Loyalists
+2662,Social,Tablet,349,1,1263.75,1,2,3,123,About to Sleep
+996,Email,Tablet,43,3,1264.21,4,3,3,433,Potential Loyalists
+879,Social,Tablet,127,3,1264.31,2,3,3,233,Needs Attention
+2220,Social,Tablet,94,3,1264.35,3,3,3,333,Needs Attention
+2278,Social,Mobile,55,3,1265.67,4,3,3,433,Potential Loyalists
+1648,Email,Mobile,175,1,1266.18,2,2,3,223,Needs Attention
+1719,Paid Search,Mobile,59,2,1266.3,3,2,3,323,Needs Attention
+2225,Paid Search,Mobile,96,2,1267.0,3,2,3,323,Needs Attention
+2721,Email,Mobile,247,2,1267.28,1,2,3,123,About to Sleep
+199,Paid Search,Mobile,123,6,1269.13,2,5,3,253,At Risk (High Value)
+361,Email,Desktop,42,2,1269.22,4,2,3,423,Potential Loyalists
+1443,Email,Tablet,168,3,1272.73,2,3,3,233,Needs Attention
+2477,Email,Mobile,59,3,1274.02,3,3,3,333,Needs Attention
+2272,Social,Tablet,183,2,1274.04,2,2,3,223,Needs Attention
+417,Email,Mobile,65,3,1274.41,3,3,3,333,Needs Attention
+2198,Social,Desktop,196,2,1275.29,1,2,3,123,About to Sleep
+1413,Email,Desktop,134,2,1278.16,2,2,3,223,Needs Attention
+2518,Social,Tablet,47,2,1279.2,4,2,3,423,Potential Loyalists
+2832,Social,Tablet,142,1,1281.18,2,2,3,223,Needs Attention
+1440,Organic,Desktop,273,1,1281.39,1,2,3,123,About to Sleep
+1735,Organic,Mobile,31,2,1281.93,4,3,3,433,Potential Loyalists
+1117,Organic,Desktop,267,1,1282.89,1,2,3,123,About to Sleep
+704,Social,Tablet,1,5,1284.65,5,4,3,543,Loyal Customers
+1975,Paid Search,Desktop,28,2,1285.55,4,3,3,433,Potential Loyalists
+854,Paid Search,Mobile,118,3,1285.66,2,3,3,233,Needs Attention
+2012,Social,Desktop,113,2,1286.22,2,3,3,233,Needs Attention
+1183,Social,Tablet,21,2,1286.3,5,3,3,533,Potential Loyalists
+684,Paid Search,Tablet,77,5,1287.07,3,4,3,343,Loyal Customers
+918,Email,Tablet,319,1,1288.44,1,2,3,123,About to Sleep
+2724,Organic,Desktop,18,3,1288.89,5,3,3,533,Potential Loyalists
+2938,Paid Search,Tablet,350,1,1289.36,1,2,3,123,About to Sleep
+560,Social,Mobile,126,3,1290.15,2,3,3,233,Needs Attention
+2461,Social,Mobile,275,1,1296.0,1,2,3,123,About to Sleep
+380,Email,Mobile,73,3,1298.59,3,3,3,333,Needs Attention
+299,Email,Tablet,46,3,1299.19,4,3,3,433,Potential Loyalists
+1795,Organic,Tablet,104,4,1300.06,3,4,3,343,Loyal Customers
+518,Organic,Desktop,198,4,1301.53,1,4,3,143,At Risk (High Value)
+829,Organic,Desktop,210,4,1302.35,1,4,3,143,At Risk (High Value)
+1166,Social,Mobile,30,3,1305.49,4,3,3,433,Potential Loyalists
+1909,Email,Tablet,2,3,1306.18,5,3,3,533,Potential Loyalists
+2645,Email,Mobile,42,2,1308.38,4,3,3,433,Potential Loyalists
+637,Email,Mobile,54,5,1310.14,4,4,3,443,Loyal Customers
+1439,Organic,Desktop,112,2,1312.77,2,3,3,233,Needs Attention
+1256,Social,Mobile,3,3,1312.79,5,3,3,533,Potential Loyalists
+977,Social,Desktop,52,1,1313.6,4,2,3,423,Potential Loyalists
+823,Social,Desktop,107,2,1314.75,2,3,3,233,Needs Attention
+720,Social,Mobile,11,3,1316.93,5,3,3,533,Potential Loyalists
+2789,Social,Tablet,76,3,1318.46,3,3,3,333,Needs Attention
+1955,Email,Mobile,17,3,1319.97,5,3,3,533,Potential Loyalists
+1738,Email,Desktop,57,4,1319.97,3,4,3,343,Loyal Customers
+89,Social,Tablet,48,3,1320.48,4,3,3,433,Potential Loyalists
+115,Paid Search,Desktop,103,5,1324.59,3,4,3,343,Loyal Customers
+1984,Email,Mobile,34,2,1326.51,4,3,3,433,Potential Loyalists
+2147,Paid Search,Tablet,143,3,1326.62,2,3,3,233,Needs Attention
+1464,Organic,Mobile,55,4,1327.37,4,4,3,443,Loyal Customers
+1673,Social,Desktop,42,2,1327.55,4,3,3,433,Potential Loyalists
+375,Social,Mobile,26,5,1327.71,4,4,3,443,Loyal Customers
+662,Paid Search,Tablet,2,4,1329.5,5,4,3,543,Loyal Customers
+620,Paid Search,Desktop,29,5,1335.55,4,4,3,443,Loyal Customers
+902,Email,Tablet,27,3,1335.74,4,3,3,433,Potential Loyalists
+1826,Email,Mobile,25,2,1336.45,5,3,3,533,Potential Loyalists
+2882,Social,Desktop,67,1,1337.01,3,2,3,323,Needs Attention
+957,Paid Search,Desktop,157,4,1338.49,2,4,3,243,At Risk (High Value)
+1538,Organic,Desktop,18,4,1339.34,5,4,3,543,Loyal Customers
+1990,Organic,Desktop,297,1,1340.79,1,2,3,123,About to Sleep
+702,Social,Tablet,182,2,1342.3,2,3,3,233,Needs Attention
+2886,Email,Tablet,201,3,1346.03,1,3,3,133,About to Sleep
+1104,Paid Search,Tablet,257,1,1346.19,1,2,3,123,About to Sleep
+618,Paid Search,Mobile,80,3,1348.88,3,3,3,333,Needs Attention
+2627,Social,Mobile,101,1,1349.6,3,2,3,323,Needs Attention
+2016,Organic,Tablet,33,2,1350.3,4,3,3,433,Potential Loyalists
+540,Social,Tablet,151,2,1350.7,2,3,3,233,Needs Attention
+1062,Paid Search,Desktop,162,3,1350.91,2,3,3,233,Needs Attention
+1497,Social,Tablet,100,1,1354.77,3,2,3,323,Needs Attention
+909,Paid Search,Tablet,27,1,1358.64,4,2,3,423,Potential Loyalists
+1802,Social,Desktop,52,2,1359.12,4,3,3,433,Potential Loyalists
+396,Organic,Mobile,13,4,1360.21,5,4,3,543,Loyal Customers
+2622,Social,Tablet,200,2,1360.78,1,3,3,133,About to Sleep
+1748,Email,Desktop,192,3,1361.68,1,3,3,133,About to Sleep
+1731,Email,Tablet,94,3,1362.94,3,3,3,333,Needs Attention
+769,Email,Tablet,19,4,1364.7,5,4,3,543,Loyal Customers
+1820,Organic,Desktop,129,2,1366.36,2,3,3,233,Needs Attention
+1833,Paid Search,Desktop,13,1,1367.6,5,2,3,523,Potential Loyalists
+983,Email,Desktop,24,3,1368.73,5,3,3,533,Potential Loyalists
+1244,Email,Desktop,53,4,1369.87,4,4,3,443,Loyal Customers
+2609,Paid Search,Desktop,156,3,1370.42,2,3,3,233,Needs Attention
+534,Email,Desktop,49,3,1373.14,4,3,3,433,Potential Loyalists
+2902,Organic,Desktop,312,1,1373.48,1,2,3,123,About to Sleep
+987,Paid Search,Mobile,148,3,1373.65,2,3,3,233,Needs Attention
+1709,Email,Mobile,141,2,1374.16,2,3,3,233,Needs Attention
+1277,Social,Desktop,170,4,1375.19,2,4,3,243,At Risk (High Value)
+1358,Social,Desktop,38,2,1375.48,4,3,3,433,Potential Loyalists
+367,Email,Tablet,94,5,1378.19,3,4,3,343,Loyal Customers
+621,Paid Search,Tablet,174,3,1379.85,2,3,3,233,Needs Attention
+2427,Email,Tablet,153,2,1379.94,2,3,3,233,Needs Attention
+1189,Paid Search,Mobile,4,1,1380.24,5,2,3,523,Potential Loyalists
+814,Organic,Desktop,135,4,1380.69,2,4,3,243,At Risk (High Value)
+531,Organic,Tablet,112,4,1380.97,2,4,3,243,At Risk (High Value)
+2148,Organic,Desktop,185,2,1381.76,2,3,3,233,Needs Attention
+309,Social,Desktop,111,4,1385.51,2,4,3,243,At Risk (High Value)
+411,Email,Mobile,20,4,1385.67,5,4,3,543,Loyal Customers
+1039,Email,Mobile,147,3,1388.13,2,3,3,233,Needs Attention
+252,Email,Mobile,48,2,1388.38,4,3,3,433,Potential Loyalists
+2340,Email,Desktop,68,3,1389.0,3,3,3,333,Needs Attention
+2734,Organic,Desktop,137,2,1389.36,2,3,3,233,Needs Attention
+1387,Organic,Mobile,96,2,1389.62,3,3,3,333,Needs Attention
+1234,Social,Mobile,44,5,1389.65,4,5,3,453,Loyal Customers
+502,Social,Tablet,1,3,1390.72,5,3,3,533,Potential Loyalists
+2673,Paid Search,Mobile,40,3,1391.65,4,3,3,433,Potential Loyalists
+1904,Email,Desktop,106,2,1392.38,2,3,3,233,Needs Attention
+680,Email,Mobile,40,4,1393.55,4,4,3,443,Loyal Customers
+1584,Paid Search,Desktop,63,1,1393.68,3,2,3,323,Needs Attention
+2775,Organic,Mobile,138,4,1395.7,2,4,3,243,At Risk (High Value)
+190,Paid Search,Tablet,55,6,1397.9,4,5,3,453,Loyal Customers
+1564,Paid Search,Mobile,125,2,1398.16,2,3,3,233,Needs Attention
+2179,Social,Mobile,12,2,1399.3,5,3,3,533,Potential Loyalists
+2304,Organic,Desktop,218,1,1404.65,1,2,3,123,About to Sleep
+2976,Social,Desktop,273,2,1405.92,1,3,3,133,About to Sleep
+681,Paid Search,Desktop,43,2,1406.82,4,3,3,433,Potential Loyalists
+827,Social,Mobile,239,1,1408.04,1,2,3,123,About to Sleep
+2625,Email,Desktop,43,2,1408.93,4,3,3,433,Potential Loyalists
+2586,Email,Tablet,218,2,1409.9,1,3,3,133,About to Sleep
+1225,Paid Search,Tablet,55,2,1412.14,4,3,3,433,Potential Loyalists
+1885,Organic,Desktop,221,2,1412.77,1,3,3,133,About to Sleep
+1341,Paid Search,Tablet,136,3,1415.73,2,3,3,233,Needs Attention
+1447,Paid Search,Desktop,56,3,1416.14,4,3,3,433,Potential Loyalists
+1015,Paid Search,Desktop,242,2,1416.73,1,3,3,133,About to Sleep
+1894,Organic,Desktop,64,4,1418.83,3,4,3,343,Loyal Customers
+458,Social,Tablet,10,4,1419.2,5,4,3,543,Loyal Customers
+617,Organic,Tablet,224,1,1420.14,1,2,3,123,About to Sleep
+1391,Organic,Tablet,15,3,1421.56,5,3,3,533,Potential Loyalists
+2597,Paid Search,Tablet,73,2,1422.66,3,3,3,333,Needs Attention
+2133,Organic,Tablet,209,2,1423.42,1,3,3,133,About to Sleep
+2495,Organic,Tablet,34,3,1423.57,4,3,3,433,Potential Loyalists
+2394,Email,Tablet,132,3,1425.19,2,3,3,233,Needs Attention
+522,Email,Mobile,164,3,1425.29,2,3,3,233,Needs Attention
+1081,Email,Tablet,17,2,1425.51,5,3,3,533,Potential Loyalists
+2096,Email,Mobile,296,1,1428.0,1,2,3,123,About to Sleep
+196,Paid Search,Desktop,4,4,1429.33,5,4,3,543,Loyal Customers
+2191,Organic,Desktop,98,2,1430.22,3,3,3,333,Needs Attention
+2211,Paid Search,Mobile,281,1,1431.18,1,2,3,123,About to Sleep
+320,Email,Tablet,112,4,1431.7,2,4,3,243,At Risk (High Value)
+2033,Social,Desktop,212,4,1432.02,1,4,3,143,At Risk (High Value)
+1893,Organic,Mobile,22,3,1432.77,5,3,3,533,Potential Loyalists
+346,Paid Search,Mobile,109,2,1434.01,2,3,3,233,Needs Attention
+1612,Paid Search,Tablet,90,2,1435.14,3,3,3,333,Needs Attention
+301,Email,Desktop,147,4,1437.59,2,4,3,243,At Risk (High Value)
+1936,Paid Search,Desktop,38,4,1437.81,4,4,3,443,Loyal Customers
+2619,Organic,Desktop,50,2,1439.24,4,3,3,433,Potential Loyalists
+733,Paid Search,Mobile,61,5,1439.44,3,5,3,353,Loyal Customers
+1574,Paid Search,Desktop,96,5,1442.54,3,5,3,353,Loyal Customers
+1268,Social,Mobile,171,2,1443.97,2,3,3,233,Needs Attention
+2134,Paid Search,Mobile,2,2,1444.5,5,3,3,533,Potential Loyalists
+1615,Social,Tablet,199,3,1444.6,1,3,3,133,About to Sleep
+2487,Email,Mobile,33,1,1448.58,4,2,3,423,Potential Loyalists
+2973,Organic,Mobile,78,1,1450.89,3,2,3,323,Needs Attention
+2975,Email,Desktop,122,2,1452.58,2,3,3,233,Needs Attention
+355,Email,Desktop,17,6,1452.82,5,5,3,553,Loyal Customers
+1213,Social,Desktop,81,3,1455.78,3,3,3,333,Needs Attention
+835,Paid Search,Mobile,81,4,1457.2,3,4,3,343,Loyal Customers
+2936,Social,Desktop,12,2,1457.72,5,3,3,533,Potential Loyalists
+1822,Organic,Mobile,116,4,1457.82,2,4,3,243,At Risk (High Value)
+1404,Social,Desktop,69,3,1458.27,3,3,3,333,Needs Attention
+815,Paid Search,Mobile,6,2,1459.45,5,3,3,533,Potential Loyalists
+2263,Organic,Mobile,145,2,1461.37,2,3,3,233,Needs Attention
+2728,Email,Desktop,24,4,1463.15,5,4,3,543,Loyal Customers
+760,Social,Desktop,264,2,1464.94,1,3,3,133,About to Sleep
+117,Social,Desktop,38,8,1466.19,4,5,3,453,Loyal Customers
+1688,Social,Desktop,96,2,1466.33,3,3,3,333,Needs Attention
+264,Organic,Desktop,55,5,1466.5,4,5,3,453,Loyal Customers
+526,Social,Desktop,16,4,1466.55,5,4,3,543,Loyal Customers
+2481,Paid Search,Desktop,126,2,1467.86,2,3,3,233,Needs Attention
+2908,Paid Search,Desktop,45,4,1469.47,4,4,3,443,Loyal Customers
+583,Social,Tablet,6,4,1470.71,5,4,3,543,Loyal Customers
+2483,Social,Desktop,114,4,1471.83,2,4,3,243,At Risk (High Value)
+2139,Social,Mobile,17,3,1473.08,5,3,3,533,Potential Loyalists
+1291,Email,Tablet,314,2,1474.29,1,3,3,133,About to Sleep
+2252,Organic,Desktop,24,4,1475.22,5,4,3,543,Loyal Customers
+1880,Email,Tablet,57,2,1475.89,4,3,3,433,Potential Loyalists
+511,Email,Mobile,13,4,1476.23,5,4,3,543,Loyal Customers
+2151,Paid Search,Mobile,96,2,1480.46,3,3,3,333,Needs Attention
+1214,Paid Search,Mobile,223,2,1480.92,1,3,3,133,About to Sleep
+1337,Social,Desktop,4,2,1481.3,5,3,3,533,Potential Loyalists
+1540,Paid Search,Tablet,117,3,1482.33,2,3,3,233,Needs Attention
+2367,Organic,Tablet,15,4,1483.58,5,4,3,543,Loyal Customers
+724,Paid Search,Mobile,155,3,1484.85,2,3,3,233,Needs Attention
+614,Email,Desktop,61,6,1485.31,3,5,3,353,Loyal Customers
+2854,Organic,Mobile,50,3,1487.82,4,3,3,433,Potential Loyalists
+1843,Organic,Mobile,110,3,1492.47,2,3,3,233,Needs Attention
+1614,Organic,Desktop,126,4,1493.84,2,4,3,243,At Risk (High Value)
+1599,Social,Desktop,99,2,1496.75,3,3,3,333,Needs Attention
+1886,Organic,Tablet,53,2,1497.0,4,3,3,433,Potential Loyalists
+412,Email,Tablet,104,2,1497.15,3,3,3,333,Needs Attention
+842,Email,Desktop,176,1,1497.96,2,2,3,223,Needs Attention
+2682,Organic,Desktop,29,2,1498.07,4,3,3,433,Potential Loyalists
+1487,Social,Desktop,36,5,1501.18,4,5,3,453,Loyal Customers
+245,Paid Search,Tablet,1,4,1502.44,5,4,3,543,Loyal Customers
+2296,Organic,Desktop,59,3,1503.02,3,3,3,333,Needs Attention
+2088,Social,Tablet,220,1,1504.36,1,2,3,123,About to Sleep
+1608,Email,Mobile,2,5,1504.75,5,5,3,553,Loyal Customers
+1974,Social,Tablet,105,3,1504.76,3,3,3,333,Needs Attention
+2203,Social,Tablet,54,2,1506.02,4,3,3,433,Potential Loyalists
+2830,Social,Desktop,292,2,1506.22,1,3,3,133,About to Sleep
+661,Paid Search,Desktop,50,4,1506.5,4,4,3,443,Loyal Customers
+970,Email,Desktop,203,3,1509.6,1,3,3,133,About to Sleep
+2457,Paid Search,Mobile,22,4,1513.29,5,4,3,543,Loyal Customers
+337,Social,Tablet,22,3,1513.31,5,3,3,533,Potential Loyalists
+1149,Social,Mobile,242,2,1513.87,1,3,3,133,About to Sleep
+407,Organic,Tablet,90,3,1515.39,3,3,3,333,Needs Attention
+427,Social,Tablet,14,3,1516.12,5,3,3,533,Potential Loyalists
+1238,Email,Tablet,45,2,1517.7,4,3,3,433,Potential Loyalists
+376,Organic,Desktop,159,2,1521.0,2,3,3,233,Needs Attention
+1164,Paid Search,Desktop,273,2,1521.06,1,3,3,133,About to Sleep
+2045,Social,Mobile,213,1,1521.16,1,2,3,123,About to Sleep
+766,Organic,Tablet,9,3,1523.89,5,3,3,533,Potential Loyalists
+172,Organic,Tablet,42,3,1525.22,4,3,3,433,Potential Loyalists
+431,Paid Search,Tablet,42,3,1525.41,4,3,3,433,Potential Loyalists
+2929,Paid Search,Mobile,19,4,1525.51,5,4,3,543,Loyal Customers
+426,Organic,Tablet,33,4,1526.6,4,4,3,443,Loyal Customers
+2047,Social,Tablet,267,2,1526.68,1,3,3,133,About to Sleep
+1784,Organic,Desktop,243,3,1532.41,1,3,3,133,About to Sleep
+448,Social,Desktop,69,2,1533.71,3,3,3,333,Needs Attention
+938,Social,Desktop,121,3,1534.52,2,3,3,233,Needs Attention
+2670,Paid Search,Mobile,287,2,1534.74,1,3,3,133,About to Sleep
+489,Organic,Tablet,25,5,1536.17,5,5,3,553,Loyal Customers
+1532,Paid Search,Desktop,51,4,1536.51,4,4,3,443,Loyal Customers
+1872,Social,Mobile,1,4,1536.91,5,4,3,543,Loyal Customers
+1011,Social,Tablet,142,2,1538.96,2,3,3,233,Needs Attention
+2907,Social,Mobile,100,3,1539.51,3,3,3,333,Needs Attention
+589,Email,Tablet,11,5,1541.77,5,5,3,553,Loyal Customers
+2614,Organic,Tablet,251,2,1545.92,1,3,3,133,About to Sleep
+2258,Organic,Desktop,183,2,1546.26,2,3,3,233,Needs Attention
+604,Organic,Mobile,50,2,1546.64,4,3,3,433,Potential Loyalists
+2038,Paid Search,Tablet,44,3,1546.68,4,3,3,433,Potential Loyalists
+402,Paid Search,Desktop,106,3,1548.74,3,3,3,333,Needs Attention
+1315,Email,Desktop,99,2,1551.52,3,3,3,333,Needs Attention
+1079,Paid Search,Desktop,89,2,1551.56,3,3,3,333,Needs Attention
+2445,Organic,Mobile,4,3,1555.74,5,3,3,533,Potential Loyalists
+152,Social,Mobile,90,4,1556.88,3,4,3,343,Loyal Customers
+2740,Paid Search,Desktop,92,4,1560.93,3,4,3,343,Loyal Customers
+2072,Paid Search,Mobile,207,2,1560.96,1,3,3,133,About to Sleep
+2122,Organic,Desktop,176,3,1562.44,2,3,3,233,Needs Attention
+1390,Social,Desktop,41,6,1562.9,4,5,3,453,Loyal Customers
+1590,Social,Mobile,113,3,1564.41,2,3,3,233,Needs Attention
+1619,Social,Mobile,189,3,1565.41,1,3,3,133,About to Sleep
+1768,Organic,Mobile,84,3,1570.4,3,3,3,333,Needs Attention
+1006,Social,Mobile,107,2,1571.04,2,3,3,233,Needs Attention
+336,Organic,Desktop,17,4,1573.66,5,4,3,543,Loyal Customers
+2042,Email,Desktop,178,3,1574.83,2,3,3,233,Needs Attention
+451,Email,Mobile,310,1,1575.28,1,2,3,123,About to Sleep
+549,Paid Search,Mobile,60,2,1576.85,3,3,3,333,Needs Attention
+494,Email,Desktop,182,6,1577.52,2,5,3,253,At Risk (High Value)
+1544,Organic,Desktop,15,3,1578.48,5,3,3,533,Potential Loyalists
+2031,Paid Search,Mobile,31,6,1582.08,4,5,3,453,Loyal Customers
+1103,Organic,Mobile,10,2,1585.63,5,3,3,533,Potential Loyalists
+1468,Social,Desktop,192,4,1585.92,1,4,3,143,At Risk (High Value)
+1295,Paid Search,Desktop,15,3,1587.1,5,3,3,533,Potential Loyalists
+796,Paid Search,Mobile,4,4,1587.67,5,4,3,543,Loyal Customers
+2102,Paid Search,Tablet,72,4,1592.45,3,4,3,343,Loyal Customers
+2570,Paid Search,Desktop,190,3,1593.65,1,3,3,133,About to Sleep
+1534,Social,Tablet,335,2,1595.68,1,3,3,133,About to Sleep
+773,Email,Tablet,38,5,1601.17,4,5,3,453,Loyal Customers
+1156,Email,Desktop,49,4,1601.39,4,4,3,443,Loyal Customers
+988,Organic,Mobile,205,3,1602.48,1,3,3,133,About to Sleep
+1700,Social,Desktop,54,2,1604.81,4,3,3,433,Potential Loyalists
+272,Email,Desktop,5,5,1605.0,5,5,3,553,Loyal Customers
+2696,Organic,Desktop,218,2,1605.66,1,3,3,133,About to Sleep
+2990,Email,Desktop,36,2,1605.81,4,3,3,433,Potential Loyalists
+2585,Email,Tablet,28,3,1606.15,4,3,3,433,Potential Loyalists
+2168,Social,Tablet,38,4,1606.52,4,4,3,443,Loyal Customers
+2257,Paid Search,Desktop,103,3,1607.85,3,3,3,333,Needs Attention
+1396,Organic,Desktop,29,4,1610.66,4,4,3,443,Loyal Customers
+2473,Organic,Mobile,192,2,1611.05,1,3,3,133,About to Sleep
+564,Email,Mobile,54,4,1611.75,4,4,3,443,Loyal Customers
+669,Paid Search,Mobile,177,3,1614.66,2,3,3,233,Needs Attention
+2681,Paid Search,Desktop,26,4,1615.05,4,4,3,443,Loyal Customers
+2437,Email,Desktop,256,2,1615.55,1,3,3,133,About to Sleep
+1611,Email,Desktop,154,3,1619.33,2,3,3,233,Needs Attention
+1627,Organic,Desktop,112,2,1619.75,2,3,3,233,Needs Attention
+887,Social,Mobile,159,3,1620.42,2,3,3,233,Needs Attention
+1428,Paid Search,Desktop,108,3,1622.47,2,3,3,233,Needs Attention
+1915,Social,Mobile,35,2,1625.33,4,3,3,433,Potential Loyalists
+2988,Organic,Mobile,114,2,1626.22,2,3,3,233,Needs Attention
+2904,Social,Desktop,345,2,1626.25,1,3,3,133,About to Sleep
+1526,Email,Tablet,110,3,1627.83,2,3,3,233,Needs Attention
+1939,Paid Search,Tablet,45,4,1628.84,4,4,3,443,Loyal Customers
+415,Social,Desktop,59,4,1628.93,3,4,3,343,Loyal Customers
+1002,Email,Mobile,17,5,1628.99,5,5,3,553,Loyal Customers
+1624,Organic,Desktop,117,3,1631.37,2,3,3,233,Needs Attention
+1572,Paid Search,Tablet,161,2,1635.23,2,3,3,233,Needs Attention
+425,Organic,Desktop,17,4,1635.43,5,4,3,543,Loyal Customers
+2899,Paid Search,Tablet,180,2,1635.49,2,3,3,233,Needs Attention
+2575,Organic,Tablet,145,2,1636.82,2,3,3,233,Needs Attention
+596,Email,Mobile,58,3,1638.39,3,3,3,333,Needs Attention
+230,Email,Desktop,131,5,1639.14,2,5,3,253,At Risk (High Value)
+1920,Paid Search,Tablet,150,3,1639.67,2,3,3,233,Needs Attention
+2282,Email,Mobile,210,1,1647.8,1,2,3,123,About to Sleep
+1493,Email,Desktop,192,2,1649.72,1,3,3,133,About to Sleep
+1004,Email,Tablet,254,4,1651.1,1,4,3,143,At Risk (High Value)
+619,Email,Tablet,116,2,1651.36,2,3,3,233,Needs Attention
+2972,Social,Tablet,214,2,1653.44,1,3,3,133,About to Sleep
+2726,Organic,Desktop,85,4,1654.02,3,4,3,343,Loyal Customers
+495,Paid Search,Desktop,115,2,1654.66,2,3,3,233,Needs Attention
+2709,Email,Mobile,73,3,1656.33,3,3,3,333,Needs Attention
+757,Email,Mobile,51,2,1657.24,4,3,3,433,Potential Loyalists
+1933,Organic,Desktop,45,3,1658.46,4,3,3,433,Potential Loyalists
+1972,Organic,Desktop,158,3,1659.01,2,3,3,233,Needs Attention
+521,Email,Mobile,74,3,1659.68,3,3,3,333,Needs Attention
+1502,Email,Mobile,61,4,1660.36,3,4,3,343,Loyal Customers
+535,Paid Search,Mobile,41,3,1661.85,4,3,3,433,Potential Loyalists
+679,Social,Desktop,12,3,1663.38,5,3,3,533,Potential Loyalists
+1247,Email,Mobile,63,3,1667.5,3,3,3,333,Needs Attention
+1034,Email,Desktop,45,5,1668.12,4,5,3,453,Loyal Customers
+2432,Email,Desktop,190,2,1668.36,1,3,3,133,About to Sleep
+363,Paid Search,Desktop,27,4,1668.7,4,4,3,443,Loyal Customers
+1621,Social,Tablet,351,2,1669.72,1,3,3,133,About to Sleep
+638,Social,Tablet,260,3,1671.02,1,3,3,133,About to Sleep
+1798,Organic,Tablet,48,3,1671.34,4,3,3,433,Potential Loyalists
+1178,Email,Tablet,110,3,1673.4,2,3,3,233,Needs Attention
+612,Social,Desktop,145,4,1674.23,2,4,3,243,At Risk (High Value)
+1989,Social,Mobile,72,2,1675.65,3,3,3,333,Needs Attention
+393,Email,Desktop,213,2,1677.96,1,3,3,133,About to Sleep
+2028,Social,Mobile,81,2,1679.7,3,3,3,333,Needs Attention
+1706,Email,Tablet,31,2,1680.72,4,3,3,433,Potential Loyalists
+2346,Paid Search,Tablet,87,4,1686.37,3,4,3,343,Loyal Customers
+928,Email,Mobile,2,4,1688.65,5,4,3,543,Loyal Customers
+1954,Email,Desktop,44,3,1689.43,4,3,3,433,Potential Loyalists
+1144,Organic,Desktop,149,3,1689.67,2,3,3,233,Needs Attention
+623,Email,Desktop,97,4,1690.57,3,4,3,343,Loyal Customers
+384,Email,Tablet,21,7,1696.01,5,5,3,553,Loyal Customers
+782,Social,Tablet,265,2,1697.54,1,3,3,133,About to Sleep
+2093,Social,Desktop,115,2,1697.97,2,3,3,233,Needs Attention
+714,Organic,Mobile,85,2,1700.17,3,3,3,333,Needs Attention
+786,Email,Mobile,81,2,1702.34,3,3,3,333,Needs Attention
+2542,Social,Tablet,25,3,1703.06,5,3,3,533,Potential Loyalists
+1012,Email,Tablet,54,2,1709.32,4,3,4,434,Potential Loyalists
+2766,Social,Desktop,6,4,1710.25,5,4,4,544,Champions
+904,Organic,Tablet,17,3,1710.66,5,3,4,534,Potential Loyalists
+1928,Email,Tablet,139,2,1712.2,2,3,4,234,Needs Attention
+956,Social,Tablet,64,2,1713.63,3,3,4,334,Needs Attention
+1347,Social,Mobile,64,3,1713.94,3,3,4,334,Needs Attention
+369,Social,Mobile,178,3,1715.34,2,3,4,234,Needs Attention
+2276,Email,Mobile,142,2,1716.22,2,3,4,234,Needs Attention
+1521,Organic,Desktop,98,2,1716.33,3,3,4,334,Needs Attention
+1529,Email,Tablet,82,3,1718.49,3,3,4,334,Needs Attention
+285,Paid Search,Desktop,15,5,1719.8,5,5,4,554,Champions
+1061,Social,Mobile,63,3,1721.62,3,3,4,334,Needs Attention
+2434,Paid Search,Tablet,198,1,1722.12,1,2,4,124,About to Sleep
+1091,Social,Desktop,1,4,1722.89,5,4,4,544,Champions
+422,Social,Desktop,86,3,1726.03,3,3,4,334,Needs Attention
+2799,Email,Desktop,16,4,1726.77,5,4,4,544,Champions
+2534,Paid Search,Desktop,41,2,1729.22,4,3,4,434,Potential Loyalists
+2577,Email,Mobile,305,3,1729.36,1,3,4,134,About to Sleep
+1327,Organic,Tablet,86,1,1730.76,3,2,4,324,Needs Attention
+715,Paid Search,Tablet,121,5,1732.77,2,5,4,254,At Risk (High Value)
+1067,Paid Search,Mobile,99,1,1732.86,3,2,4,324,Needs Attention
+2073,Social,Desktop,57,3,1733.12,4,3,4,434,Potential Loyalists
+2186,Social,Tablet,71,2,1733.59,3,3,4,334,Needs Attention
+548,Paid Search,Tablet,68,5,1733.82,3,5,4,354,Loyal Customers
+1549,Paid Search,Desktop,112,2,1734.68,2,3,4,234,Needs Attention
+2773,Social,Desktop,49,3,1735.54,4,3,4,434,Potential Loyalists
+247,Paid Search,Tablet,81,4,1735.66,3,4,4,344,Loyal Customers
+2416,Social,Desktop,42,4,1737.03,4,4,4,444,Champions
+2196,Paid Search,Tablet,174,3,1737.52,2,3,4,234,Needs Attention
+2425,Email,Mobile,95,3,1742.8,3,3,4,334,Needs Attention
+1881,Paid Search,Tablet,122,3,1743.83,2,3,4,234,Needs Attention
+1541,Email,Desktop,108,2,1743.84,2,3,4,234,Needs Attention
+1233,Email,Desktop,6,2,1747.63,5,3,4,534,Potential Loyalists
+2565,Paid Search,Tablet,114,3,1750.36,2,3,4,234,Needs Attention
+2995,Social,Mobile,159,3,1751.77,2,3,4,234,Needs Attention
+542,Paid Search,Mobile,51,3,1751.83,4,3,4,434,Potential Loyalists
+1674,Paid Search,Desktop,104,2,1753.95,3,3,4,334,Needs Attention
+1379,Email,Tablet,29,3,1753.95,4,3,4,434,Potential Loyalists
+2722,Social,Mobile,130,4,1755.76,2,4,4,244,At Risk (High Value)
+2115,Paid Search,Tablet,58,3,1756.24,3,3,4,334,Needs Attention
+892,Organic,Mobile,259,4,1756.38,1,4,4,144,At Risk (High Value)
+2153,Email,Desktop,149,3,1756.68,2,3,4,234,Needs Attention
+1560,Organic,Tablet,18,3,1757.42,5,3,4,534,Potential Loyalists
+1311,Email,Desktop,192,2,1757.9,1,3,4,134,About to Sleep
+795,Paid Search,Desktop,91,3,1757.94,3,3,4,334,Needs Attention
+1319,Paid Search,Desktop,135,3,1758.17,2,3,4,234,Needs Attention
+2314,Email,Desktop,9,4,1759.63,5,4,4,544,Champions
+2029,Paid Search,Tablet,66,3,1759.7,3,3,4,334,Needs Attention
+339,Paid Search,Desktop,59,3,1760.0,3,3,4,334,Needs Attention
+197,Organic,Mobile,24,9,1763.23,5,5,4,554,Champions
+2821,Paid Search,Desktop,73,2,1764.85,3,3,4,334,Needs Attention
+1193,Organic,Desktop,295,4,1765.42,1,4,4,144,At Risk (High Value)
+2637,Paid Search,Desktop,54,2,1769.04,4,3,4,434,Potential Loyalists
+747,Organic,Desktop,35,3,1770.23,4,3,4,434,Potential Loyalists
+536,Organic,Desktop,5,3,1774.79,5,3,4,534,Potential Loyalists
+682,Organic,Tablet,20,3,1775.74,5,3,4,534,Potential Loyalists
+2660,Organic,Mobile,14,3,1776.56,5,3,4,534,Potential Loyalists
+2758,Social,Tablet,151,5,1777.52,2,5,4,254,At Risk (High Value)
+2923,Organic,Tablet,211,2,1777.85,1,3,4,134,About to Sleep
+616,Email,Desktop,40,6,1778.86,4,5,4,454,Champions
+628,Email,Mobile,188,3,1779.66,2,3,4,234,Needs Attention
+1844,Email,Tablet,50,3,1779.99,4,3,4,434,Potential Loyalists
+1935,Email,Mobile,52,3,1781.82,4,3,4,434,Potential Loyalists
+598,Paid Search,Desktop,28,4,1781.99,4,4,4,444,Champions
+1902,Email,Desktop,65,2,1783.13,3,3,4,334,Needs Attention
+2048,Email,Mobile,6,2,1783.62,5,3,4,534,Potential Loyalists
+206,Email,Mobile,11,4,1784.18,5,4,4,544,Champions
+435,Organic,Desktop,156,4,1785.64,2,4,4,244,At Risk (High Value)
+279,Social,Desktop,38,5,1786.76,4,5,4,454,Champions
+2829,Social,Desktop,39,3,1787.19,4,4,4,444,Champions
+1370,Social,Tablet,30,2,1787.42,4,3,4,434,Potential Loyalists
+1246,Email,Tablet,11,2,1788.2,5,3,4,534,Potential Loyalists
+971,Organic,Tablet,12,3,1789.84,5,4,4,544,Champions
+1121,Paid Search,Mobile,121,4,1790.79,2,4,4,244,At Risk (High Value)
+1304,Organic,Mobile,144,3,1794.89,2,4,4,244,At Risk (High Value)
+212,Social,Mobile,53,5,1795.64,4,5,4,454,Champions
+1014,Organic,Mobile,128,3,1796.2,2,4,4,244,At Risk (High Value)
+2655,Paid Search,Mobile,67,2,1797.14,3,3,4,334,Needs Attention
+1388,Email,Tablet,161,2,1797.8,2,3,4,234,Needs Attention
+2723,Email,Mobile,155,1,1798.24,2,2,4,224,Needs Attention
+373,Paid Search,Tablet,22,4,1801.71,5,4,4,544,Champions
+580,Social,Tablet,114,4,1803.18,2,4,4,244,At Risk (High Value)
+687,Social,Desktop,63,4,1804.67,3,4,4,344,Loyal Customers
+1750,Organic,Mobile,161,4,1805.72,2,4,4,244,At Risk (High Value)
+2634,Organic,Tablet,225,2,1807.29,1,3,4,134,About to Sleep
+2132,Paid Search,Tablet,67,3,1808.08,3,4,4,344,Loyal Customers
+1018,Social,Tablet,102,3,1808.58,3,4,4,344,Loyal Customers
+763,Social,Desktop,304,2,1810.11,1,3,4,134,About to Sleep
+404,Paid Search,Desktop,31,7,1811.01,4,5,4,454,Champions
+371,Social,Mobile,142,4,1812.54,2,4,4,244,At Risk (High Value)
+1804,Social,Tablet,92,2,1813.93,3,3,4,334,Needs Attention
+439,Email,Tablet,34,4,1813.97,4,4,4,444,Champions
+161,Social,Desktop,45,6,1814.61,4,5,4,454,Champions
+1754,Organic,Desktop,36,3,1815.24,4,4,4,444,Champions
+401,Paid Search,Tablet,31,6,1817.89,4,5,4,454,Champions
+2701,Email,Mobile,7,3,1820.28,5,4,4,544,Champions
+2249,Social,Mobile,226,2,1822.52,1,3,4,134,About to Sleep
+735,Social,Desktop,28,3,1823.34,4,4,4,444,Champions
+1040,Organic,Desktop,204,2,1825.71,1,3,4,134,About to Sleep
+2024,Social,Mobile,179,1,1827.24,2,2,4,224,Needs Attention
+2412,Paid Search,Tablet,12,3,1831.63,5,4,4,544,Champions
+1140,Organic,Mobile,58,3,1833.03,3,4,4,344,Loyal Customers
+1313,Social,Tablet,223,3,1838.12,1,4,4,144,At Risk (High Value)
+1732,Social,Desktop,122,3,1839.2,2,4,4,244,At Risk (High Value)
+1250,Email,Desktop,45,3,1840.04,4,4,4,444,Champions
+1232,Social,Desktop,11,3,1843.82,5,4,4,544,Champions
+722,Organic,Desktop,108,2,1844.6,2,3,4,234,Needs Attention
+1467,Email,Tablet,14,3,1846.07,5,4,4,544,Champions
+1028,Paid Search,Tablet,65,4,1848.45,3,4,4,344,Loyal Customers
+2868,Social,Tablet,98,5,1850.21,3,5,4,354,Loyal Customers
+876,Paid Search,Mobile,22,4,1851.31,5,4,4,544,Champions
+240,Email,Tablet,19,3,1855.33,5,4,4,544,Champions
+2385,Social,Tablet,168,4,1855.93,2,4,4,244,At Risk (High Value)
+2594,Social,Tablet,7,3,1860.69,5,4,4,544,Champions
+177,Organic,Mobile,44,5,1862.29,4,5,4,454,Champions
+2719,Social,Desktop,164,3,1863.63,2,4,4,244,At Risk (High Value)
+1211,Organic,Desktop,133,3,1865.6,2,4,4,244,At Risk (High Value)
+768,Social,Desktop,20,3,1865.94,5,4,4,544,Champions
+1871,Paid Search,Desktop,220,1,1866.0,1,2,4,124,About to Sleep
+148,Social,Tablet,48,3,1866.32,4,4,4,444,Champions
+1720,Email,Mobile,201,1,1867.45,1,2,4,124,About to Sleep
+817,Social,Mobile,125,4,1869.73,2,4,4,244,At Risk (High Value)
+784,Email,Desktop,158,5,1870.29,2,5,4,254,At Risk (High Value)
+703,Social,Desktop,101,3,1873.24,3,4,4,344,Loyal Customers
+1074,Organic,Mobile,260,3,1873.28,1,4,4,144,At Risk (High Value)
+1205,Paid Search,Tablet,116,3,1874.48,2,4,4,244,At Risk (High Value)
+1150,Email,Mobile,41,5,1874.54,4,5,4,454,Champions
+878,Social,Mobile,219,3,1877.24,1,4,4,144,At Risk (High Value)
+419,Email,Mobile,5,5,1881.54,5,5,4,554,Champions
+1607,Organic,Desktop,9,4,1882.77,5,4,4,544,Champions
+2513,Email,Tablet,40,1,1883.44,4,2,4,424,Potential Loyalists
+1123,Organic,Tablet,12,4,1884.81,5,4,4,544,Champions
+2792,Paid Search,Desktop,87,3,1885.87,3,4,4,344,Loyal Customers
+2957,Paid Search,Desktop,109,2,1888.9,2,3,4,234,Needs Attention
+1450,Paid Search,Tablet,129,3,1890.43,2,4,4,244,At Risk (High Value)
+845,Email,Mobile,210,3,1890.55,1,4,4,144,At Risk (High Value)
+746,Paid Search,Mobile,62,4,1895.16,3,4,4,344,Loyal Customers
+1331,Email,Desktop,82,2,1895.82,3,3,4,334,Needs Attention
+1094,Social,Desktop,171,4,1896.24,2,4,4,244,At Risk (High Value)
+1722,Email,Desktop,23,5,1896.94,5,5,4,554,Champions
+1329,Email,Mobile,114,4,1900.69,2,4,4,244,At Risk (High Value)
+2114,Email,Desktop,4,3,1901.69,5,4,4,544,Champions
+1312,Email,Desktop,30,2,1905.06,4,3,4,434,Potential Loyalists
+2671,Paid Search,Tablet,154,2,1906.06,2,3,4,234,Needs Attention
+1947,Paid Search,Tablet,94,3,1907.14,3,4,4,344,Loyal Customers
+1090,Social,Mobile,66,3,1911.14,3,4,4,344,Loyal Customers
+296,Email,Mobile,76,5,1913.25,3,5,4,354,Loyal Customers
+286,Social,Desktop,10,5,1914.28,5,5,4,554,Champions
+1064,Social,Desktop,124,3,1915.93,2,4,4,244,At Risk (High Value)
+2467,Paid Search,Desktop,268,3,1916.62,1,4,4,144,At Risk (High Value)
+836,Social,Mobile,30,4,1920.27,4,4,4,444,Champions
+1629,Social,Mobile,239,4,1921.3,1,4,4,144,At Risk (High Value)
+2783,Email,Mobile,25,3,1922.06,4,4,4,444,Champions
+2765,Paid Search,Tablet,9,2,1922.56,5,3,4,534,Potential Loyalists
+1506,Email,Desktop,248,2,1923.13,1,3,4,134,About to Sleep
+626,Email,Tablet,56,4,1925.86,4,4,4,444,Champions
+625,Email,Mobile,101,4,1926.13,3,4,4,344,Loyal Customers
+181,Social,Mobile,112,3,1927.98,2,4,4,244,At Risk (High Value)
+708,Social,Tablet,38,5,1928.96,4,5,4,454,Champions
+573,Paid Search,Tablet,89,4,1929.33,3,4,4,344,Loyal Customers
+1845,Email,Mobile,44,4,1930.58,4,4,4,444,Champions
+1749,Paid Search,Desktop,47,4,1931.24,4,4,4,444,Champions
+2825,Social,Desktop,240,2,1932.46,1,3,4,134,About to Sleep
+778,Paid Search,Mobile,4,3,1934.18,5,4,4,544,Champions
+660,Paid Search,Tablet,192,6,1935.57,1,5,4,154,At Risk (High Value)
+276,Organic,Tablet,108,5,1938.1,2,5,4,254,At Risk (High Value)
+453,Social,Tablet,155,4,1943.75,2,4,4,244,At Risk (High Value)
+131,Organic,Tablet,88,7,1945.41,3,5,4,354,Loyal Customers
+2617,Social,Tablet,28,3,1948.77,4,4,4,444,Champions
+1368,Paid Search,Desktop,163,5,1952.07,2,5,4,254,At Risk (High Value)
+1606,Paid Search,Tablet,6,4,1952.56,5,4,4,544,Champions
+707,Email,Mobile,53,4,1952.95,4,4,4,444,Champions
+1143,Social,Tablet,33,4,1954.32,4,4,4,444,Champions
+1172,Email,Desktop,291,2,1955.33,1,3,4,134,About to Sleep
+191,Organic,Mobile,190,3,1956.54,1,4,4,144,At Risk (High Value)
+578,Paid Search,Tablet,22,2,1957.71,5,3,4,534,Potential Loyalists
+1963,Social,Tablet,202,3,1960.03,1,4,4,144,At Risk (High Value)
+864,Email,Mobile,213,1,1962.2,1,2,4,124,About to Sleep
+1678,Organic,Tablet,58,1,1964.4,3,2,4,324,Needs Attention
+2827,Organic,Desktop,94,2,1968.02,3,3,4,334,Needs Attention
+2137,Social,Tablet,44,4,1968.46,4,4,4,444,Champions
+635,Social,Tablet,49,2,1970.68,4,3,4,434,Potential Loyalists
+730,Social,Desktop,81,5,1972.43,3,5,4,354,Loyal Customers
+742,Email,Desktop,59,4,1974.69,3,4,4,344,Loyal Customers
+2336,Email,Desktop,26,2,1975.8,4,3,4,434,Potential Loyalists
+1448,Paid Search,Desktop,186,1,1976.7,2,2,4,224,Needs Attention
+2924,Social,Mobile,109,3,1981.68,2,4,4,244,At Risk (High Value)
+1836,Social,Mobile,18,6,1981.98,5,5,4,554,Champions
+2022,Email,Mobile,25,4,1982.85,5,4,4,544,Champions
+2351,Organic,Desktop,26,4,1984.97,4,4,4,444,Champions
+2474,Email,Mobile,15,4,1990.97,5,4,4,544,Champions
+233,Organic,Desktop,50,7,1992.25,4,5,4,454,Champions
+1113,Organic,Tablet,125,5,1992.92,2,5,4,254,At Risk (High Value)
+257,Organic,Mobile,3,3,1994.5,5,4,4,544,Champions
+2305,Social,Desktop,56,3,1997.13,4,4,4,444,Champions
+2807,Paid Search,Desktop,329,2,1997.27,1,3,4,134,About to Sleep
+1411,Paid Search,Tablet,90,3,1997.51,3,4,4,344,Loyal Customers
+2103,Organic,Tablet,108,1,1998.16,2,2,4,224,Needs Attention
+1515,Email,Mobile,89,5,1999.22,3,5,4,354,Loyal Customers
+1480,Email,Mobile,127,2,1999.29,2,3,4,234,Needs Attention
+2170,Social,Tablet,67,3,1999.58,3,4,4,344,Loyal Customers
+284,Email,Tablet,8,5,1999.63,5,5,4,554,Champions
+1165,Social,Tablet,119,3,2001.23,2,4,4,244,At Risk (High Value)
+1240,Social,Mobile,37,4,2004.32,4,4,4,444,Champions
+1472,Email,Tablet,66,5,2004.81,3,5,4,354,Loyal Customers
+1055,Social,Desktop,154,5,2006.79,2,5,4,254,At Risk (High Value)
+2573,Paid Search,Tablet,242,2,2010.85,1,3,4,134,About to Sleep
+1235,Paid Search,Mobile,12,3,2013.22,5,4,4,544,Champions
+1596,Organic,Desktop,8,4,2015.32,5,4,4,544,Champions
+630,Social,Tablet,8,4,2017.72,5,4,4,544,Champions
+1787,Email,Desktop,61,3,2018.49,3,4,4,344,Loyal Customers
+441,Organic,Desktop,27,4,2019.02,4,4,4,444,Champions
+1929,Organic,Mobile,357,2,2022.65,1,3,4,134,About to Sleep
+433,Email,Desktop,17,3,2024.93,5,4,4,544,Champions
+538,Social,Tablet,3,6,2026.2,5,5,4,554,Champions
+1302,Social,Desktop,38,4,2027.87,4,4,4,444,Champions
+1508,Email,Desktop,185,2,2028.27,2,3,4,234,Needs Attention
+813,Organic,Tablet,48,3,2028.6,4,4,4,444,Champions
+1107,Social,Desktop,171,2,2030.79,2,3,4,234,Needs Attention
+1785,Paid Search,Mobile,85,2,2031.93,3,3,4,334,Needs Attention
+2424,Email,Tablet,146,2,2038.1,2,3,4,234,Needs Attention
+488,Social,Tablet,124,4,2038.36,2,4,4,244,At Risk (High Value)
+1733,Paid Search,Tablet,23,2,2040.02,5,3,4,534,Potential Loyalists
+1019,Paid Search,Desktop,7,2,2041.98,5,3,4,534,Potential Loyalists
+266,Email,Mobile,170,3,2042.68,2,4,4,244,At Risk (High Value)
+2232,Paid Search,Tablet,22,1,2050.38,5,2,4,524,Potential Loyalists
+755,Organic,Tablet,93,4,2050.44,3,4,4,344,Loyal Customers
+2439,Email,Desktop,8,2,2050.81,5,3,4,534,Potential Loyalists
+364,Email,Desktop,126,7,2051.7,2,5,4,254,At Risk (High Value)
+671,Social,Mobile,132,4,2051.97,2,4,4,244,At Risk (High Value)
+591,Email,Mobile,126,2,2053.44,2,3,4,234,Needs Attention
+2777,Organic,Mobile,277,3,2055.96,1,4,4,144,At Risk (High Value)
+740,Organic,Mobile,4,4,2058.65,5,4,4,544,Champions
+1283,Social,Tablet,214,3,2059.71,1,4,4,144,At Risk (High Value)
+471,Paid Search,Mobile,110,4,2060.23,2,4,4,244,At Risk (High Value)
+345,Paid Search,Desktop,21,6,2062.1,5,5,4,554,Champions
+474,Paid Search,Mobile,77,4,2065.44,3,4,4,344,Loyal Customers
+2021,Email,Desktop,25,4,2067.3,5,4,4,544,Champions
+1537,Organic,Mobile,29,3,2068.92,4,4,4,444,Champions
+2023,Email,Mobile,103,2,2070.81,3,3,4,334,Needs Attention
+2793,Paid Search,Desktop,4,2,2074.68,5,3,4,534,Potential Loyalists
+429,Organic,Desktop,117,4,2075.8,2,4,4,244,At Risk (High Value)
+2407,Organic,Tablet,88,3,2075.84,3,4,4,344,Loyal Customers
+1408,Email,Tablet,42,3,2076.76,4,4,4,444,Champions
+2435,Email,Desktop,142,3,2081.17,2,4,4,244,At Risk (High Value)
+1167,Email,Tablet,135,3,2086.5,2,4,4,244,At Risk (High Value)
+322,Social,Desktop,97,6,2087.49,3,5,4,354,Loyal Customers
+994,Email,Mobile,113,5,2090.19,2,5,4,254,At Risk (High Value)
+2174,Email,Desktop,45,3,2094.73,4,4,4,444,Champions
+2079,Email,Mobile,17,3,2095.71,5,4,4,544,Champions
+2241,Paid Search,Tablet,158,2,2096.74,2,3,4,234,Needs Attention
+1424,Social,Tablet,132,2,2099.16,2,3,4,234,Needs Attention
+961,Organic,Mobile,117,4,2101.51,2,4,4,244,At Risk (High Value)
+1475,Paid Search,Tablet,40,4,2102.13,4,4,4,444,Champions
+2355,Organic,Tablet,198,3,2110.15,1,4,4,144,At Risk (High Value)
+2342,Social,Desktop,128,3,2112.83,2,4,4,244,At Risk (High Value)
+830,Paid Search,Mobile,65,4,2114.65,3,4,4,344,Loyal Customers
+445,Organic,Mobile,37,4,2118.05,4,4,4,444,Champions
+966,Email,Desktop,98,5,2118.54,3,5,4,354,Loyal Customers
+1708,Email,Desktop,142,2,2120.02,2,3,4,234,Needs Attention
+1188,Social,Tablet,129,4,2122.92,2,4,4,244,At Risk (High Value)
+2317,Paid Search,Mobile,18,3,2124.93,5,4,4,544,Champions
+1727,Paid Search,Mobile,24,5,2131.86,5,5,4,554,Champions
+1059,Email,Mobile,63,4,2132.21,3,4,4,344,Loyal Customers
+2041,Organic,Mobile,66,4,2133.05,3,4,4,344,Loyal Customers
+1065,Paid Search,Tablet,93,4,2134.73,3,4,4,344,Loyal Customers
+2856,Email,Mobile,16,3,2136.52,5,4,4,544,Champions
+2805,Paid Search,Mobile,341,2,2136.99,1,3,4,134,About to Sleep
+2894,Social,Desktop,3,3,2141.25,5,4,4,544,Champions
+2810,Social,Tablet,111,3,2142.02,2,4,4,244,At Risk (High Value)
+650,Social,Tablet,112,2,2142.96,2,3,4,234,Needs Attention
+903,Email,Mobile,79,5,2143.97,3,5,4,354,Loyal Customers
+2365,Social,Desktop,28,4,2145.55,4,4,4,444,Champions
+1763,Organic,Tablet,29,3,2145.73,4,4,4,444,Champions
+2129,Email,Desktop,58,3,2148.34,3,4,4,344,Loyal Customers
+2743,Email,Tablet,12,3,2148.88,5,4,4,544,Champions
+1372,Social,Tablet,128,2,2150.04,2,3,4,234,Needs Attention
+2357,Paid Search,Desktop,82,3,2150.92,3,4,4,344,Loyal Customers
+1793,Social,Tablet,94,4,2151.2,3,4,4,344,Loyal Customers
+893,Paid Search,Mobile,207,3,2155.58,1,4,4,144,At Risk (High Value)
+2532,Organic,Desktop,38,2,2155.61,4,3,4,434,Potential Loyalists
+861,Paid Search,Mobile,165,2,2155.68,2,3,4,234,Needs Attention
+645,Paid Search,Mobile,79,6,2156.34,3,5,4,354,Loyal Customers
+2256,Organic,Desktop,94,4,2156.54,3,4,4,344,Loyal Customers
+2480,Paid Search,Mobile,308,1,2156.85,1,2,4,124,About to Sleep
+916,Email,Mobile,103,2,2159.57,3,3,4,334,Needs Attention
+2735,Organic,Mobile,2,5,2160.62,5,5,4,554,Champions
+2213,Organic,Mobile,131,4,2162.64,2,4,4,244,At Risk (High Value)
+2298,Paid Search,Tablet,14,2,2163.67,5,3,4,534,Potential Loyalists
+949,Organic,Desktop,117,4,2164.84,2,4,4,244,At Risk (High Value)
+1146,Organic,Desktop,13,5,2165.33,5,5,4,554,Champions
+1830,Social,Mobile,20,6,2174.54,5,5,4,554,Champions
+860,Social,Desktop,7,4,2177.35,5,4,4,544,Champions
+937,Paid Search,Desktop,64,3,2181.21,3,4,4,344,Loyal Customers
+667,Organic,Tablet,45,5,2181.58,4,5,4,454,Champions
+590,Paid Search,Mobile,89,5,2183.75,3,5,4,354,Loyal Customers
+2940,Organic,Desktop,43,4,2186.19,4,4,4,444,Champions
+244,Organic,Tablet,7,4,2189.34,5,4,4,544,Champions
+1579,Organic,Mobile,32,1,2190.15,4,2,4,424,Potential Loyalists
+1978,Social,Desktop,84,4,2190.39,3,4,4,344,Loyal Customers
+665,Email,Tablet,88,4,2192.15,3,4,4,344,Loyal Customers
+260,Paid Search,Tablet,40,4,2192.71,4,4,4,444,Champions
+793,Paid Search,Mobile,105,3,2193.48,3,4,4,344,Loyal Customers
+1111,Email,Tablet,128,2,2198.37,2,3,4,234,Needs Attention
+941,Social,Mobile,5,5,2198.78,5,5,4,554,Champions
+1066,Paid Search,Mobile,47,6,2203.47,4,5,4,454,Champions
+640,Social,Desktop,131,6,2207.24,2,5,4,254,At Risk (High Value)
+231,Organic,Desktop,22,3,2209.53,5,4,4,544,Champions
+646,Social,Tablet,32,5,2209.61,4,5,4,454,Champions
+791,Email,Mobile,82,3,2210.75,3,4,4,344,Loyal Customers
+112,Paid Search,Desktop,13,8,2210.95,5,5,4,554,Champions
+2224,Email,Desktop,352,1,2214.25,1,2,4,124,About to Sleep
+711,Organic,Desktop,17,8,2215.09,5,5,4,554,Champions
+2683,Paid Search,Desktop,52,3,2215.54,4,4,4,444,Champions
+480,Social,Desktop,3,4,2218.1,5,4,4,544,Champions
+1817,Paid Search,Mobile,104,4,2220.49,3,4,4,344,Loyal Customers
+1973,Social,Mobile,90,3,2220.53,3,4,4,344,Loyal Customers
+189,Paid Search,Tablet,152,5,2223.48,2,5,4,254,At Risk (High Value)
+1179,Social,Tablet,8,4,2227.14,5,4,4,544,Champions
+501,Social,Tablet,127,6,2227.37,2,5,4,254,At Risk (High Value)
+691,Organic,Tablet,23,3,2227.68,5,4,4,544,Champions
+1426,Organic,Desktop,136,4,2231.86,2,4,4,244,At Risk (High Value)
+2144,Organic,Desktop,270,2,2235.39,1,3,4,134,About to Sleep
+460,Paid Search,Tablet,7,5,2237.37,5,5,4,554,Champions
+929,Organic,Mobile,115,1,2242.3,2,2,4,224,Needs Attention
+2015,Social,Desktop,37,5,2244.45,4,5,4,454,Champions
+1077,Social,Tablet,101,4,2246.3,3,4,4,344,Loyal Customers
+2315,Social,Tablet,115,3,2247.27,2,4,4,244,At Risk (High Value)
+1223,Organic,Mobile,56,5,2248.23,4,5,4,454,Champions
+288,Email,Desktop,65,4,2250.29,3,4,4,344,Loyal Customers
+280,Email,Tablet,73,5,2251.05,3,5,4,354,Loyal Customers
+2764,Email,Desktop,117,3,2251.74,2,4,4,244,At Risk (High Value)
+362,Organic,Tablet,287,3,2259.18,1,4,4,144,At Risk (High Value)
+2450,Email,Desktop,2,3,2260.69,5,4,4,544,Champions
+2226,Social,Tablet,172,2,2262.64,2,3,4,234,Needs Attention
+1120,Paid Search,Mobile,216,3,2270.75,1,4,4,144,At Risk (High Value)
+2794,Paid Search,Desktop,179,3,2271.17,2,4,4,244,At Risk (High Value)
+436,Paid Search,Desktop,110,5,2271.24,2,5,4,254,At Risk (High Value)
+1788,Organic,Desktop,35,4,2271.47,4,4,4,444,Champions
+881,Paid Search,Tablet,107,3,2274.69,2,4,4,244,At Risk (High Value)
+1962,Email,Desktop,171,3,2275.0,2,4,4,244,At Risk (High Value)
+600,Organic,Tablet,95,4,2277.41,3,4,4,344,Loyal Customers
+2962,Organic,Desktop,108,2,2279.78,2,3,4,234,Needs Attention
+1036,Paid Search,Tablet,33,5,2282.11,4,5,4,454,Champions
+1030,Organic,Tablet,99,4,2283.91,3,4,4,344,Loyal Customers
+2679,Organic,Desktop,112,3,2289.1,2,4,4,244,At Risk (High Value)
+302,Email,Mobile,251,2,2289.21,1,3,4,134,About to Sleep
+659,Organic,Tablet,54,5,2291.94,4,5,4,454,Champions
+107,Organic,Desktop,119,8,2293.35,2,5,4,254,At Risk (High Value)
+2274,Organic,Desktop,10,4,2293.41,5,4,4,544,Champions
+372,Social,Tablet,25,7,2294.27,5,5,4,554,Champions
+452,Email,Tablet,19,5,2297.06,5,5,4,554,Champions
+1305,Social,Desktop,14,2,2298.93,5,3,4,534,Potential Loyalists
+913,Organic,Desktop,9,5,2299.07,5,5,4,554,Champions
+2736,Paid Search,Mobile,67,2,2299.1,3,3,4,334,Needs Attention
+1342,Email,Tablet,48,6,2299.47,4,5,4,454,Champions
+2051,Social,Mobile,154,2,2301.66,2,3,4,234,Needs Attention
+428,Paid Search,Tablet,22,3,2302.38,5,4,4,544,Champions
+734,Organic,Mobile,301,3,2302.64,1,4,4,144,At Risk (High Value)
+1617,Social,Tablet,72,3,2303.82,3,4,4,344,Loyal Customers
+2417,Organic,Mobile,8,4,2304.49,5,4,4,544,Champions
+469,Organic,Desktop,91,5,2304.64,3,5,4,354,Loyal Customers
+2676,Paid Search,Desktop,25,2,2304.88,4,3,4,434,Potential Loyalists
+1809,Social,Tablet,145,2,2306.38,2,3,4,234,Needs Attention
+1101,Paid Search,Desktop,341,2,2309.32,1,3,4,134,About to Sleep
+804,Social,Desktop,211,2,2312.07,1,3,4,134,About to Sleep
+389,Paid Search,Desktop,78,5,2314.12,3,5,4,354,Loyal Customers
+568,Organic,Desktop,89,4,2317.81,3,4,4,344,Loyal Customers
+2182,Social,Mobile,39,4,2317.85,4,4,4,444,Champions
+253,Organic,Tablet,11,8,2318.95,5,5,4,554,Champions
+2189,Social,Desktop,69,3,2321.2,3,4,4,344,Loyal Customers
+333,Organic,Desktop,52,6,2322.22,4,5,4,454,Champions
+601,Paid Search,Mobile,61,3,2325.22,3,4,4,344,Loyal Customers
+1420,Social,Mobile,172,3,2328.79,2,4,4,244,At Risk (High Value)
+974,Paid Search,Mobile,145,4,2330.37,2,4,4,244,At Risk (High Value)
+1717,Email,Mobile,19,4,2331.1,5,4,4,544,Champions
+952,Organic,Mobile,134,3,2334.67,2,4,4,244,At Risk (High Value)
+306,Email,Tablet,211,5,2335.61,1,5,4,154,At Risk (High Value)
+416,Email,Mobile,69,7,2336.64,3,5,4,354,Loyal Customers
+863,Organic,Mobile,97,3,2336.88,3,4,4,344,Loyal Customers
+1169,Organic,Mobile,22,7,2336.98,5,5,4,554,Champions
+772,Email,Tablet,8,5,2338.93,5,5,4,554,Champions
+1528,Organic,Tablet,38,3,2342.49,4,4,4,444,Champions
+1230,Paid Search,Tablet,99,2,2344.38,3,3,4,334,Needs Attention
+455,Paid Search,Mobile,95,8,2345.94,3,5,4,354,Loyal Customers
+846,Email,Desktop,304,1,2346.36,1,2,4,124,About to Sleep
+1174,Paid Search,Desktop,122,3,2348.35,2,4,4,244,At Risk (High Value)
+1791,Paid Search,Tablet,12,3,2350.82,5,4,4,544,Champions
+1756,Paid Search,Desktop,314,1,2353.35,1,2,4,124,About to Sleep
+946,Organic,Tablet,47,5,2361.33,4,5,4,454,Champions
+297,Social,Mobile,80,3,2363.1,3,4,4,344,Loyal Customers
+2333,Organic,Tablet,161,4,2363.7,2,4,4,244,At Risk (High Value)
+349,Email,Tablet,65,4,2365.99,3,4,4,344,Loyal Customers
+1020,Social,Desktop,173,6,2370.47,2,5,4,254,At Risk (High Value)
+2574,Organic,Mobile,140,3,2371.76,2,4,4,244,At Risk (High Value)
+1279,Organic,Tablet,43,2,2374.31,4,3,4,434,Potential Loyalists
+1177,Organic,Desktop,79,4,2374.64,3,4,4,344,Loyal Customers
+2319,Email,Tablet,20,6,2378.17,5,5,4,554,Champions
+780,Organic,Tablet,9,3,2379.86,5,4,4,544,Champions
+397,Paid Search,Desktop,138,6,2380.38,2,5,4,254,At Risk (High Value)
+94,Social,Mobile,2,8,2381.06,5,5,4,554,Champions
+2710,Social,Desktop,103,3,2381.09,3,4,4,344,Loyal Customers
+2205,Social,Desktop,333,3,2385.58,1,4,4,144,At Risk (High Value)
+2919,Organic,Mobile,15,4,2390.61,5,4,4,544,Champions
+2071,Email,Desktop,117,5,2405.08,2,5,4,254,At Risk (High Value)
+329,Paid Search,Tablet,39,3,2407.6,4,4,4,444,Champions
+1816,Email,Tablet,156,5,2409.19,2,5,4,254,At Risk (High Value)
+2906,Paid Search,Mobile,73,3,2410.09,3,4,4,344,Loyal Customers
+694,Paid Search,Mobile,55,6,2412.41,4,5,4,454,Champions
+2386,Email,Mobile,34,3,2412.41,4,4,4,444,Champions
+729,Paid Search,Desktop,17,5,2412.92,5,5,4,554,Champions
+1906,Email,Desktop,52,2,2414.87,4,3,4,434,Potential Loyalists
+2223,Social,Mobile,37,5,2418.25,4,5,4,454,Champions
+1323,Paid Search,Tablet,6,4,2419.01,5,4,4,544,Champions
+677,Paid Search,Desktop,36,6,2420.54,4,5,4,454,Champions
+251,Social,Mobile,37,4,2422.75,4,4,4,444,Champions
+1865,Email,Mobile,140,5,2423.77,2,5,4,254,At Risk (High Value)
+1023,Social,Desktop,2,3,2429.51,5,4,4,544,Champions
+2926,Organic,Mobile,2,4,2431.91,5,4,4,544,Champions
+2881,Organic,Mobile,23,3,2433.16,5,4,4,544,Champions
+1261,Social,Mobile,80,1,2434.45,3,2,4,324,Needs Attention
+1154,Social,Tablet,258,4,2434.52,1,4,4,144,At Risk (High Value)
+1353,Social,Tablet,59,4,2435.59,3,4,4,344,Loyal Customers
+967,Organic,Mobile,11,5,2435.72,5,5,4,554,Champions
+217,Organic,Mobile,2,3,2437.22,5,4,4,544,Champions
+1415,Paid Search,Mobile,42,4,2437.24,4,4,4,444,Champions
+959,Paid Search,Tablet,100,5,2437.37,3,5,4,354,Loyal Customers
+631,Paid Search,Tablet,7,4,2438.6,5,4,4,544,Champions
+1085,Social,Desktop,165,3,2441.44,2,4,4,244,At Risk (High Value)
+605,Organic,Tablet,56,5,2442.55,4,5,4,454,Champions
+1489,Paid Search,Desktop,15,3,2446.27,5,4,4,544,Champions
+2044,Organic,Mobile,38,4,2446.54,4,4,4,444,Champions
+1093,Organic,Desktop,189,4,2448.35,1,4,4,144,At Risk (High Value)
+2123,Organic,Mobile,155,3,2448.37,2,4,4,244,At Risk (High Value)
+2686,Email,Desktop,101,4,2449.15,3,4,4,344,Loyal Customers
+2557,Email,Mobile,4,5,2450.89,5,5,4,554,Champions
+539,Email,Mobile,55,3,2451.6,4,4,4,444,Champions
+992,Paid Search,Mobile,80,5,2451.93,3,5,4,354,Loyal Customers
+588,Social,Desktop,163,4,2453.21,2,4,4,244,At Risk (High Value)
+1655,Social,Desktop,61,4,2453.35,3,4,4,344,Loyal Customers
+2831,Paid Search,Desktop,72,4,2454.14,3,4,4,344,Loyal Customers
+673,Email,Mobile,209,2,2455.86,1,3,4,134,About to Sleep
+565,Email,Mobile,21,4,2459.77,5,4,4,544,Champions
+220,Organic,Mobile,22,7,2460.15,5,5,4,554,Champions
+1759,Social,Desktop,230,1,2463.8,1,2,4,124,About to Sleep
+1320,Organic,Tablet,54,4,2464.27,4,4,4,444,Champions
+1647,Email,Desktop,61,5,2464.97,3,5,4,354,Loyal Customers
+2654,Email,Desktop,208,2,2469.75,1,3,4,134,About to Sleep
+1594,Organic,Desktop,4,5,2473.28,5,5,4,554,Champions
+968,Organic,Mobile,195,5,2473.78,1,5,4,154,At Risk (High Value)
+341,Organic,Mobile,6,6,2475.66,5,5,4,554,Champions
+1940,Social,Desktop,61,5,2477.21,3,5,4,354,Loyal Customers
+527,Social,Tablet,165,4,2480.68,2,4,4,244,At Risk (High Value)
+728,Social,Tablet,128,5,2484.81,2,5,4,254,At Risk (High Value)
+634,Email,Mobile,48,3,2486.16,4,4,4,444,Champions
+1622,Email,Tablet,33,3,2487.0,4,4,4,444,Champions
+1047,Email,Tablet,42,7,2488.01,4,5,4,454,Champions
+1445,Organic,Tablet,16,3,2490.67,5,4,4,544,Champions
+158,Organic,Desktop,1,6,2494.78,5,5,4,554,Champions
+507,Paid Search,Tablet,31,3,2500.65,4,4,4,444,Champions
+153,Email,Mobile,43,7,2501.2,4,5,4,454,Champions
+1000,Email,Tablet,97,3,2503.68,3,4,4,344,Loyal Customers
+170,Organic,Tablet,78,7,2503.93,3,5,4,354,Loyal Customers
+2158,Social,Desktop,73,4,2504.11,3,4,4,344,Loyal Customers
+2795,Paid Search,Desktop,98,5,2506.35,3,5,4,354,Loyal Customers
+1630,Paid Search,Mobile,91,4,2506.59,3,4,4,344,Loyal Customers
+1124,Paid Search,Desktop,71,3,2506.8,3,4,4,344,Loyal Customers
+1598,Paid Search,Tablet,44,6,2511.43,4,5,4,454,Champions
+2649,Social,Tablet,195,3,2512.03,1,4,4,144,At Risk (High Value)
+459,Organic,Desktop,67,5,2515.73,3,5,4,354,Loyal Customers
+1859,Paid Search,Desktop,272,2,2516.25,1,3,4,134,About to Sleep
+2917,Paid Search,Desktop,104,3,2516.95,3,4,4,344,Loyal Customers
+644,Organic,Mobile,103,3,2516.96,3,4,4,344,Loyal Customers
+314,Social,Mobile,1,7,2518.64,5,5,4,554,Champions
+102,Organic,Desktop,64,4,2519.0,3,4,4,344,Loyal Customers
+2152,Organic,Tablet,146,2,2521.11,2,3,4,234,Needs Attention
+678,Email,Desktop,1,5,2522.0,5,5,4,554,Champions
+1729,Social,Desktop,40,5,2522.83,4,5,4,454,Champions
+202,Organic,Mobile,29,4,2523.24,4,4,4,444,Champions
+832,Paid Search,Tablet,199,3,2524.54,1,4,4,144,At Risk (High Value)
+750,Paid Search,Desktop,22,4,2526.21,5,4,4,544,Champions
+205,Organic,Tablet,232,5,2531.37,1,5,4,154,At Risk (High Value)
+517,Email,Tablet,43,4,2532.59,4,4,4,444,Champions
+1531,Organic,Desktop,64,2,2532.81,3,3,4,334,Needs Attention
+753,Paid Search,Tablet,157,3,2536.42,2,4,4,244,At Risk (High Value)
+2584,Paid Search,Desktop,57,5,2538.85,3,5,4,354,Loyal Customers
+2121,Paid Search,Tablet,244,4,2544.25,1,4,4,144,At Risk (High Value)
+1997,Social,Tablet,10,5,2549.27,5,5,4,554,Champions
+1623,Paid Search,Tablet,29,4,2553.94,4,4,4,444,Champions
+2942,Organic,Mobile,274,3,2559.5,1,4,4,144,At Risk (High Value)
+2149,Email,Mobile,46,2,2562.12,4,3,4,434,Potential Loyalists
+1967,Paid Search,Mobile,88,4,2573.93,3,4,4,344,Loyal Customers
+2350,Paid Search,Mobile,334,2,2582.81,1,3,4,134,About to Sleep
+1772,Paid Search,Tablet,30,4,2582.99,4,4,4,444,Champions
+2809,Organic,Tablet,99,4,2584.56,3,4,4,344,Loyal Customers
+895,Email,Desktop,48,5,2584.91,4,5,4,454,Champions
+1689,Organic,Desktop,97,4,2586.7,3,4,4,344,Loyal Customers
+2716,Paid Search,Tablet,34,5,2590.35,4,5,4,454,Champions
+1463,Email,Mobile,47,6,2595.48,4,5,4,454,Champions
+1401,Paid Search,Mobile,62,2,2596.32,3,3,4,334,Needs Attention
+104,Organic,Mobile,16,8,2596.53,5,5,4,554,Champions
+1903,Social,Desktop,197,4,2600.17,1,4,4,144,At Risk (High Value)
+551,Paid Search,Tablet,132,5,2607.57,2,5,4,254,At Risk (High Value)
+321,Paid Search,Desktop,43,6,2612.56,4,5,4,454,Champions
+642,Organic,Desktop,183,5,2614.0,2,5,4,254,At Risk (High Value)
+174,Email,Mobile,111,5,2616.61,2,5,4,254,At Risk (High Value)
+1037,Paid Search,Mobile,67,4,2617.22,3,4,4,344,Loyal Customers
+1860,Organic,Desktop,126,5,2619.37,2,5,4,254,At Risk (High Value)
+312,Email,Desktop,9,6,2620.7,5,5,4,554,Champions
+995,Email,Tablet,46,5,2621.54,4,5,4,454,Champions
+418,Organic,Desktop,37,6,2621.79,4,5,4,454,Champions
+91,Paid Search,Desktop,101,5,2622.0,3,5,4,354,Loyal Customers
+503,Paid Search,Tablet,56,5,2624.81,4,5,4,454,Champions
+693,Paid Search,Tablet,169,2,2626.35,2,3,4,234,Needs Attention
+316,Social,Mobile,16,5,2629.6,5,5,4,554,Champions
+505,Paid Search,Mobile,56,5,2634.48,4,5,4,454,Champions
+2528,Organic,Mobile,54,4,2637.84,4,4,4,444,Champions
+2561,Organic,Mobile,35,3,2637.99,4,4,4,444,Champions
+624,Paid Search,Mobile,47,3,2638.01,4,4,4,444,Champions
+405,Email,Tablet,30,6,2640.69,4,5,4,454,Champions
+338,Social,Tablet,73,6,2643.63,3,5,4,354,Loyal Customers
+1096,Organic,Mobile,49,4,2647.49,4,4,4,444,Champions
+754,Paid Search,Tablet,39,4,2658.65,4,4,4,444,Champions
+574,Paid Search,Tablet,36,6,2661.05,4,5,4,454,Champions
+1602,Organic,Tablet,61,4,2667.69,3,4,4,344,Loyal Customers
+976,Organic,Tablet,34,5,2671.96,4,5,4,454,Champions
+2101,Paid Search,Mobile,202,3,2672.14,1,4,4,144,At Risk (High Value)
+1753,Paid Search,Tablet,111,2,2673.75,2,3,4,234,Needs Attention
+344,Social,Mobile,37,4,2678.98,4,4,4,444,Champions
+54,Social,Mobile,23,10,2686.44,5,5,4,554,Champions
+1551,Email,Mobile,138,2,2690.9,2,3,4,234,Needs Attention
+145,Paid Search,Mobile,27,7,2699.16,4,5,4,454,Champions
+794,Paid Search,Tablet,25,3,2699.74,5,4,4,544,Champions
+2043,Organic,Desktop,9,4,2701.31,5,4,4,544,Champions
+2260,Paid Search,Tablet,168,2,2702.42,2,3,4,234,Needs Attention
+388,Email,Desktop,8,6,2702.65,5,5,4,554,Champions
+981,Paid Search,Mobile,6,5,2703.66,5,5,5,555,Champions
+1832,Email,Mobile,56,5,2704.35,4,5,5,455,Champions
+1877,Paid Search,Mobile,61,2,2704.51,3,3,5,335,Needs Attention
+972,Email,Mobile,21,4,2715.98,5,4,5,545,Champions
+493,Paid Search,Mobile,18,5,2720.09,5,5,5,555,Champions
+1995,Social,Mobile,72,5,2722.23,3,5,5,355,Loyal Customers
+1823,Organic,Tablet,121,3,2724.78,2,4,5,245,At Risk (High Value)
+2935,Email,Tablet,76,5,2725.23,3,5,5,355,Loyal Customers
+454,Social,Desktop,31,4,2726.64,4,4,5,445,Champions
+387,Email,Tablet,62,5,2729.93,3,5,5,355,Loyal Customers
+558,Social,Desktop,1,5,2731.34,5,5,5,555,Champions
+124,Social,Tablet,31,8,2731.71,4,5,5,455,Champions
+1263,Social,Tablet,21,4,2736.78,5,4,5,545,Champions
+1829,Social,Tablet,349,1,2737.56,1,2,5,125,About to Sleep
+908,Paid Search,Mobile,76,4,2739.96,3,4,5,345,Loyal Customers
+76,Email,Mobile,7,10,2740.35,5,5,5,555,Champions
+615,Social,Tablet,28,7,2745.12,4,5,5,455,Champions
+2524,Paid Search,Tablet,61,4,2751.25,3,4,5,345,Loyal Customers
+273,Organic,Tablet,39,5,2752.97,4,5,5,455,Champions
+310,Paid Search,Desktop,256,4,2753.14,1,4,5,145,At Risk (High Value)
+2713,Organic,Desktop,211,3,2754.72,1,4,5,145,At Risk (High Value)
+438,Social,Desktop,16,3,2756.53,5,4,5,545,Champions
+1198,Social,Desktop,232,3,2757.23,1,4,5,145,At Risk (High Value)
+119,Email,Mobile,24,7,2761.04,5,5,5,555,Champions
+319,Email,Mobile,105,6,2764.43,3,5,5,355,Loyal Customers
+1557,Organic,Mobile,206,4,2765.22,1,4,5,145,At Risk (High Value)
+2921,Organic,Desktop,116,4,2769.64,2,4,5,245,At Risk (High Value)
+256,Organic,Desktop,86,8,2773.65,3,5,5,355,Loyal Customers
+484,Organic,Mobile,139,4,2774.81,2,4,5,245,At Risk (High Value)
+2470,Paid Search,Tablet,86,2,2774.87,3,3,5,335,Needs Attention
+1751,Paid Search,Desktop,126,2,2774.9,2,3,5,235,Needs Attention
+1389,Social,Mobile,16,3,2775.69,5,4,5,545,Champions
+359,Email,Mobile,87,5,2781.16,3,5,5,355,Loyal Customers
+147,Social,Desktop,11,6,2781.48,5,5,5,555,Champions
+2741,Social,Desktop,19,5,2786.77,5,5,5,555,Champions
+444,Organic,Mobile,4,6,2789.61,5,5,5,555,Champions
+1380,Organic,Mobile,38,4,2790.83,4,4,5,445,Champions
+83,Organic,Tablet,22,7,2795.24,5,5,5,555,Champions
+381,Email,Desktop,5,3,2797.38,5,4,5,545,Champions
+1901,Organic,Tablet,88,3,2805.14,3,4,5,345,Loyal Customers
+2520,Organic,Mobile,129,4,2805.4,2,4,5,245,At Risk (High Value)
+261,Social,Desktop,35,8,2805.48,4,5,5,455,Champions
+651,Organic,Mobile,159,4,2806.04,2,4,5,245,At Risk (High Value)
+1507,Email,Tablet,110,2,2806.89,2,3,5,235,Needs Attention
+113,Email,Tablet,33,7,2807.59,4,5,5,455,Champions
+1762,Paid Search,Mobile,53,4,2811.5,4,4,5,445,Champions
+658,Email,Tablet,3,5,2812.78,5,5,5,555,Champions
+790,Email,Desktop,105,4,2814.52,3,4,5,345,Loyal Customers
+1884,Email,Tablet,39,3,2815.86,4,4,5,445,Champions
+672,Social,Desktop,5,3,2819.59,5,4,5,545,Champions
+880,Paid Search,Desktop,174,4,2819.93,2,4,5,245,At Risk (High Value)
+127,Paid Search,Desktop,35,9,2823.31,4,5,5,455,Champions
+543,Social,Mobile,22,4,2829.3,5,4,5,545,Champions
+1292,Email,Tablet,32,3,2829.62,4,4,5,445,Champions
+2362,Social,Tablet,68,5,2833.32,3,5,5,355,Loyal Customers
+606,Social,Mobile,103,4,2833.64,3,4,5,345,Loyal Customers
+1281,Email,Desktop,51,3,2835.83,4,4,5,445,Champions
+648,Social,Tablet,247,5,2842.21,1,5,5,155,At Risk (High Value)
+357,Paid Search,Mobile,42,4,2845.45,4,4,5,445,Champions
+461,Organic,Desktop,4,7,2848.92,5,5,5,555,Champions
+168,Email,Desktop,6,4,2849.71,5,4,5,545,Champions
+955,Social,Desktop,7,4,2854.96,5,4,5,545,Champions
+2398,Email,Desktop,83,4,2873.68,3,4,5,345,Loyal Customers
+97,Social,Mobile,31,3,2877.67,4,4,5,445,Champions
+1524,Social,Tablet,43,3,2883.46,4,4,5,445,Champions
+180,Paid Search,Desktop,8,6,2888.54,5,5,5,555,Champions
+960,Paid Search,Tablet,39,4,2893.33,4,4,5,445,Champions
+2392,Paid Search,Mobile,6,3,2894.9,5,4,5,545,Champions
+872,Social,Tablet,95,4,2900.57,3,4,5,345,Loyal Customers
+550,Social,Tablet,35,5,2909.41,4,5,5,455,Champions
+1386,Paid Search,Mobile,44,7,2914.38,4,5,5,455,Champions
+741,Organic,Desktop,170,5,2915.84,2,5,5,255,At Risk (High Value)
+232,Email,Desktop,9,7,2916.05,5,5,5,555,Champions
+721,Social,Tablet,75,3,2919.78,3,4,5,345,Loyal Customers
+234,Email,Tablet,54,8,2922.28,4,5,5,455,Champions
+532,Organic,Desktop,66,6,2931.86,3,5,5,355,Loyal Customers
+215,Email,Tablet,273,3,2938.74,1,4,5,145,At Risk (High Value)
+1945,Paid Search,Desktop,89,3,2940.58,3,4,5,345,Loyal Customers
+143,Social,Desktop,11,8,2942.08,5,5,5,555,Champions
+2763,Email,Tablet,130,3,2945.64,2,4,5,245,At Risk (High Value)
+1710,Email,Desktop,111,4,2946.22,2,4,5,245,At Risk (High Value)
+944,Paid Search,Mobile,19,5,2946.85,5,5,5,555,Champions
+555,Paid Search,Desktop,104,4,2950.41,3,4,5,345,Loyal Customers
+178,Email,Desktop,51,4,2951.5,4,4,5,445,Champions
+841,Email,Mobile,9,7,2952.11,5,5,5,555,Champions
+2301,Organic,Mobile,53,3,2953.25,4,4,5,445,Champions
+519,Organic,Desktop,144,5,2955.33,2,5,5,255,At Risk (High Value)
+72,Social,Tablet,5,9,2956.78,5,5,5,555,Champions
+607,Paid Search,Desktop,77,3,2957.24,3,4,5,345,Loyal Customers
+1351,Paid Search,Desktop,18,5,2957.6,5,5,5,555,Champions
+758,Email,Mobile,8,8,2969.59,5,5,5,555,Champions
+1666,Email,Mobile,243,2,2969.7,1,3,5,135,About to Sleep
+449,Paid Search,Tablet,2,5,2977.21,5,5,5,555,Champions
+1287,Paid Search,Tablet,157,3,2979.48,2,4,5,245,At Risk (High Value)
+2599,Paid Search,Mobile,108,4,2980.29,2,4,5,245,At Risk (High Value)
+1818,Organic,Mobile,42,3,2981.15,4,4,5,445,Champions
+2647,Paid Search,Desktop,246,2,2988.04,1,3,5,135,About to Sleep
+1665,Social,Tablet,6,6,2994.88,5,5,5,555,Champions
+248,Social,Desktop,50,7,3007.93,4,5,5,455,Champions
+291,Paid Search,Tablet,14,6,3010.43,5,5,5,555,Champions
+537,Organic,Tablet,71,7,3012.11,3,5,5,355,Loyal Customers
+2604,Organic,Desktop,55,6,3012.91,4,5,5,455,Champions
+214,Paid Search,Mobile,16,6,3019.15,5,5,5,555,Champions
+1299,Paid Search,Mobile,30,3,3028.71,4,4,5,445,Champions
+545,Social,Tablet,12,3,3033.62,5,4,5,545,Champions
+595,Social,Mobile,56,4,3034.48,4,4,5,445,Champions
+1423,Paid Search,Desktop,19,5,3045.85,5,5,5,555,Champions
+2084,Organic,Mobile,52,6,3049.75,4,5,5,455,Champions
+1191,Paid Search,Tablet,38,5,3051.46,4,5,5,455,Champions
+123,Email,Desktop,48,7,3051.82,4,5,5,455,Champions
+2547,Email,Desktop,34,3,3054.19,4,4,5,445,Champions
+1269,Organic,Desktop,98,3,3062.08,3,4,5,345,Loyal Customers
+1275,Social,Tablet,53,4,3069.69,4,4,5,445,Champions
+552,Email,Desktop,73,4,3071.63,3,4,5,345,Loyal Customers
+1398,Social,Desktop,23,4,3083.64,5,4,5,545,Champions
+820,Email,Desktop,66,4,3086.82,3,4,5,345,Loyal Customers
+779,Paid Search,Tablet,78,2,3088.1,3,3,5,335,Needs Attention
+2360,Social,Tablet,153,4,3091.71,2,4,5,245,At Risk (High Value)
+2870,Email,Tablet,30,4,3092.02,4,4,5,445,Champions
+748,Organic,Tablet,274,2,3104.47,1,3,5,135,About to Sleep
+756,Email,Tablet,52,4,3106.64,4,4,5,445,Champions
+683,Email,Desktop,114,3,3109.6,2,4,5,245,At Risk (High Value)
+353,Paid Search,Mobile,105,5,3110.26,3,5,5,355,Loyal Customers
+1010,Paid Search,Mobile,15,4,3111.75,5,4,5,545,Champions
+208,Social,Tablet,43,7,3113.89,4,5,5,455,Champions
+250,Social,Tablet,67,7,3114.49,3,5,5,355,Loyal Customers
+1451,Email,Tablet,123,5,3123.08,2,5,5,255,At Risk (High Value)
+128,Paid Search,Mobile,46,9,3124.45,4,5,5,455,Champions
+1419,Organic,Tablet,91,3,3127.27,3,4,5,345,Loyal Customers
+308,Email,Tablet,11,5,3127.34,5,5,5,555,Champions
+403,Organic,Mobile,12,6,3127.57,5,5,5,555,Champions
+289,Social,Mobile,158,5,3128.4,2,5,5,255,At Risk (High Value)
+57,Organic,Desktop,39,9,3142.71,4,5,5,455,Champions
+277,Organic,Tablet,27,8,3144.43,4,5,5,455,Champions
+847,Paid Search,Mobile,96,6,3144.93,3,5,5,355,Loyal Customers
+1021,Organic,Mobile,27,6,3145.03,4,5,5,455,Champions
+1075,Email,Mobile,196,5,3146.05,1,5,5,155,At Risk (High Value)
+487,Organic,Desktop,45,3,3147.91,4,4,5,445,Champions
+599,Email,Mobile,71,8,3154.33,3,5,5,355,Loyal Customers
+2941,Email,Tablet,32,4,3161.51,4,4,5,445,Champions
+1400,Social,Mobile,120,3,3161.72,2,4,5,245,At Risk (High Value)
+2201,Paid Search,Tablet,2,4,3162.06,5,4,5,545,Champions
+432,Paid Search,Desktop,27,5,3165.23,4,5,5,455,Champions
+888,Paid Search,Tablet,15,9,3166.14,5,5,5,555,Champions
+386,Email,Desktop,25,4,3172.22,5,4,5,545,Champions
+1825,Social,Tablet,35,5,3172.74,4,5,5,455,Champions
+675,Social,Tablet,77,6,3173.57,3,5,5,355,Loyal Customers
+243,Paid Search,Tablet,172,3,3178.13,2,4,5,245,At Risk (High Value)
+2120,Email,Mobile,143,3,3178.4,2,4,5,245,At Risk (High Value)
+213,Paid Search,Tablet,56,6,3182.06,4,5,5,455,Champions
+2192,Paid Search,Desktop,5,2,3185.7,5,3,5,535,Potential Loyalists
+236,Paid Search,Tablet,44,5,3188.16,4,5,5,455,Champions
+77,Organic,Desktop,10,7,3190.34,5,5,5,555,Champions
+597,Organic,Tablet,26,4,3201.42,4,4,5,445,Champions
+1163,Email,Mobile,35,5,3203.55,4,5,5,455,Champions
+1421,Paid Search,Desktop,107,4,3206.88,2,4,5,245,At Risk (High Value)
+513,Paid Search,Desktop,28,6,3214.78,4,5,5,455,Champions
+818,Paid Search,Desktop,52,6,3226.94,4,5,5,455,Champions
+450,Organic,Desktop,65,6,3228.1,3,5,5,355,Loyal Customers
+323,Organic,Tablet,23,5,3229.77,5,5,5,555,Champions
+221,Paid Search,Tablet,23,6,3235.66,5,5,5,555,Champions
+1916,Organic,Mobile,47,4,3238.3,4,4,5,445,Champions
+998,Social,Mobile,18,5,3240.33,5,5,5,555,Champions
+936,Paid Search,Desktop,90,5,3241.34,3,5,5,355,Loyal Customers
+727,Email,Tablet,18,3,3247.04,5,4,5,545,Champions
+313,Organic,Tablet,98,4,3251.04,3,4,5,345,Loyal Customers
+1049,Organic,Desktop,107,4,3251.61,2,4,5,245,At Risk (High Value)
+569,Organic,Desktop,75,5,3253.43,3,5,5,355,Loyal Customers
+1397,Organic,Mobile,58,2,3261.36,3,3,5,335,Needs Attention
+508,Organic,Tablet,29,4,3262.18,4,4,5,445,Champions
+270,Social,Tablet,40,9,3265.51,4,5,5,455,Champions
+2002,Social,Desktop,5,3,3272.39,5,4,5,545,Champions
+295,Organic,Tablet,3,5,3275.54,5,5,5,555,Champions
+317,Organic,Tablet,16,6,3282.71,5,5,5,555,Champions
+1060,Email,Mobile,60,7,3283.4,3,5,5,355,Loyal Customers
+1160,Paid Search,Mobile,148,5,3290.34,2,5,5,255,At Risk (High Value)
+1854,Organic,Tablet,31,4,3296.63,4,4,5,445,Champions
+999,Paid Search,Desktop,108,6,3299.8,2,5,5,255,At Risk (High Value)
+442,Email,Tablet,113,5,3299.86,2,5,5,255,At Risk (High Value)
+374,Organic,Desktop,64,4,3301.01,3,4,5,345,Loyal Customers
+2915,Email,Tablet,4,4,3301.85,5,4,5,545,Champions
+93,Email,Mobile,11,6,3311.09,5,5,5,555,Champions
+592,Paid Search,Tablet,189,6,3313.35,2,5,5,255,At Risk (High Value)
+1141,Email,Tablet,84,3,3316.28,3,4,5,345,Loyal Customers
+822,Paid Search,Tablet,12,6,3325.3,5,5,5,555,Champions
+1394,Organic,Desktop,56,4,3327.35,4,4,5,445,Champions
+891,Social,Desktop,79,8,3328.44,3,5,5,355,Loyal Customers
+761,Social,Tablet,3,5,3334.22,5,5,5,555,Champions
+2548,Email,Mobile,283,2,3334.78,1,3,5,135,About to Sleep
+225,Organic,Tablet,47,5,3335.52,4,5,5,455,Champions
+2493,Email,Tablet,26,5,3335.67,4,5,5,455,Champions
+504,Organic,Tablet,43,6,3337.38,4,5,5,455,Champions
+343,Paid Search,Mobile,54,5,3340.41,4,5,5,455,Champions
+242,Social,Desktop,6,6,3341.8,5,5,5,555,Champions
+1446,Email,Desktop,2,5,3350.44,5,5,5,555,Champions
+118,Organic,Desktop,8,6,3350.84,5,5,5,555,Champions
+63,Organic,Mobile,2,8,3351.3,5,5,5,555,Champions
+169,Social,Tablet,74,8,3356.95,3,5,5,355,Loyal Customers
+410,Organic,Tablet,25,6,3357.13,5,5,5,555,Champions
+1692,Social,Desktop,223,3,3357.45,1,4,5,145,At Risk (High Value)
+68,Social,Mobile,30,6,3358.0,4,5,5,455,Champions
+1116,Social,Tablet,41,5,3363.21,4,5,5,455,Champions
+1600,Paid Search,Tablet,2,4,3366.23,5,4,5,545,Champions
+1444,Organic,Desktop,53,5,3372.37,4,5,5,455,Champions
+1824,Social,Tablet,19,3,3373.39,5,4,5,545,Champions
+2318,Organic,Mobile,32,6,3374.56,4,5,5,455,Champions
+1115,Social,Tablet,87,5,3387.97,3,5,5,355,Loyal Customers
+249,Social,Mobile,107,3,3388.71,2,4,5,245,At Risk (High Value)
+1285,Social,Desktop,16,4,3388.88,5,4,5,545,Champions
+1147,Email,Desktop,65,5,3402.81,3,5,5,355,Loyal Customers
+135,Social,Mobile,55,8,3406.5,4,5,5,455,Champions
+1252,Email,Desktop,47,4,3413.4,4,4,5,445,Champions
+186,Email,Mobile,13,7,3420.76,5,5,5,555,Champions
+142,Email,Desktop,19,6,3421.83,5,5,5,555,Champions
+874,Email,Tablet,27,4,3423.46,4,4,5,445,Champions
+1644,Paid Search,Tablet,83,2,3424.12,3,3,5,335,Needs Attention
+224,Email,Tablet,84,6,3425.8,3,5,5,355,Loyal Customers
+52,Paid Search,Desktop,192,11,3428.82,1,5,5,155,At Risk (High Value)
+1730,Social,Mobile,46,3,3429.55,4,4,5,445,Champions
+164,Paid Search,Desktop,54,7,3430.79,4,5,5,455,Champions
+156,Paid Search,Tablet,24,8,3431.1,5,5,5,555,Champions
+134,Social,Mobile,43,10,3431.52,4,5,5,455,Champions
+1032,Organic,Mobile,10,7,3441.51,5,5,5,555,Champions
+1330,Email,Desktop,175,3,3441.61,2,4,5,245,At Risk (High Value)
+360,Paid Search,Tablet,13,7,3449.77,5,5,5,555,Champions
+912,Social,Desktop,47,3,3453.8,4,4,5,445,Champions
+2786,Paid Search,Desktop,31,4,3463.78,4,4,5,445,Champions
+686,Organic,Mobile,75,6,3474.54,3,5,5,355,Loyal Customers
+973,Organic,Tablet,105,3,3477.0,3,4,5,345,Loyal Customers
+290,Organic,Tablet,165,5,3478.9,2,5,5,255,At Risk (High Value)
+1457,Paid Search,Mobile,99,4,3479.7,3,4,5,345,Loyal Customers
+571,Social,Tablet,91,4,3482.02,3,4,5,345,Loyal Customers
+586,Paid Search,Mobile,64,5,3483.28,3,5,5,355,Loyal Customers
+62,Paid Search,Mobile,1,7,3487.45,5,5,5,555,Champions
+96,Paid Search,Tablet,81,5,3492.63,3,5,5,355,Loyal Customers
+1132,Organic,Mobile,68,6,3499.54,3,5,5,355,Loyal Customers
+744,Paid Search,Desktop,66,5,3503.78,3,5,5,355,Loyal Customers
+1653,Social,Mobile,25,4,3504.82,5,4,5,545,Champions
+745,Organic,Mobile,52,3,3508.66,4,4,5,445,Champions
+1138,Email,Mobile,131,4,3524.88,2,4,5,245,At Risk (High Value)
+100,Social,Tablet,19,7,3531.3,5,5,5,555,Champions
+2197,Social,Desktop,20,6,3534.22,5,5,5,555,Champions
+930,Email,Tablet,30,6,3534.83,4,5,5,455,Champions
+293,Organic,Mobile,124,5,3535.79,2,5,5,255,At Risk (High Value)
+2526,Social,Mobile,121,4,3536.39,2,4,5,245,At Risk (High Value)
+400,Social,Mobile,4,2,3541.15,5,3,5,535,Potential Loyalists
+562,Paid Search,Desktop,35,3,3541.93,4,4,5,445,Champions
+95,Email,Tablet,30,4,3564.56,4,4,5,445,Champions
+803,Social,Mobile,88,5,3571.17,3,5,5,355,Loyal Customers
+1392,Organic,Tablet,21,4,3573.47,5,4,5,545,Champions
+997,Paid Search,Tablet,162,3,3575.76,2,4,5,245,At Risk (High Value)
+2027,Organic,Desktop,42,3,3582.9,4,4,5,445,Champions
+325,Email,Tablet,98,6,3585.46,3,5,5,355,Loyal Customers
+368,Organic,Mobile,135,8,3590.32,2,5,5,255,At Risk (High Value)
+899,Email,Tablet,50,3,3595.22,4,4,5,445,Champions
+210,Organic,Mobile,171,4,3599.81,2,4,5,245,At Risk (High Value)
+657,Social,Tablet,73,6,3607.23,3,5,5,355,Loyal Customers
+1276,Email,Tablet,9,6,3609.37,5,5,5,555,Champions
+330,Email,Desktop,11,6,3615.41,5,5,5,555,Champions
+858,Social,Tablet,46,4,3617.2,4,4,5,445,Champions
+283,Paid Search,Mobile,45,5,3627.78,4,5,5,455,Champions
+1035,Organic,Mobile,37,4,3628.04,4,4,5,445,Champions
+2239,Social,Tablet,15,3,3636.77,5,4,5,545,Champions
+35,Social,Tablet,48,10,3638.19,4,5,5,455,Champions
+1043,Social,Mobile,111,4,3657.42,2,4,5,245,At Risk (High Value)
+1724,Email,Mobile,30,6,3661.44,4,5,5,455,Champions
+649,Paid Search,Tablet,54,6,3683.25,4,5,5,455,Champions
+516,Paid Search,Desktop,69,8,3689.78,3,5,5,355,Loyal Customers
+1100,Social,Desktop,177,4,3690.47,2,4,5,245,At Risk (High Value)
+1130,Social,Mobile,64,4,3700.62,3,4,5,345,Loyal Customers
+486,Organic,Tablet,52,8,3700.62,4,5,5,455,Champions
+1098,Email,Tablet,55,4,3715.61,4,4,5,445,Champions
+1588,Email,Mobile,70,6,3720.39,3,5,5,355,Loyal Customers
+122,Organic,Mobile,79,5,3721.16,3,5,5,355,Loyal Customers
+126,Social,Tablet,81,10,3727.74,3,5,5,355,Loyal Customers
+557,Paid Search,Tablet,17,6,3732.87,5,5,5,555,Champions
+120,Paid Search,Desktop,49,7,3735.74,4,5,5,455,Champions
+1333,Email,Tablet,106,6,3745.89,2,5,5,255,At Risk (High Value)
+2244,Organic,Tablet,108,5,3746.06,2,5,5,255,At Risk (High Value)
+462,Organic,Mobile,21,11,3749.78,5,5,5,555,Champions
+2672,Paid Search,Desktop,86,4,3754.92,3,4,5,345,Loyal Customers
+857,Organic,Tablet,19,6,3764.59,5,5,5,555,Champions
+47,Email,Tablet,78,7,3765.94,3,5,5,355,Loyal Customers
+1220,Paid Search,Desktop,57,4,3783.8,4,4,5,445,Champions
+383,Social,Desktop,14,7,3797.05,5,5,5,555,Champions
+602,Social,Tablet,42,4,3804.72,4,4,5,445,Champions
+481,Social,Mobile,60,6,3810.2,3,5,5,355,Loyal Customers
+307,Paid Search,Mobile,10,7,3815.06,5,5,5,555,Champions
+132,Social,Desktop,34,10,3821.72,4,5,5,455,Champions
+424,Social,Desktop,237,4,3827.91,1,4,5,145,At Risk (High Value)
+670,Email,Desktop,50,7,3845.98,4,5,5,455,Champions
+151,Organic,Mobile,106,7,3847.97,3,5,5,355,Loyal Customers
+229,Email,Desktop,20,9,3850.67,5,5,5,555,Champions
+332,Organic,Desktop,42,5,3866.0,4,5,5,455,Champions
+366,Email,Mobile,16,9,3872.77,5,5,5,555,Champions
+807,Paid Search,Mobile,24,5,3928.29,5,5,5,555,Champions
+103,Paid Search,Tablet,46,8,3942.16,4,5,5,455,Champions
+394,Email,Mobile,84,9,3942.58,3,5,5,355,Loyal Customers
+1595,Organic,Desktop,12,5,3942.85,5,5,5,555,Champions
+408,Social,Tablet,5,7,3944.7,5,5,5,555,Champions
+943,Paid Search,Mobile,38,5,3953.44,4,5,5,455,Champions
+2273,Social,Desktop,11,4,3954.81,5,4,5,545,Champions
+1667,Organic,Mobile,49,4,3962.91,4,4,5,445,Champions
+1201,Organic,Mobile,9,8,3967.73,5,5,5,555,Champions
+162,Social,Mobile,16,11,3976.27,5,5,5,555,Champions
+1737,Email,Mobile,58,6,3981.95,3,5,5,355,Loyal Customers
+55,Paid Search,Mobile,7,14,3985.13,5,5,5,555,Champions
+356,Social,Tablet,41,5,3986.87,4,5,5,455,Champions
+99,Email,Desktop,10,9,3989.8,5,5,5,555,Champions
+2443,Organic,Desktop,114,4,3994.08,2,4,5,245,At Risk (High Value)
+300,Social,Tablet,26,10,3996.88,4,5,5,455,Champions
+924,Paid Search,Mobile,85,7,3997.79,3,5,5,355,Loyal Customers
+176,Organic,Tablet,164,6,4001.22,2,5,5,255,At Risk (High Value)
+114,Organic,Mobile,21,8,4006.44,5,5,5,555,Champions
+292,Email,Desktop,3,7,4006.51,5,5,5,555,Champions
+348,Social,Tablet,5,5,4019.89,5,5,5,555,Champions
+78,Email,Desktop,2,5,4033.57,5,5,5,555,Champions
+59,Email,Mobile,4,9,4034.05,5,5,5,555,Champions
+885,Social,Desktop,22,5,4049.12,5,5,5,555,Champions
+358,Email,Mobile,20,6,4052.69,5,5,5,555,Champions
+1300,Social,Desktop,4,4,4055.79,5,4,5,545,Champions
+2175,Paid Search,Mobile,96,4,4062.74,3,4,5,345,Loyal Customers
+1072,Email,Mobile,3,5,4069.73,5,5,5,555,Champions
+144,Social,Desktop,1,8,4069.8,5,5,5,555,Champions
+690,Organic,Mobile,16,4,4074.17,5,4,5,545,Champions
+1687,Paid Search,Desktop,24,3,4085.1,5,4,5,545,Champions
+137,Organic,Desktop,50,10,4085.68,4,5,5,455,Champions
+109,Paid Search,Desktop,31,7,4085.81,4,5,5,455,Champions
+1197,Social,Mobile,60,4,4087.52,3,4,5,345,Loyal Customers
+1695,Email,Mobile,46,8,4095.38,4,5,5,455,Champions
+1495,Social,Tablet,10,5,4098.41,5,5,5,555,Champions
+175,Social,Mobile,1,7,4114.93,5,5,5,555,Champions
+218,Social,Desktop,50,7,4117.01,4,5,5,455,Champions
+49,Social,Tablet,39,13,4122.59,4,5,5,455,Champions
+1957,Organic,Tablet,57,3,4140.6,4,4,5,445,Champions
+975,Social,Desktop,48,5,4146.67,4,5,5,455,Champions
+770,Email,Desktop,59,7,4147.23,3,5,5,355,Loyal Customers
+810,Paid Search,Desktop,99,6,4149.57,3,5,5,355,Loyal Customers
+2204,Social,Tablet,36,5,4153.47,4,5,5,455,Champions
+812,Paid Search,Desktop,12,3,4167.78,5,4,5,545,Champions
+1227,Social,Tablet,6,5,4171.02,5,5,5,555,Champions
+1633,Paid Search,Desktop,52,4,4178.22,4,4,5,445,Champions
+315,Social,Desktop,15,10,4180.66,5,5,5,555,Champions
+609,Social,Tablet,29,6,4202.85,4,5,5,455,Champions
+1326,Paid Search,Mobile,83,6,4237.19,3,5,5,355,Loyal Customers
+219,Social,Desktop,30,6,4245.92,4,5,5,455,Champions
+125,Paid Search,Desktop,27,13,4251.61,4,5,5,455,Champions
+413,Social,Desktop,44,6,4256.33,4,5,5,455,Champions
+2530,Email,Desktop,16,4,4261.91,5,4,5,545,Champions
+911,Paid Search,Tablet,22,7,4269.82,5,5,5,555,Champions
+1284,Organic,Desktop,47,6,4277.9,4,5,5,455,Champions
+149,Paid Search,Desktop,2,8,4277.94,5,5,5,555,Champions
+184,Email,Desktop,153,9,4287.26,2,5,5,255,At Risk (High Value)
+238,Email,Desktop,32,7,4291.82,4,5,5,455,Champions
+235,Paid Search,Desktop,7,7,4317.79,5,5,5,555,Champions
+1518,Email,Mobile,169,5,4330.24,2,5,5,255,At Risk (High Value)
+73,Organic,Desktop,20,7,4332.85,5,5,5,555,Champions
+1042,Social,Mobile,27,5,4342.52,4,5,5,455,Champions
+889,Paid Search,Tablet,20,4,4362.95,5,4,5,545,Champions
+268,Email,Desktop,25,10,4365.71,5,5,5,555,Champions
+716,Email,Mobile,58,5,4376.3,3,5,5,355,Loyal Customers
+933,Paid Search,Desktop,9,5,4406.32,5,5,5,555,Champions
+1294,Organic,Mobile,119,4,4435.09,2,4,5,245,At Risk (High Value)
+88,Organic,Mobile,90,10,4438.53,3,5,5,355,Loyal Customers
+1218,Paid Search,Desktop,25,5,4445.47,4,5,5,455,Champions
+1887,Paid Search,Tablet,131,4,4452.42,2,4,5,245,At Risk (High Value)
+859,Organic,Desktop,114,5,4458.13,2,5,5,255,At Risk (High Value)
+1073,Organic,Desktop,144,6,4464.09,2,5,5,255,At Risk (High Value)
+195,Email,Tablet,86,9,4464.71,3,5,5,355,Loyal Customers
+639,Paid Search,Tablet,17,5,4470.3,5,5,5,555,Champions
+228,Organic,Mobile,9,5,4478.67,5,5,5,555,Champions
+421,Social,Mobile,79,5,4485.13,3,5,5,355,Loyal Customers
+66,Social,Tablet,9,10,4490.14,5,5,5,555,Champions
+477,Social,Tablet,89,7,4492.78,3,5,5,355,Loyal Customers
+523,Email,Desktop,84,4,4507.14,3,4,5,345,Loyal Customers
+801,Email,Mobile,18,7,4553.75,5,5,5,555,Champions
+305,Social,Mobile,47,5,4557.92,4,5,5,455,Champions
+259,Email,Mobile,11,9,4560.45,5,5,5,555,Champions
+304,Email,Desktop,63,6,4568.68,3,5,5,355,Loyal Customers
+166,Paid Search,Desktop,18,8,4574.82,5,5,5,555,Champions
+774,Paid Search,Tablet,277,3,4600.99,1,4,5,145,At Risk (High Value)
+382,Email,Desktop,27,6,4613.02,4,5,5,455,Champions
+267,Email,Desktop,46,8,4672.26,4,5,5,455,Champions
+1363,Email,Desktop,180,4,4687.27,2,4,5,245,At Risk (High Value)
+42,Organic,Mobile,12,13,4719.66,5,5,5,555,Champions
+1959,Paid Search,Tablet,51,3,4726.59,4,4,5,445,Champions
+520,Organic,Mobile,51,5,4740.68,4,5,5,455,Champions
+106,Organic,Mobile,26,8,4746.91,4,5,5,455,Champions
+2456,Organic,Mobile,105,3,4766.88,3,4,5,345,Loyal Customers
+182,Social,Tablet,8,7,4782.08,5,5,5,555,Champions
+1145,Organic,Mobile,10,5,4822.83,5,5,5,555,Champions
+1203,Paid Search,Tablet,17,4,4856.45,5,4,5,545,Champions
+194,Paid Search,Mobile,4,10,4859.55,5,5,5,555,Champions
+395,Paid Search,Mobile,71,9,4860.93,3,5,5,355,Loyal Customers
+26,Email,Desktop,26,11,4871.29,4,5,5,455,Champions
+1652,Email,Desktop,36,4,4880.8,4,4,5,445,Champions
+2007,Social,Desktop,82,3,4954.04,3,4,5,345,Loyal Customers
+1056,Social,Mobile,12,5,4960.22,5,5,5,555,Champions
+140,Organic,Tablet,26,8,4981.74,4,5,5,455,Champions
+2055,Social,Desktop,50,3,5000.95,4,4,5,445,Champions
+198,Organic,Desktop,71,11,5022.68,3,5,5,355,Loyal Customers
+331,Organic,Tablet,13,7,5034.36,5,5,5,555,Champions
+399,Social,Tablet,25,8,5051.32,5,5,5,555,Champions
+1219,Paid Search,Tablet,34,6,5057.68,4,5,5,455,Champions
+154,Paid Search,Mobile,3,7,5061.13,5,5,5,555,Champions
+110,Social,Desktop,63,9,5086.31,3,5,5,355,Loyal Customers
+1282,Paid Search,Mobile,37,4,5086.88,4,4,5,445,Champions
+129,Social,Desktop,110,9,5088.66,2,5,5,255,At Risk (High Value)
+1041,Email,Tablet,18,6,5090.67,5,5,5,555,Champions
+121,Paid Search,Desktop,86,10,5119.49,3,5,5,355,Loyal Customers
+41,Paid Search,Tablet,127,7,5121.33,2,5,5,255,At Risk (High Value)
+1636,Organic,Desktop,38,7,5126.06,4,5,5,455,Champions
+246,Email,Tablet,62,7,5127.65,3,5,5,355,Loyal Customers
+157,Paid Search,Tablet,97,6,5138.6,3,5,5,355,Loyal Customers
+90,Social,Desktop,1,10,5139.47,5,5,5,555,Champions
+39,Paid Search,Tablet,4,10,5151.88,5,5,5,555,Champions
+287,Paid Search,Tablet,41,9,5206.34,4,5,5,455,Champions
+1857,Organic,Desktop,4,5,5215.87,5,5,5,555,Champions
+179,Organic,Mobile,87,6,5217.37,3,5,5,355,Loyal Customers
+1418,Email,Desktop,6,5,5217.66,5,5,5,555,Champions
+327,Paid Search,Tablet,32,7,5221.03,4,5,5,455,Champions
+187,Paid Search,Mobile,75,7,5233.65,3,5,5,355,Loyal Customers
+165,Organic,Tablet,11,8,5250.03,5,5,5,555,Champions
+155,Organic,Tablet,1,12,5255.57,5,5,5,555,Champions
+723,Organic,Desktop,173,7,5336.21,2,5,5,255,At Risk (High Value)
+209,Paid Search,Mobile,26,9,5342.62,4,5,5,455,Champions
+2159,Paid Search,Desktop,32,6,5359.03,4,5,5,455,Champions
+160,Paid Search,Desktop,163,7,5385.44,2,5,5,255,At Risk (High Value)
+298,Organic,Desktop,3,8,5404.68,5,5,5,555,Champions
+737,Paid Search,Tablet,30,7,5407.42,4,5,5,455,Champions
+1204,Paid Search,Tablet,10,7,5412.39,5,5,5,555,Champions
+138,Organic,Mobile,33,10,5442.97,4,5,5,455,Champions
+86,Social,Desktop,14,9,5449.96,5,5,5,555,Champions
+70,Paid Search,Mobile,4,12,5461.25,5,5,5,555,Champions
+69,Social,Desktop,19,7,5526.04,5,5,5,555,Champions
+139,Paid Search,Tablet,10,9,5588.84,5,5,5,555,Champions
+216,Email,Mobile,59,7,5685.64,3,5,5,355,Loyal Customers
+223,Paid Search,Mobile,40,9,5714.26,4,5,5,455,Champions
+826,Social,Tablet,24,6,5754.36,5,5,5,555,Champions
+43,Paid Search,Mobile,11,15,5823.24,5,5,5,555,Champions
+379,Email,Desktop,2,9,5974.25,5,5,5,555,Champions
+87,Email,Tablet,16,10,6019.02,5,5,5,555,Champions
+850,Social,Mobile,29,7,6046.96,4,5,5,455,Champions
+38,Email,Mobile,7,13,6119.68,5,5,5,555,Champions
+79,Email,Mobile,23,12,6151.82,5,5,5,555,Champions
+204,Social,Mobile,87,10,6184.64,3,5,5,355,Loyal Customers
+294,Social,Tablet,83,7,6195.1,3,5,5,355,Loyal Customers
+211,Organic,Desktop,157,7,6214.85,2,5,5,255,At Risk (High Value)
+29,Social,Mobile,15,13,6218.44,5,5,5,555,Champions
+203,Paid Search,Desktop,5,8,6241.66,5,5,5,555,Champions
+183,Paid Search,Tablet,1,10,6273.6,5,5,5,555,Champions
+544,Organic,Mobile,5,6,6369.78,5,5,5,555,Champions
+254,Paid Search,Tablet,15,8,6373.57,5,5,5,555,Champions
+159,Paid Search,Tablet,24,11,6374.68,5,5,5,555,Champions
+497,Paid Search,Mobile,50,9,6384.07,4,5,5,455,Champions
+50,Paid Search,Desktop,51,14,6394.62,4,5,5,455,Champions
+130,Email,Tablet,71,9,6402.36,3,5,5,355,Loyal Customers
+781,Social,Mobile,40,5,6403.56,4,5,5,455,Champions
+74,Organic,Desktop,2,12,6408.47,5,5,5,555,Champions
+67,Social,Desktop,68,10,6463.49,3,5,5,355,Loyal Customers
+81,Social,Desktop,5,10,6469.18,5,5,5,555,Champions
+56,Organic,Mobile,11,9,6509.65,5,5,5,555,Champions
+1334,Organic,Mobile,43,7,6542.38,4,5,5,455,Champions
+239,Social,Desktop,20,13,6563.08,5,5,5,555,Champions
+136,Email,Desktop,115,10,6574.84,2,5,5,255,At Risk (High Value)
+71,Organic,Mobile,52,17,6604.42,4,5,5,455,Champions
+116,Organic,Desktop,67,7,6612.94,3,5,5,355,Loyal Customers
+53,Organic,Tablet,30,11,6711.73,4,5,5,455,Champions
+30,Organic,Desktop,35,11,6789.08,4,5,5,455,Champions
+311,Social,Tablet,20,8,6792.58,5,5,5,555,Champions
+82,Paid Search,Tablet,9,10,6903.04,5,5,5,555,Champions
+98,Social,Desktop,10,9,6939.99,5,5,5,555,Champions
+141,Organic,Tablet,28,8,6956.99,4,5,5,455,Champions
+19,Email,Mobile,30,17,6969.42,4,5,5,455,Champions
+84,Email,Tablet,34,15,6981.97,4,5,5,455,Champions
+133,Email,Tablet,18,11,7001.27,5,5,5,555,Champions
+108,Paid Search,Tablet,5,11,7042.67,5,5,5,555,Champions
+759,Organic,Desktop,8,5,7050.29,5,5,5,555,Champions
+200,Paid Search,Mobile,155,10,7050.94,2,5,5,255,At Risk (High Value)
+65,Social,Tablet,40,10,7058.58,4,5,5,455,Champions
+60,Social,Mobile,66,9,7196.96,3,5,5,355,Loyal Customers
+25,Paid Search,Mobile,4,14,7216.41,5,5,5,555,Champions
+1553,Organic,Desktop,138,4,7346.04,2,4,5,245,At Risk (High Value)
+48,Email,Tablet,17,15,7352.65,5,5,5,555,Champions
+101,Organic,Mobile,19,12,7447.68,5,5,5,555,Champions
+111,Email,Tablet,18,9,7477.42,5,5,5,555,Champions
+281,Email,Desktop,46,11,7707.87,4,5,5,455,Champions
+443,Email,Tablet,73,7,7714.74,3,5,5,355,Loyal Customers
+27,Social,Tablet,39,13,7754.64,4,5,5,455,Champions
+44,Paid Search,Desktop,80,18,7801.28,3,5,5,355,Loyal Customers
+146,Organic,Mobile,29,14,7810.87,4,5,5,455,Champions
+352,Email,Desktop,1,10,7960.89,5,5,5,555,Champions
+274,Social,Mobile,9,13,8042.35,5,5,5,555,Champions
+61,Email,Mobile,20,18,8133.57,5,5,5,555,Champions
+28,Email,Mobile,15,11,8161.16,5,5,5,555,Champions
+22,Email,Desktop,8,20,8348.99,5,5,5,555,Champions
+80,Email,Mobile,56,15,8379.82,4,5,5,455,Champions
+45,Paid Search,Tablet,131,13,8491.44,2,5,5,255,At Risk (High Value)
+23,Email,Desktop,12,17,8515.47,5,5,5,555,Champions
+263,Organic,Mobile,21,12,8583.1,5,5,5,555,Champions
+46,Organic,Desktop,15,10,8821.55,5,5,5,555,Champions
+18,Paid Search,Desktop,6,17,8939.56,5,5,5,555,Champions
+75,Paid Search,Desktop,60,17,9045.19,3,5,5,355,Loyal Customers
+34,Organic,Tablet,12,16,9071.58,5,5,5,555,Champions
+105,Email,Desktop,36,13,9177.56,4,5,5,455,Champions
+20,Organic,Desktop,31,20,9240.53,4,5,5,455,Champions
+64,Email,Desktop,55,12,9582.65,4,5,5,455,Champions
+33,Organic,Desktop,11,16,9585.03,5,5,5,555,Champions
+92,Organic,Desktop,54,10,9731.51,4,5,5,455,Champions
+36,Email,Tablet,28,13,10638.77,4,5,5,455,Champions
+16,Social,Desktop,4,27,10646.81,5,5,5,555,Champions
+51,Email,Desktop,27,20,10764.48,4,5,5,455,Champions
+85,Social,Tablet,5,18,10985.06,5,5,5,555,Champions
+31,Organic,Tablet,2,16,11035.56,5,5,5,555,Champions
+15,Email,Mobile,21,24,11045.32,5,5,5,555,Champions
+40,Paid Search,Desktop,14,14,11091.5,5,5,5,555,Champions
+14,Organic,Tablet,29,21,11327.58,4,5,5,455,Champions
+32,Paid Search,Desktop,2,18,11465.66,5,5,5,555,Champions
+13,Email,Mobile,1,29,11539.84,5,5,5,555,Champions
+58,Social,Desktop,17,22,11709.85,5,5,5,555,Champions
+12,Paid Search,Tablet,41,24,11711.04,4,5,5,455,Champions
+24,Paid Search,Mobile,37,20,12433.34,4,5,5,455,Champions
+21,Organic,Mobile,4,22,12564.99,5,5,5,555,Champions
+37,Paid Search,Desktop,3,19,15020.36,5,5,5,555,Champions
+11,Paid Search,Mobile,3,30,15031.61,5,5,5,555,Champions
+8,Organic,Desktop,14,29,16117.92,5,5,5,555,Champions
+6,Email,Tablet,5,31,16138.03,5,5,5,555,Champions
+17,Paid Search,Desktop,23,31,16831.82,5,5,5,555,Champions
+4,Organic,Tablet,11,30,19468.53,5,5,5,555,Champions
+5,Email,Mobile,5,39,19710.87,5,5,5,555,Champions
+9,Organic,Tablet,6,30,20310.3,5,5,5,555,Champions
+10,Organic,Mobile,17,35,21059.56,5,5,5,555,Champions
+7,Email,Mobile,2,45,22478.28,5,5,5,555,Champions
+2,Email,Tablet,11,45,23525.75,5,5,5,555,Champions
+3,Social,Desktop,1,67,34181.29,5,5,5,555,Champions
+1,Social,Mobile,1,262,136728.5,5,5,5,555,Champions

@@ -1,0 +1,9 @@
+rfm_segment,customer_count,customer_share_pct,total_revenue,revenue_share_pct,avg_recency_days,avg_frequency,avg_monetary
+Champions,555,20.7,2402712.03,47.37,24.8,7.52,4329.21
+Loyal Customers,310,11.56,744742.11,14.68,64.9,4.85,2402.39
+Needs Attention,503,18.76,561923.12,11.08,114.3,2.27,1117.14
+At Risk (High Value),207,7.72,525267.4,10.35,159.8,4.29,2537.52
+Potential Loyalists,344,12.83,370189.26,7.3,28.5,2.37,1076.13
+About to Sleep,225,8.39,261574.75,5.16,247.1,1.96,1162.55
+Hibernating / Lost,454,16.93,168395.6,3.32,211.5,1.0,370.92
+Recent Customers,83,3.1,37944.98,0.75,30.5,1.0,457.17

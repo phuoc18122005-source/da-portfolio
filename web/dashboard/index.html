@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phan Thị Như Phước — E-Commerce Analytics Dashboard (2024–2025)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+  <style>
+    .dash-header { padding: 28px 0 18px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; }
+    .dash-title { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.03em; }
+    .dash-meta { color: var(--text-muted); font-size: 0.88rem; margin-top: 4px; }
+    .chart-box { width: 100%; height: 350px; }
+    .chart-box-lg { width: 100%; height: 430px; }
+    .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+    .card-title { font-size: 1rem; font-weight: 700; color: #fff; }
+    .card-subtitle { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+    .tab-panel { display: none; margin-top: 20px; }
+    .tab-panel.active { display: block; }
+    .insight-box { background: linear-gradient(135deg, rgba(59, 130, 246, 0.10), rgba(16, 185, 129, 0.08)); border: 1px solid rgba(59, 130, 246, 0.28); border-radius: var(--radius-md); padding: 18px 20px; }
+    .insight-box h4 { font-size: 0.9rem; color: #93c5fd; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .insight-box ul { padding-left: 18px; color: var(--text); font-size: 0.88rem; display: grid; gap: 7px; }
+    .filter-bar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; padding: 12px 16px; background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 12px; font-size: 0.86rem; }
+    .filter-bar select { background: var(--bg-card); color: var(--text); border: 1px solid var(--border-strong); border-radius: 8px; padding: 6px 10px; font-size: 0.85rem; }
+    .lift-pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600; background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }
+    .bar-mini { height: 6px; border-radius: 4px; background: rgba(148, 163, 184, 0.18); overflow: hidden; margin-top: 4px; }
+    .bar-mini > span { display: block; height: 100%; background: linear-gradient(90deg, #3b82f6, #10b981); }
+    .dq-stat { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+    .dq-stat:last-child { border-bottom: none; }
+    .nav-right { display: flex; align-items: center; gap: 10px; }
+    .lang-toggle { display: inline-flex; background: var(--bg-elevated); border: 1px solid var(--border-strong); border-radius: 10px; padding: 3px; gap: 2px; }
+    .lang-btn { border: none; background: transparent; color: var(--text-muted); font-size: 0.78rem; font-weight: 700; padding: 5px 10px; border-radius: 7px; cursor: pointer; }
+    .lang-btn.active { background: var(--accent); color: #fff; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span>Phan Thị Như Phước · Live Dashboard</span>
+      </a>
+      <div class="nav-links">
+        <a href="../index.html" data-i18n="back_home">← Về trang Portfolio</a>
+        <a href="../index.html#architecture" data-i18n="nav_arch">Kiến trúc Pipeline</a>
+        <a href="../index.html#powerbi" data-i18n="nav_pbi">Power BI Kit</a>
+      </div>
+      <div class="nav-right">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="vi">VI</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <span class="badge badge-green" id="metaDateBadge">2024–2025</span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="dash-header">
+      <div>
+        <span class="badge" data-i18n="dash_badge">End-to-End Python + DuckDB SQL · Dữ liệu 2024–2025</span>
+        <h1 class="dash-title" style="margin-top: 8px;" data-i18n="dash_title">Phân tích Giữ chân Khách hàng, Hoàn đơn & Bán chéo TMĐT</h1>
+        <p class="dash-meta" id="metaSub">Loading...</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="overview" data-i18n="t1">1. Tổng quan</button>
+        <button class="tab-btn" data-tab="cohort" data-i18n="t2">2. Giữ chân (Cohort)</button>
+        <button class="tab-btn" data-tab="rfm" data-i18n="t3">3. Phân khúc (RFM)</button>
+        <button class="tab-btn" data-tab="basket" data-i18n="t4">4. Bán chéo (Cross-Sell)</button>
+        <button class="tab-btn" data-tab="dq" data-i18n="t5">5. Chất lượng Dữ liệu</button>
+      </div>
+    </header>
+
+    <!-- TAB 1 -->
+    <section id="tab-overview" class="tab-panel active">
+      <div class="bento-grid" id="kpiRow"></div>
+      <div class="bento-grid" style="margin-top: 18px;">
+        <div class="card span-8">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="c1_t">Xu hướng Doanh thu thuần & Số đơn theo tháng (2024–2025)</div>
+            <div class="card-subtitle" data-i18n="c1_s">Net Revenue đã loại trừ đơn hoàn trả (Returned). Tháng 04/2024 & 04/2025 là tháng nửa kỳ.</div>
+          </div></div>
+          <div id="chartMonthly" class="chart-box"></div>
+        </div>
+        <div class="card span-4">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="c2_t">Doanh thu theo Danh mục (Category)</div>
+            <div class="card-subtitle" data-i18n="c2_s">6 ngành hàng chủ lực phân bổ đồng đều</div>
+          </div></div>
+          <div id="chartCategory" class="chart-box"></div>
+        </div>
+        <div class="card span-6">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="c3_t">Khách hàng Mới vs. Khách Quay lại theo tháng</div>
+            <div class="card-subtitle" data-i18n="c3_s">Khách quay lại chiếm >80% tập khách hoạt động từ quý 4/2024</div>
+          </div></div>
+          <div id="chartNewRet" class="chart-box"></div>
+        </div>
+        <div class="card span-6">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="c4_t">Hiệu suất Kênh Marketing & Tỷ lệ Hoàn đơn (%)</div>
+            <div class="card-subtitle" data-i18n="c4_s">So sánh Doanh thu thuần ($) và Return Rate (%) giữa 4 kênh</div>
+          </div></div>
+          <div id="chartChannel" class="chart-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2 -->
+    <section id="tab-cohort" class="tab-panel">
+      <div class="bento-grid">
+        <div class="card span-12">
+          <div class="card-header">
+            <div>
+              <div class="card-title" data-i18n="coh_t">Ma trận Giữ chân Khách hàng theo Lứa (Monthly Cohort Retention %)</div>
+              <div class="card-subtitle" data-i18n="coh_s">Mỗi hàng là nhóm khách mua đơn đầu tiên trong tháng đó; mỗi cột (M+1..M+12) là % quay lại ở các tháng sau.</div>
+            </div>
+            <span class="badge badge-amber" id="m1Badge">M+1: --%</span>
+          </div>
+          <div id="chartCohort" class="chart-box-lg"></div>
+        </div>
+        <div class="card span-12 insight-box">
+          <h4 data-i18n="coh_ins_h">Phát hiện chính & Đề xuất</h4>
+          <ul id="cohortInsights"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3 -->
+    <section id="tab-rfm" class="tab-panel">
+      <div class="bento-grid">
+        <div class="card span-7">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="rfm_t">Phân tích Pareto RFM: % Khách hàng vs. % Doanh thu</div>
+            <div class="card-subtitle" data-i18n="rfm_s">Nhóm Champions (20.7% khách) tạo ra gần một nửa tổng doanh thu (47.4%)</div>
+          </div></div>
+          <div id="chartRfm" class="chart-box"></div>
+        </div>
+        <div class="card span-5 insight-box">
+          <h4 data-i18n="opp_h">Định lượng Cơ hội Tăng doanh thu</h4>
+          <div id="opportunitySummary" style="margin-bottom: 14px;"></div>
+          <ul id="rfmBullets"></ul>
+        </div>
+        <div class="card span-12">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="rfm_tbl_t">Chi tiết 8 Phân khúc RFM & Kế hoạch Hành động (Playbook)</div>
+            <div class="card-subtitle" data-i18n="rfm_tbl_s">Chấm điểm bằng SQL NTILE(5) theo Recency, Frequency, Monetary</div>
+          </div></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-i18n="th_seg">Phân khúc</th>
+                  <th class="num" data-i18n="th_cust">Số khách</th>
+                  <th class="num" data-i18n="th_cshr">% Khách</th>
+                  <th class="num" data-i18n="th_rev">Doanh thu ($)</th>
+                  <th class="num" data-i18n="th_rshr">% Doanh thu</th>
+                  <th class="num" data-i18n="th_rec">Recency TB</th>
+                  <th class="num" data-i18n="th_freq">Đơn TB</th>
+                  <th class="num" data-i18n="th_ltv">LTV TB ($)</th>
+                  <th data-i18n="th_act">Hành động đề xuất</th>
+                </tr>
+              </thead>
+              <tbody id="rfmTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4 -->
+    <section id="tab-basket" class="tab-panel">
+      <div class="filter-bar">
+        <label for="catFilter"><strong data-i18n="flt_lbl">Khách đã mua Danh mục (A):</strong></label>
+        <select id="catFilter"></select>
+        <span style="margin-left: auto; color: var(--text-muted);" id="basketCountLabel"></span>
+      </div>
+      <div class="bento-grid">
+        <div class="card span-12">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="bsk_t">Bản đồ Gợi ý Bán chéo (Cross-Category Next-Best-Offer Affinity)</div>
+            <div class="card-subtitle" data-i18n="bsk_s">Tính bằng Pure SQL Self-Join: Xác suất khách đã mua Danh mục A sẽ mua thêm Danh mục B</div>
+          </div></div>
+          <div id="chartBasket" class="chart-box"></div>
+        </div>
+        <div class="card span-12">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="bsk_tbl_t">Bảng Quy tắc Gợi ý Bán chéo (Next-Best-Offer Matrix)</div>
+            <div class="card-subtitle" data-i18n="bsk_tbl_s">Ứng dụng cho mục "Gợi ý mua thêm" và Email Cross-Sell tự động</div>
+          </div></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th data-i18n="th_a">Đã mua (A)</th>
+                  <th data-i18n="th_b">Gợi ý (B)</th>
+                  <th class="num" data-i18n="th_co">Khách mua cả 2</th>
+                  <th class="num">Support (%)</th>
+                  <th class="num">Confidence (A → B)</th>
+                  <th class="num">Lift</th>
+                </tr>
+              </thead>
+              <tbody id="basketTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5 -->
+    <section id="tab-dq" class="tab-panel">
+      <div class="bento-grid">
+        <div class="card span-6">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="dq_t">Kiểm định Chất lượng Dữ liệu (Data Quality Audit)</div>
+            <div class="card-subtitle" data-i18n="dq_s">Kiểm tra khóa chính, giá trị âm, ngày giao hàng và tách bạch Gross vs Net Revenue</div>
+          </div></div>
+          <div id="dqRows"></div>
+        </div>
+        <div class="card span-6">
+          <div class="card-header"><div>
+            <div class="card-title" data-i18n="dw_t">Kiến trúc Kho dữ liệu Star Schema (DuckDB)</div>
+            <div class="card-subtitle" data-i18n="dw_s">Tự động hóa 1 lệnh chạy, xuất sạch cho cả Web Dashboard & Power BI</div>
+          </div></div>
+          <pre style="font-family: var(--font-mono); font-size: 0.8rem; color: #93c5fd; background: var(--bg-elevated); padding: 16px; border-radius: 10px; overflow-x: auto; line-height: 1.5;">
+[Raw CSV 2024-2025: 10,000 orders]
+        │  Python Ingestion (ZSTD Parquet)
+        ▼
+[stg_orders_clean: Gross vs Net Revenue + SLA]
+        │  DuckDB SQL Star Schema
+        ├──► dim_date       (365 days · 2024–2025)
+        ├──► dim_customer   (2,713 customers)
+        ├──► dim_product    (999 SKUs · 6 categories)
+        └──► fact_orders    (10,000 orders)
+                │
+                ├──► mart_cohort_retention
+                ├──► mart_rfm_customers / summary
+                ├──► mart_channel_performance
+                └──► mart_market_basket (Cross-Sell)
+          </pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Phan Thị Như Phước · End-to-End Data Analytics Portfolio (2024–2025) · Python + DuckDB SQL + Apache ECharts + Power BI DAX
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script>
+    const D = window.DASHBOARD_DATA;
+    const fmtUSD = (n) => '$' + Number(n).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    const fmtUSD2 = (n) => '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const fmtNum = (n) => Number(n).toLocaleString('en-US');
+
+    let LANG = localStorage.getItem('da_portfolio_lang') || 'vi';
+    const TEXT = {
+      vi: {
+        back_home: '← Về trang Portfolio', nav_arch: 'Kiến trúc Pipeline', nav_pbi: 'Power BI Kit',
+        dash_badge: 'End-to-End Python + DuckDB SQL · Dữ liệu 2024–2025',
+        dash_title: 'Phân tích Giữ chân Khách hàng, Hoàn đơn & Bán chéo TMĐT',
+        t1: '1. Tổng quan', t2: '2. Giữ chân (Cohort)', t3: '3. Phân khúc (RFM)', t4: '4. Bán chéo (Cross-Sell)', t5: '5. Chất lượng Dữ liệu',
+        c1_t: 'Xu hướng Doanh thu thuần & Số đơn theo tháng (2024–2025)', c1_s: 'Net Revenue đã loại trừ đơn hoàn trả (Returned). Tháng 04/2024 & 04/2025 là tháng nửa kỳ.',
+        c2_t: 'Doanh thu theo Danh mục (Category)', c2_s: '6 ngành hàng chủ lực phân bổ đồng đều',
+        c3_t: 'Khách hàng Mới vs. Khách Quay lại theo tháng', c3_s: 'Khách quay lại chiếm >80% tập khách hoạt động từ quý 4/2024',
+        c4_t: 'Hiệu suất Kênh Marketing & Tỷ lệ Hoàn đơn (%)', c4_s: 'So sánh Doanh thu thuần ($) và Return Rate (%) giữa 4 kênh',
+        coh_t: 'Ma trận Giữ chân Khách hàng theo Lứa (Monthly Cohort Retention %)', coh_s: 'Mỗi hàng là nhóm khách mua đơn đầu tiên trong tháng đó; mỗi cột (M+1..M+12) là % quay lại ở các tháng sau.',
+        coh_ins_h: 'Phát hiện chính & Đề xuất',
+        rfm_t: 'Phân tích Pareto RFM: % Khách hàng vs. % Doanh thu', rfm_s: 'Nhóm Champions (20.7% khách) tạo ra gần một nửa tổng doanh thu (47.4%)',
+        opp_h: 'Định lượng Cơ hội Tăng doanh thu',
+        rfm_tbl_t: 'Chi tiết 8 Phân khúc RFM & Kế hoạch Hành động (Playbook)', rfm_tbl_s: 'Chấm điểm bằng SQL NTILE(5) theo Recency, Frequency, Monetary',
+        th_seg: 'Phân khúc', th_cust: 'Số khách', th_cshr: '% Khách', th_rev: 'Doanh thu ($)', th_rshr: '% Doanh thu', th_rec: 'Recency TB', th_freq: 'Đơn TB', th_ltv: 'LTV TB ($)', th_act: 'Hành động đề xuất',
+        flt_lbl: 'Khách đã mua Danh mục (A):', all_cats: 'Tất cả danh mục',
+        bsk_t: 'Bản đồ Gợi ý Bán chéo (Cross-Category Next-Best-Offer Affinity)', bsk_s: 'Tính bằng Pure SQL Self-Join: Xác suất khách đã mua Danh mục A sẽ mua thêm Danh mục B',
+        bsk_tbl_t: 'Bảng Quy tắc Gợi ý Bán chéo (Next-Best-Offer Matrix)', bsk_tbl_s: 'Ứng dụng cho mục "Gợi ý mua thêm" và Email Cross-Sell tự động',
+        th_a: 'Đã mua (A)', th_b: 'Gợi ý (B)', th_co: 'Khách mua cả 2',
+        dq_t: 'Kiểm định Chất lượng Dữ liệu (Data Quality Audit)', dq_s: 'Kiểm tra khóa chính, giá trị âm, ngày giao hàng và tách bạch Gross vs Net Revenue',
+        dw_t: 'Kiến trúc Kho dữ liệu Star Schema (DuckDB)', dw_s: 'Tự động hóa 1 lệnh chạy, xuất sạch cho cả Web Dashboard & Power BI'
+      },
+      en: {
+        back_home: '← Back to Portfolio', nav_arch: 'Architecture', nav_pbi: 'Power BI Kit',
+        dash_badge: 'End-to-End Python + DuckDB SQL · 2024–2025 Dataset',
+        dash_title: 'E-Commerce Retention, Return Rate & Cross-Sell Analytics',
+        t1: '1. Overview', t2: '2. Cohort Retention', t3: '3. RFM Segments', t4: '4. Cross-Sell', t5: '5. Data Quality',
+        c1_t: 'Monthly Net Revenue & Order Volume (2024–2025)', c1_s: 'Net Revenue excludes returned orders. Apr 2024 & Apr 2025 are partial months.',
+        c2_t: 'Revenue by Product Category', c2_s: 'Balanced distribution across 6 core categories',
+        c3_t: 'New vs. Returning Active Customers', c3_s: 'Returning buyers account for >80% of monthly active base by Q4 2024',
+        c4_t: 'Marketing Channel Revenue & Return Rate (%)', c4_s: 'Comparing Net Revenue ($) and Return Rate (%) across 4 acquisition channels',
+        coh_t: 'Monthly Customer Cohort Retention Matrix (%)', coh_s: 'Each row represents a monthly acquisition cohort; columns M+1..M+12 show repeat purchase rates.',
+        coh_ins_h: 'Key Findings & Recommendations',
+        rfm_t: 'RFM Pareto Analysis: Customer Share vs. Revenue Share (%)', rfm_s: 'Champions (20.7% of buyers) generate nearly half of total revenue (47.4%)',
+        opp_h: 'Quantified Revenue Uplift Opportunity',
+        rfm_tbl_t: 'RFM Segment Breakdown & Action Playbook', rfm_tbl_s: 'Scored via SQL NTILE(5) across Recency, Frequency, and Monetary value',
+        th_seg: 'Segment', th_cust: 'Customers', th_cshr: 'Cust %', th_rev: 'Revenue ($)', th_rshr: 'Rev %', th_rec: 'Avg Recency', th_freq: 'Avg Orders', th_ltv: 'Avg LTV ($)', th_act: 'Recommended Action',
+        flt_lbl: 'Anchor Category (A):', all_cats: 'All Categories',
+        bsk_t: 'Cross-Category Next-Best-Offer Affinity Map', bsk_s: 'Computed via Pure SQL Self-Join: Probability that a Category A buyer also purchases Category B',
+        bsk_tbl_t: 'Cross-Sell Recommendation Matrix', bsk_tbl_s: 'Actionable for "Recommended For You" widgets & automated lifecycle emails',
+        th_a: 'Bought (A)', th_b: 'Recommend (B)', th_co: 'Co-Buyers',
+        dq_t: 'Data Quality Audit Summary', dq_s: 'Validating keys, values, shipping SLA, and Gross vs. Net Revenue separation',
+        dw_t: 'DuckDB Star Schema Warehouse', dw_s: 'Single-command pipeline exporting clean data for both Web & Power BI'
+      }
+    };
+
+    const PLAYBOOK = {
+      vi: {
+        'Champions': 'Đặc quyền VIP, ưu tiên mở bán sớm, chương trình giới thiệu bạn bè',
+        'Loyal Customers': 'Bán kèm combo (Cross-sell) & tích điểm nâng hạng thành viên',
+        'At Risk (High Value)': 'Chiến dịch Win-Back khẩn cấp + voucher cá nhân hóa theo ngành hàng cũ',
+        'Needs Attention': 'Gửi ưu đãi giới hạn thời gian để kéo lại nhịp mua',
+        'Potential Loyalists': 'Gợi ý sản phẩm liên quan để đẩy lên nhóm Loyal',
+        'About to Sleep': 'Email tự động "Chúng tôi nhớ bạn" trước mốc 90 ngày không mua',
+        'Hibernating / Lost': 'Chăm sóc tự động chi phí thấp; tắt quảng cáo retargeting tốn tiền',
+        'Recent Customers': 'Chuỗi email chào mừng + mã giảm giá cho đơn thứ 2 trong 21 ngày'
+      },
+      en: {
+        'Champions': 'VIP perks, early launches, and referral rewards',
+        'Loyal Customers': 'Cross-sell bundles & tiered loyalty rewards',
+        'At Risk (High Value)': 'Urgent win-back offer + personalized category voucher',
+        'Needs Attention': 'Time-limited reactivation incentive',
+        'Potential Loyalists': 'Targeted cross-sell to drive next repeat purchase',
+        'About to Sleep': 'Automated "We miss you" sequence before Day 90',
+        'Hibernating / Lost': 'Low-cost email win-back; suppress paid retargeting',
+        'Recent Customers': 'Onboarding series + 2nd-order incentive within 21 days'
+      }
+    };
+
+    const charts = {};
+    const initChart = (id, option) => {
+      if (charts[id]) charts[id].dispose();
+      const ch = echarts.init(document.getElementById(id));
+      ch.setOption(option);
+      charts[id] = ch;
+      return ch;
+    };
+
+    const textColor = '#94a3b8';
+    const gridBorder = 'rgba(148,163,184,0.12)';
+    const k = D.kpis;
+    let activeTab = 'overview';
+
+    function renderStaticText() {
+      const dict = TEXT[LANG];
+      document.documentElement.lang = LANG;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === LANG);
+      });
+      document.getElementById('metaDateBadge').textContent = D.metadata.date_range;
+      document.getElementById('metaSub').textContent = LANG === 'vi'
+        ? `${D.metadata.dataset} · ${fmtNum(k.total_orders)} đơn hàng của ${fmtNum(k.total_customers)} khách hàng (DuckDB Star Schema)`
+        : `${D.metadata.dataset} · ${fmtNum(k.total_orders)} orders across ${fmtNum(k.total_customers)} customers (DuckDB Star Schema)`;
+
+      const kpiCards = LANG === 'vi' ? [
+        { label: 'Doanh thu thuần (Net)', val: fmtUSD(k.total_revenue), sub: `Gộp: ${fmtUSD(k.gross_revenue)} · Hoàn: <strong>-${fmtUSD(k.returned_revenue_loss)}</strong>` },
+        { label: 'Tổng đơn hàng & AOV', val: fmtNum(k.total_orders), sub: `Giá trị TB/đơn (AOV): <strong>${fmtUSD2(k.aov)}</strong>` },
+        { label: 'Tỷ lệ khách quay lại', val: `${k.repeat_rate_pct}%`, sub: `<strong>${fmtNum(k.repeat_customers)}</strong> / ${fmtNum(k.total_customers)} khách (LTV: ${fmtUSD(k.avg_ltv)})` },
+        { label: 'Hoàn đơn & Giao hàng', val: `${k.return_rate_pct}%`, sub: `Giao hàng TB: <strong>${k.avg_shipping_days} ngày</strong>` },
+      ] : [
+        { label: 'Net Revenue', val: fmtUSD(k.total_revenue), sub: `Gross: ${fmtUSD(k.gross_revenue)} · Returns: <strong>-${fmtUSD(k.returned_revenue_loss)}</strong>` },
+        { label: 'Total Orders & AOV', val: fmtNum(k.total_orders), sub: `Avg Order Value (AOV): <strong>${fmtUSD2(k.aov)}</strong>` },
+        { label: 'Repeat Purchase Rate', val: `${k.repeat_rate_pct}%`, sub: `<strong>${fmtNum(k.repeat_customers)}</strong> / ${fmtNum(k.total_customers)} buyers (LTV: ${fmtUSD(k.avg_ltv)})` },
+        { label: 'Return Rate & SLA', val: `${k.return_rate_pct}%`, sub: `Avg Shipping: <strong>${k.avg_shipping_days} days</strong>` },
+      ];
+      document.getElementById('kpiRow').innerHTML = kpiCards.map(c => `
+        <div class="card span-3"><div class="kpi-label">${c.label}</div><div class="kpi-value">${c.val}</div><div class="kpi-sub">${c.sub}</div></div>
+      `).join('');
+
+      const catSelect = document.getElementById('catFilter');
+      const prev = catSelect.value || 'ALL';
+      catSelect.innerHTML = `<option value="ALL">${dict.all_cats}</option>` +
+        [...new Set(D.baskets.map(b => b.item_a_name))].sort().map(c => `<option value="${c}">${c}</option>`).join('');
+      catSelect.value = prev;
+    }
+
+    function renderOverview() {
+      const m = D.monthly;
+      initChart('chartMonthly', {
+        tooltip: { trigger: 'axis' },
+        legend: { textStyle: { color: textColor }, top: 0 },
+        grid: { left: 60, right: 50, top: 40, bottom: 35 },
+        xAxis: { type: 'category', data: m.map(x => x.month_label), axisLabel: { color: textColor, fontSize: 11 } },
+        yAxis: [
+          { type: 'value', name: LANG === 'vi' ? 'Doanh thu ($)' : 'Revenue ($)', nameTextStyle: { color: textColor }, axisLabel: { color: textColor, formatter: v => '$' + (v / 1000) + 'k' }, splitLine: { lineStyle: { color: gridBorder } } },
+          { type: 'value', name: LANG === 'vi' ? 'Đơn' : 'Orders', nameTextStyle: { color: textColor }, axisLabel: { color: textColor }, splitLine: { show: false } }
+        ],
+        series: [
+          { name: LANG === 'vi' ? 'Doanh thu thuần ($)' : 'Net Revenue ($)', type: 'bar', data: m.map(x => x.revenue), itemStyle: { borderRadius: [6, 6, 0, 0], color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: '#3b82f6' }, { offset: 1, color: '#1d4ed8' }]) } },
+          { name: LANG === 'vi' ? 'Số đơn hàng' : 'Orders', type: 'line', yAxisIndex: 1, smooth: true, data: m.map(x => x.orders), lineStyle: { width: 3, color: '#10b981' }, itemStyle: { color: '#10b981' } }
+        ]
+      });
+
+      initChart('chartCategory', {
+        tooltip: { trigger: 'item', formatter: p => `${p.name}<br/><b>${fmtUSD(p.value)}</b> (${p.percent}%)` },
+        legend: { bottom: 0, textStyle: { color: textColor, fontSize: 11 } },
+        series: [{ type: 'pie', radius: ['44%', '70%'], center: ['50%', '44%'], label: { show: false }, data: D.categories.map(c => ({ name: c.product_category, value: c.revenue })) }]
+      });
+
+      initChart('chartNewRet', {
+        tooltip: { trigger: 'axis' },
+        legend: { textStyle: { color: textColor }, top: 0 },
+        grid: { left: 48, right: 20, top: 40, bottom: 35 },
+        xAxis: { type: 'category', data: m.map(x => x.month_label), axisLabel: { color: textColor, fontSize: 11 } },
+        yAxis: { type: 'value', axisLabel: { color: textColor }, splitLine: { lineStyle: { color: gridBorder } } },
+        series: [
+          { name: LANG === 'vi' ? 'Khách quay lại' : 'Returning', type: 'bar', stack: 'cust', data: m.map(x => x.returning_customers), itemStyle: { color: '#3b82f6' } },
+          { name: LANG === 'vi' ? 'Khách mới' : 'New', type: 'bar', stack: 'cust', data: m.map(x => x.new_customers), itemStyle: { color: '#10b981', borderRadius: [5, 5, 0, 0] } }
+        ]
+      });
+
+      const chs = D.channels;
+      initChart('chartChannel', {
+        tooltip: { trigger: 'axis' },
+        legend: { textStyle: { color: textColor }, top: 0 },
+        grid: { left: 62, right: 50, top: 40, bottom: 35 },
+        xAxis: { type: 'category', data: chs.map(c => c.channel), axisLabel: { color: '#e2e8f0' } },
+        yAxis: [
+          { type: 'value', name: LANG === 'vi' ? 'Doanh thu' : 'Revenue', nameTextStyle: { color: textColor }, axisLabel: { color: textColor, formatter: v => '$' + (v / 1000) + 'k' }, splitLine: { lineStyle: { color: gridBorder } } },
+          { type: 'value', name: LANG === 'vi' ? 'Hoàn (%)' : 'Return %', min: 0, max: 8, nameTextStyle: { color: textColor }, axisLabel: { color: textColor, formatter: '{value}%' }, splitLine: { show: false } }
+        ],
+        series: [
+          { name: LANG === 'vi' ? 'Doanh thu thuần ($)' : 'Net Revenue ($)', type: 'bar', barWidth: 36, data: chs.map(c => c.revenue), itemStyle: { color: '#8b5cf6', borderRadius: [6, 6, 0, 0] } },
+          { name: LANG === 'vi' ? 'Tỷ lệ hoàn (%)' : 'Return Rate (%)', type: 'line', yAxisIndex: 1, data: chs.map(c => c.return_rate_pct), lineStyle: { width: 3, color: '#f59e0b' }, itemStyle: { color: '#f59e0b' } }
+        ]
+      });
+    }
+
+    function renderCohort() {
+      document.getElementById('m1Badge').textContent = `M+1: ${k.avg_m1_retention}% · M+3: ${k.avg_m3_retention}% · M+6: ${k.avg_m6_retention}%`;
+      const cohorts = [...new Set(D.cohort.map(x => x.cohort_label))];
+      const months = [...new Set(D.cohort.map(x => x.month_index))].sort((a, b) => a - b);
+      const data = D.cohort.map(x => [months.indexOf(x.month_index), cohorts.indexOf(x.cohort_label), x.retention_rate_pct, x.active_customers, x.cohort_size]);
+
+      initChart('chartCohort', {
+        tooltip: { position: 'top', formatter: p => { const [mi, ci, rate, act, size] = p.data; return `<b>Cohort ${cohorts[ci]}</b> (n=${size})<br/>M+${months[mi]}: <b>${rate}%</b> (${act})`; } },
+        grid: { left: 82, right: 20, top: 18, bottom: 55 },
+        xAxis: { type: 'category', data: months.map(m => 'M+' + m), axisLabel: { color: textColor } },
+        yAxis: { type: 'category', data: cohorts, inverse: true, axisLabel: { color: '#e2e8f0' } },
+        visualMap: { min: 0, max: 35, calculable: false, orient: 'horizontal', left: 'center', bottom: 4, inRange: { color: ['#131c2e', '#1e3a8a', '#2563eb', '#38bdf8', '#10b981'] }, textStyle: { color: textColor } },
+        series: [{ type: 'heatmap', data, label: { show: true, formatter: p => p.data[2].toFixed(0) + '%', fontSize: 11, color: '#fff' }, itemStyle: { borderColor: '#0b0f19', borderWidth: 2, borderRadius: 4 } }]
+      });
+
+      document.getElementById('cohortInsights').innerHTML = LANG === 'vi' ? `
+        <li><strong>Cú rơi 30 ngày đầu:</strong> Sau tháng mua đầu tiên, tỷ lệ quay lại ở M+1 trung bình đạt <strong>${k.avg_m1_retention}%</strong> — chứng tỏ 30 ngày đầu là "cửa sổ vàng" để gửi voucher đơn thứ 2.</li>
+        <li><strong>Độ gắn bó dài hạn ổn định:</strong> Khách vượt qua M+1 duy trì tỷ lệ mua đều đặn ở M+3 (<strong>${k.avg_m3_retention}%</strong>) và M+6 (<strong>${k.avg_m6_retention}%</strong>), tổng tỷ lệ mua lại cả năm đạt <strong>${k.repeat_rate_pct}%</strong>.</li>
+        <li><strong>Đề xuất hành động:</strong> Triển khai chuỗi email tự động Ngày +7 & Ngày +21 kèm gợi ý ngành hàng liên quan (Tab 4).</li>
+      ` : `
+        <li><strong>First-30-Day Drop-off:</strong> Month +1 retention averages <strong>${k.avg_m1_retention}%</strong>, confirming Day 1–30 is the highest-leverage window for 2nd-order incentives.</li>
+        <li><strong>Strong Long-Term Stickiness:</strong> Survivors remain steady at M+3 (<strong>${k.avg_m3_retention}%</strong>) and M+6 (<strong>${k.avg_m6_retention}%</strong>), driving a <strong>${k.repeat_rate_pct}%</strong> annual repeat rate.</li>
+        <li><strong>Actionable Playbook:</strong> Trigger automated Day-7 & Day-21 post-purchase emails pairing cross-category recommendations from Tab 4.</li>
+      `;
+    }
+
+    function renderRfm() {
+      const r = D.rfm;
+      initChart('chartRfm', {
+        tooltip: { trigger: 'axis', valueFormatter: v => v + '%' },
+        legend: { textStyle: { color: textColor }, top: 0 },
+        grid: { left: 140, right: 25, top: 38, bottom: 30 },
+        xAxis: { type: 'value', axisLabel: { color: textColor, formatter: '{value}%' }, splitLine: { lineStyle: { color: gridBorder } } },
+        yAxis: { type: 'category', data: r.map(x => x.rfm_segment).reverse(), axisLabel: { color: '#e2e8f0' } },
+        series: [
+          { name: LANG === 'vi' ? '% Doanh thu' : 'Revenue Share %', type: 'bar', data: r.map(x => x.revenue_share_pct).reverse(), itemStyle: { color: '#3b82f6', borderRadius: [0, 5, 5, 0] } },
+          { name: LANG === 'vi' ? '% Khách hàng' : 'Customer Share %', type: 'bar', data: r.map(x => x.customer_share_pct).reverse(), itemStyle: { color: '#f59e0b', borderRadius: [0, 5, 5, 0] } }
+        ]
+      });
+
+      const opp = D.opportunity;
+      document.getElementById('opportunitySummary').innerHTML = LANG === 'vi' ? `
+        <div style="font-size: 1.75rem; font-weight: 800; color: #6ee7b7;">+${fmtUSD(opp.winback_15pct_impact + opp.return_reduction_20pct_impact)} / năm</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px; line-height: 1.5;">
+          • <strong>+${fmtUSD(opp.winback_15pct_impact)}</strong> từ việc kéo lại 15% nhóm <strong>${fmtNum(opp.at_risk_customers)}</strong> khách At-Risk / About to Sleep.<br/>
+          • <strong>+${fmtUSD(opp.return_reduction_20pct_impact)}</strong> từ việc giảm 20% tỷ lệ hoàn hàng (từ 5.02% xuống ~4.0%).
+        </div>` : `
+        <div style="font-size: 1.75rem; font-weight: 800; color: #6ee7b7;">+${fmtUSD(opp.winback_15pct_impact + opp.return_reduction_20pct_impact)} / yr</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px; line-height: 1.5;">
+          • <strong>+${fmtUSD(opp.winback_15pct_impact)}</strong> from a conservative 15% win-back across <strong>${fmtNum(opp.at_risk_customers)}</strong> At-Risk / About-to-Sleep buyers.<br/>
+          • <strong>+${fmtUSD(opp.return_reduction_20pct_impact)}</strong> from a 20% return-rate reduction (5.02% → ~4.0%).
+        </div>`;
+
+      document.getElementById('rfmBullets').innerHTML = LANG === 'vi' ? `
+        <li><strong>Champions (VIP):</strong> Giữ chân bằng đặc quyền ưu tiên, tránh giảm giá đại trà.</li>
+        <li><strong>At Risk:</strong> Kích hoạt email/voucher Win-Back tự động khi im lặng quá 60 ngày.</li>
+        <li><strong>Hoàn đơn (5.02%):</strong> Tối ưu mô tả sản phẩm & đóng gói để bảo vệ biên lợi nhuận.</li>
+      ` : `
+        <li><strong>Champions (VIP):</strong> Protect with early-access perks instead of blanket discounts.</li>
+        <li><strong>At Risk:</strong> Trigger automated Day-60 win-back sequences with tailored category bundles.</li>
+        <li><strong>Returns (5.02%):</strong> Improve product clarity & QC to directly recover lost gross revenue.</li>
+      `;
+
+      document.getElementById('rfmTableBody').innerHTML = r.map(x => `
+        <tr>
+          <td><strong>${x.rfm_segment}</strong></td>
+          <td class="num">${fmtNum(x.customer_count)}</td>
+          <td class="num">${x.customer_share_pct}%</td>
+          <td class="num">${fmtUSD(x.total_revenue)}</td>
+          <td class="num"><strong>${x.revenue_share_pct}%</strong></td>
+          <td class="num">${x.avg_recency_days}</td>
+          <td class="num">${x.avg_frequency}</td>
+          <td class="num">${fmtUSD(x.avg_monetary)}</td>
+          <td style="color: var(--text-muted); font-size: 0.82rem;">${PLAYBOOK[LANG][x.rfm_segment] || ''}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderBasket() {
+      const cat = document.getElementById('catFilter').value || 'ALL';
+      const filtered = D.baskets.filter(b => cat === 'ALL' || b.item_a_name === cat);
+      document.getElementById('basketCountLabel').textContent = LANG === 'vi'
+        ? `Hiển thị ${filtered.length} cặp quy tắc bán chéo`
+        : `Showing ${filtered.length} cross-category affinity pairs`;
+
+      initChart('chartBasket', {
+        tooltip: { formatter: p => { const b = p.data.raw; return `<b>${b.item_a_name} → ${b.item_b_name}</b><br/>Support: ${b.support_pct}% · Confidence: <b>${b.confidence_a_to_b_pct}%</b><br/>Lift: <b>${b.lift}x</b> (${b.co_occurrence_baskets})`; } },
+        grid: { left: 60, right: 30, top: 25, bottom: 45 },
+        xAxis: { type: 'value', name: 'Support (%)', nameLocation: 'middle', nameGap: 28, axisLabel: { color: textColor }, splitLine: { lineStyle: { color: gridBorder } } },
+        yAxis: { type: 'value', name: 'Confidence A→B (%)', min: 35, axisLabel: { color: textColor }, splitLine: { lineStyle: { color: gridBorder } } },
+        series: [{ type: 'scatter', symbolSize: d => Math.max(16, (d[2] - 0.95) * 160), itemStyle: { color: 'rgba(16, 185, 129, 0.72)', borderColor: '#6ee7b7', borderWidth: 1.5 }, data: filtered.map(b => ({ value: [b.support_pct, b.confidence_a_to_b_pct, b.lift], raw: b })) }]
+      });
+
+      document.getElementById('basketTableBody').innerHTML = filtered.map(b => `
+        <tr>
+          <td><strong>${b.item_a_name}</strong></td>
+          <td>${b.item_b_name}</td>
+          <td class="num">${fmtNum(b.co_occurrence_baskets)}</td>
+          <td class="num">${b.support_pct}%</td>
+          <td class="num">${b.confidence_a_to_b_pct}%<div class="bar-mini"><span style="width:${Math.min(100, b.confidence_a_to_b_pct)}%"></span></div></td>
+          <td class="num"><span class="lift-pill">${b.lift}x</span></td>
+        </tr>
+      `).join('');
+    }
+
+    function renderDQ() {
+      const dq = D.data_quality;
+      const items = LANG === 'vi' ? [
+        ['Tổng dòng dữ liệu thô (2024–2025 CSV)', fmtNum(dq.total_raw_rows)],
+        ['Đơn bị hoàn trả (Returned — tách khỏi Net Revenue)', `${fmtNum(dq.returned_orders)} (${k.return_rate_pct}%)`],
+        ['Đơn đang chờ xử lý (Pending)', fmtNum(dq.pending_orders)],
+        ['Dòng thiếu khóa chính (CustomerID / OrderID NULL)', fmtNum(dq.missing_key_rows)],
+        ['Dòng giá hoặc số lượng không hợp lệ (<= 0)', fmtNum(dq.invalid_value_rows)],
+        ['Dòng lỗi ngày giao < ngày đặt', fmtNum(dq.invalid_ship_date_rows)],
+        ['Tổng dòng sạch trong fact_orders', `${fmtNum(dq.clean_fact_rows)} (100% hợp lệ)`]
+      ] : [
+        ['Raw Orders Ingested (2024–2025 CSV)', fmtNum(dq.total_raw_rows)],
+        ['Returned Orders (Flagged & Excluded from Net Revenue)', `${fmtNum(dq.returned_orders)} (${k.return_rate_pct}%)`],
+        ['Pending Orders', fmtNum(dq.pending_orders)],
+        ['Missing Key Rows (CustomerID / OrderID NULL)', fmtNum(dq.missing_key_rows)],
+        ['Invalid Price / Quantity Rows (<= 0)', fmtNum(dq.invalid_value_rows)],
+        ['Invalid Shipping Date Rows (< Order Date)', fmtNum(dq.invalid_ship_date_rows)],
+        ['Clean Rows Retained in fact_orders', `${fmtNum(dq.clean_fact_rows)} (100% valid)`]
+      ];
+      document.getElementById('dqRows').innerHTML = items.map(([kLabel, v], i) => `
+        <div class="dq-stat" style="${i === items.length - 1 ? 'color:#6ee7b7;font-weight:700;' : ''}">
+          <span>${kLabel}</span><span style="font-family: var(--font-mono);">${v}</span>
+        </div>
+      `).join('');
+    }
+
+    function renderActiveTab() {
+      if (activeTab === 'overview') renderOverview();
+      if (activeTab === 'cohort') renderCohort();
+      if (activeTab === 'rfm') renderRfm();
+      if (activeTab === 'basket') renderBasket();
+      if (activeTab === 'dq') renderDQ();
+    }
+
+    function setLang(lang) {
+      LANG = lang;
+      localStorage.setItem('da_portfolio_lang', lang);
+      renderStaticText();
+      renderDQ();
+      renderActiveTab();
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => setLang(btn.dataset.lang));
+    });
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeTab = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + activeTab).classList.add('active');
+        renderActiveTab();
+        setTimeout(() => Object.values(charts).forEach(c => c.resize()), 60);
+      });
+    });
+
+    document.getElementById('catFilter').addEventListener('change', renderBasket);
+    window.addEventListener('resize', () => Object.values(charts).forEach(c => c.resize()));
+
+    setLang(LANG);
+  </script>
+</body>
+</html>

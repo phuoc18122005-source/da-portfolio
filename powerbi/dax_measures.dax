@@ -1,0 +1,71 @@
+// =============================================================================
+// Power BI DAX Measures — Modern E-Commerce Analytics (2024–2025)
+// Model: Star Schema (fact_orders, dim_date, dim_customer, dim_product)
+// =============================================================================
+
+// 1. CORE EXECUTIVE KPIs
+Gross Revenue = SUM ( fact_orders[gross_revenue] )
+Net Revenue = SUM ( fact_orders[net_revenue] )
+Returned Revenue Loss = [Gross Revenue] - [Net Revenue]
+Total Orders = DISTINCTCOUNT ( fact_orders[order_id] )
+Active Customers = DISTINCTCOUNT ( fact_orders[customer_key] )
+Total Units Sold = SUM ( fact_orders[quantity] )
+Average Order Value (AOV) = DIVIDE ( [Net Revenue], [Total Orders], 0 )
+Avg Shipping Days = AVERAGE ( fact_orders[shipping_days] )
+
+Returned Orders =
+CALCULATE (
+    DISTINCTCOUNT ( fact_orders[order_id] ),
+    fact_orders[is_returned] = TRUE ()
+)
+
+Return Rate % =
+DIVIDE ( [Returned Orders], [Total Orders], 0 )
+
+// 2. TIME INTELLIGENCE (MoM GROWTH)
+Net Revenue PM =
+CALCULATE ( [Net Revenue], DATEADD ( dim_date[date_key], -1, MONTH ) )
+
+Revenue MoM % =
+DIVIDE ( [Net Revenue] - [Net Revenue PM], [Net Revenue PM], BLANK () )
+
+Cumulative Net Revenue =
+CALCULATE (
+    [Net Revenue],
+    FILTER (
+        ALLSELECTED ( dim_date[date_key] ),
+        dim_date[date_key] <= MAX ( dim_date[date_key] )
+    )
+)
+
+// 3. RETENTION & COHORT
+Repeat Customers =
+CALCULATE (
+    DISTINCTCOUNT ( dim_customer[customer_key] ),
+    dim_customer[is_repeat_customer] = TRUE ()
+)
+
+Repeat Purchase Rate % =
+DIVIDE ( [Repeat Customers], DISTINCTCOUNT ( dim_customer[customer_key] ), 0 )
+
+Cohort Retention % =
+AVERAGE ( mart_cohort_retention[retention_rate_pct] ) / 100
+
+// 4. RFM & OPPORTUNITY
+RFM Customer Count = COUNTROWS ( mart_rfm_customers )
+RFM Revenue = SUM ( mart_rfm_customers[monetary] )
+RFM Revenue Share % =
+DIVIDE ( [RFM Revenue], CALCULATE ( [RFM Revenue], ALL ( mart_rfm_customers[rfm_segment] ) ), 0 )
+
+Win-Back Opportunity (15%) =
+CALCULATE (
+    SUM ( mart_rfm_customers[monetary] ),
+    mart_rfm_customers[rfm_segment] IN { "At Risk (High Value)", "About to Sleep" }
+) * 0.15
+
+Return Reduction Opportunity (20%) =
+[Returned Revenue Loss] * 0.20
+
+// 5. CROSS-CATEGORY AFFINITY
+Cross-Sell Confidence % = MAX ( mart_market_basket[confidence_a_to_b_pct] ) / 100
+Cross-Sell Lift = AVERAGE ( mart_market_basket[lift] )
