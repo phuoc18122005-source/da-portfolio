@@ -520,10 +520,22 @@
 
       initChart('chartBasket', {
         tooltip: { formatter: p => { const b = p.data.raw; return `<b>${b.item_a_name} → ${b.item_b_name}</b><br/>Support: ${b.support_pct}% · Confidence: <b>${b.confidence_a_to_b_pct}%</b><br/>Lift: <b>${b.lift}x</b> (${b.co_occurrence_baskets})`; } },
-        grid: { left: 60, right: 30, top: 25, bottom: 45 },
-        xAxis: { type: 'value', name: 'Support (%)', nameLocation: 'middle', nameGap: 28, axisLabel: { color: textColor }, splitLine: { lineStyle: { color: gridBorder } } },
-        yAxis: { type: 'value', name: 'Confidence A→B (%)', min: 35, axisLabel: { color: textColor }, splitLine: { lineStyle: { color: gridBorder } } },
-        series: [{ type: 'scatter', symbolSize: d => Math.max(16, (d[2] - 0.95) * 160), itemStyle: { color: 'rgba(16, 185, 129, 0.72)', borderColor: '#6ee7b7', borderWidth: 1.5 }, data: filtered.map(b => ({ value: [b.support_pct, b.confidence_a_to_b_pct, b.lift], raw: b })) }]
+        grid: { left: 60, right: 35, top: 42, bottom: 48 },
+        xAxis: { type: 'value', min: 15.8, max: 18.0, name: 'Support (%)', nameLocation: 'middle', nameGap: 28, axisLabel: { color: textColor }, splitLine: { lineStyle: { color: gridBorder } } },
+        yAxis: { type: 'value', min: 39.5, max: 45.0, name: 'Confidence A→B (%)', nameGap: 16, axisLabel: { color: textColor }, splitLine: { lineStyle: { color: gridBorder } } },
+        series: [{
+          type: 'scatter',
+          symbolSize: d => Math.max(18, (d[2] - 0.98) * 280),
+          itemStyle: { color: 'rgba(16, 185, 129, 0.72)', borderColor: '#6ee7b7', borderWidth: 1.5 },
+          label: {
+            show: true,
+            position: 'top',
+            fontSize: 10,
+            color: '#cbd5e1',
+            formatter: p => p.data.raw.confidence_a_to_b_pct >= 43.5 ? `${p.data.raw.item_a_name}→${p.data.raw.item_b_name}` : ''
+          },
+          data: filtered.map(b => ({ value: [b.support_pct, b.confidence_a_to_b_pct, b.lift], raw: b }))
+        }]
       });
 
       document.getElementById('basketTableBody').innerHTML = filtered.map(b => `
