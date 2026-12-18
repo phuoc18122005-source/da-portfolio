@@ -459,10 +459,29 @@
       `;
     }
 
+    const RFM_VI_SUB = {
+      'Champions': 'Khách VIP · mua mới, nhiều & chi đậm',
+      'Loyal Customers': 'Khách quen trung thành',
+      'Needs Attention': 'Khách trung bình · cần nhắc nhẹ',
+      'At Risk (High Value)': 'Khách sộp sắp bỏ đi · ưu tiên cứu',
+      'Potential Loyalists': 'Khách mới tiềm năng',
+      'About to Sleep': 'Sắp quên shop · lâu chưa mua lại',
+      'Hibernating / Lost': 'Khách đã rời bỏ lâu ngày',
+      'Recent Customers': 'Khách mới mua lần đầu gần đây'
+    };
+
     function renderRfm() {
       const r = D.rfm;
       initChart('chartRfm', {
-        tooltip: { trigger: 'axis', valueFormatter: v => v + '%' },
+        tooltip: {
+          trigger: 'axis',
+          formatter: params => {
+            const seg = params[0].axisValue;
+            const sub = LANG === 'vi' && RFM_VI_SUB[seg] ? `<div style="font-size:11px;color:#64748b;margin-bottom:4px;">${RFM_VI_SUB[seg]}</div>` : '';
+            const rows = params.map(p => `${p.marker} ${p.seriesName}: <b>${p.value}%</b>`).join('<br/>');
+            return `<b>${seg}</b>${sub}${rows}`;
+          }
+        },
         legend: { textStyle: { color: textColor }, top: 0 },
         grid: { left: 140, right: 25, top: 38, bottom: 30 },
         xAxis: { type: 'value', axisLabel: { color: textColor, formatter: '{value}%' }, splitLine: { lineStyle: { color: gridBorder } } },
@@ -498,7 +517,10 @@
 
       document.getElementById('rfmTableBody').innerHTML = r.map(x => `
         <tr>
-          <td><strong>${x.rfm_segment}</strong></td>
+          <td>
+            <strong>${x.rfm_segment}</strong>
+            ${LANG === 'vi' && RFM_VI_SUB[x.rfm_segment] ? `<div style="font-size:0.75rem;color:var(--text-subtle);margin-top:2px;">${RFM_VI_SUB[x.rfm_segment]}</div>` : ''}
+          </td>
           <td class="num">${fmtNum(x.customer_count)}</td>
           <td class="num">${x.customer_share_pct}%</td>
           <td class="num">${fmtUSD(x.total_revenue)}</td>
