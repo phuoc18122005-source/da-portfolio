@@ -7,7 +7,7 @@ An end-to-end **Data Analytics** project built on **10,000 e-commerce orders (Ap
 
 - **Live Portfolio:** https://phuoc18122005-source.github.io/da-portfolio/
 - **Live Interactive Dashboard (5 Tabs):** https://phuoc18122005-source.github.io/da-portfolio/dashboard/
-- **Author:** Phan Thị Như Phước · [LinkedIn](https://www.linkedin.com/in/ph%C6%B0%E1%BB%9Bc-phan-856931411/) · phuoc18122005@gmail.com
+- **Author:** Phan Thị Như Phước · [LinkedIn](https://www.linkedin.com/in/phuoc-phan-da) · phuoc18122005@gmail.com
 
 ---
 
