@@ -10,9 +10,11 @@
     "total_revenue": 5072749.25,
     "returned_revenue_loss": 262183.61,
     "total_orders": 10000,
+    "net_orders": 9498,
     "total_customers": 2713,
     "total_units": 21247,
-    "aov": 507.27,
+    "aov": 534.09,
+    "gross_aov": 533.49,
     "return_rate_pct": 5.02,
     "avg_shipping_days": 4.01,
     "repeat_customers": 2147,
@@ -32,9 +34,9 @@
     "invalid_ship_date_rows": 0
   },
   "opportunity": {
-    "at_risk_revenue": 786842.15,
+    "at_risk_revenue": 790305.68,
     "at_risk_customers": 432,
-    "winback_15pct_impact": 118026.32,
+    "winback_15pct_impact": 118545.85,
     "return_reduction_20pct_impact": 52436.72
   },
   "monthly": [
@@ -48,7 +50,7 @@
       "units_sold": 708.0,
       "gross_revenue": 171245.21,
       "revenue": 159722.27,
-      "aov": 472.55,
+      "aov": 500.7,
       "return_rate_pct": 5.62,
       "avg_shipping_days": 3.85,
       "mom_revenue_growth_pct": null
@@ -63,7 +65,7 @@
       "units_sold": 1764.0,
       "gross_revenue": 459730.04,
       "revenue": 440371.64,
-      "aov": 529.93,
+      "aov": 553.93,
       "return_rate_pct": 4.33,
       "avg_shipping_days": 3.94,
       "mom_revenue_growth_pct": 175.71
@@ -78,7 +80,7 @@
       "units_sold": 1773.0,
       "gross_revenue": 445860.59,
       "revenue": 427992.94,
-      "aov": 521.94,
+      "aov": 546.61,
       "return_rate_pct": 4.51,
       "avg_shipping_days": 4.11,
       "mom_revenue_growth_pct": -2.81
@@ -93,7 +95,7 @@
       "units_sold": 1781.0,
       "gross_revenue": 450430.87,
       "revenue": 424288.71,
-      "aov": 521.88,
+      "aov": 546.76,
       "return_rate_pct": 4.55,
       "avg_shipping_days": 3.94,
       "mom_revenue_growth_pct": -0.87
@@ -108,7 +110,7 @@
       "units_sold": 1720.0,
       "gross_revenue": 408858.89,
       "revenue": 382014.3,
-      "aov": 460.81,
+      "aov": 491.02,
       "return_rate_pct": 6.15,
       "avg_shipping_days": 3.99,
       "mom_revenue_growth_pct": -9.96
@@ -123,7 +125,7 @@
       "units_sold": 1666.0,
       "gross_revenue": 414212.86,
       "revenue": 392760.74,
-      "aov": 506.13,
+      "aov": 536.56,
       "return_rate_pct": 5.67,
       "avg_shipping_days": 3.96,
       "mom_revenue_growth_pct": 2.81
@@ -138,7 +140,7 @@
       "units_sold": 1880.0,
       "gross_revenue": 465007.54,
       "revenue": 442465.03,
-      "aov": 500.53,
+      "aov": 524.87,
       "return_rate_pct": 4.64,
       "avg_shipping_days": 4.02,
       "mom_revenue_growth_pct": 12.66
@@ -153,7 +155,7 @@
       "units_sold": 1752.0,
       "gross_revenue": 441851.41,
       "revenue": 415646.7,
-      "aov": 497.19,
+      "aov": 532.2,
       "return_rate_pct": 6.58,
       "avg_shipping_days": 4.02,
       "mom_revenue_growth_pct": -6.06
@@ -168,7 +170,7 @@
       "units_sold": 1704.0,
       "gross_revenue": 446431.63,
       "revenue": 428841.67,
-      "aov": 519.81,
+      "aov": 548.39,
       "return_rate_pct": 5.21,
       "avg_shipping_days": 3.96,
       "mom_revenue_growth_pct": 3.17
@@ -183,7 +185,7 @@
       "units_sold": 1839.0,
       "gross_revenue": 470023.44,
       "revenue": 451626.67,
-      "aov": 509.16,
+      "aov": 527.6,
       "return_rate_pct": 3.49,
       "avg_shipping_days": 4.13,
       "mom_revenue_growth_pct": 5.31
@@ -198,7 +200,7 @@
       "units_sold": 1605.0,
       "gross_revenue": 406470.81,
       "revenue": 390976.4,
-      "aov": 517.85,
+      "aov": 540.77,
       "return_rate_pct": 4.24,
       "avg_shipping_days": 4.13,
       "mom_revenue_growth_pct": -13.43
@@ -213,7 +215,7 @@
       "units_sold": 1900.0,
       "gross_revenue": 476589.29,
       "revenue": 457674.28,
-      "aov": 526.06,
+      "aov": 552.08,
       "return_rate_pct": 4.71,
       "avg_shipping_days": 3.87,
       "mom_revenue_growth_pct": 17.06
@@ -228,7 +230,7 @@
       "units_sold": 1155.0,
       "gross_revenue": 278220.28,
       "revenue": 258367.9,
-      "aov": 482.03,
+      "aov": 515.7,
       "return_rate_pct": 6.53,
       "avg_shipping_days": 4.15,
       "mom_revenue_growth_pct": -43.55
@@ -876,83 +878,83 @@
   "rfm": [
     {
       "rfm_segment": "Champions",
-      "customer_count": 555,
-      "customer_share_pct": 20.7,
-      "total_revenue": 2402712.03,
-      "revenue_share_pct": 47.37,
+      "customer_count": 554,
+      "customer_share_pct": 20.66,
+      "total_revenue": 2397326.48,
+      "revenue_share_pct": 47.26,
       "avg_recency_days": 24.8,
-      "avg_frequency": 7.52,
-      "avg_monetary": 4329.21
+      "avg_frequency": 7.53,
+      "avg_monetary": 4327.3
     },
     {
       "rfm_segment": "Loyal Customers",
       "customer_count": 310,
       "customer_share_pct": 11.56,
-      "total_revenue": 744742.11,
-      "revenue_share_pct": 14.68,
-      "avg_recency_days": 64.9,
-      "avg_frequency": 4.85,
-      "avg_monetary": 2402.39
+      "total_revenue": 746279.69,
+      "revenue_share_pct": 14.71,
+      "avg_recency_days": 64.8,
+      "avg_frequency": 4.83,
+      "avg_monetary": 2407.35
     },
     {
       "rfm_segment": "Needs Attention",
-      "customer_count": 503,
-      "customer_share_pct": 18.76,
-      "total_revenue": 561923.12,
-      "revenue_share_pct": 11.08,
+      "customer_count": 505,
+      "customer_share_pct": 18.84,
+      "total_revenue": 565077.65,
+      "revenue_share_pct": 11.14,
       "avg_recency_days": 114.3,
-      "avg_frequency": 2.27,
-      "avg_monetary": 1117.14
+      "avg_frequency": 2.28,
+      "avg_monetary": 1118.97
     },
     {
       "rfm_segment": "At Risk (High Value)",
-      "customer_count": 207,
-      "customer_share_pct": 7.72,
-      "total_revenue": 525267.4,
-      "revenue_share_pct": 10.35,
-      "avg_recency_days": 159.8,
-      "avg_frequency": 4.29,
-      "avg_monetary": 2537.52
+      "customer_count": 208,
+      "customer_share_pct": 7.76,
+      "total_revenue": 529115.37,
+      "revenue_share_pct": 10.43,
+      "avg_recency_days": 159.6,
+      "avg_frequency": 4.3,
+      "avg_monetary": 2543.82
     },
     {
       "rfm_segment": "Potential Loyalists",
-      "customer_count": 344,
-      "customer_share_pct": 12.83,
-      "total_revenue": 370189.26,
-      "revenue_share_pct": 7.3,
-      "avg_recency_days": 28.5,
-      "avg_frequency": 2.37,
-      "avg_monetary": 1076.13
+      "customer_count": 343,
+      "customer_share_pct": 12.79,
+      "total_revenue": 367419.17,
+      "revenue_share_pct": 7.24,
+      "avg_recency_days": 28.4,
+      "avg_frequency": 2.36,
+      "avg_monetary": 1071.19
     },
     {
       "rfm_segment": "About to Sleep",
-      "customer_count": 225,
-      "customer_share_pct": 8.39,
-      "total_revenue": 261574.75,
-      "revenue_share_pct": 5.16,
-      "avg_recency_days": 247.1,
+      "customer_count": 224,
+      "customer_share_pct": 8.36,
+      "total_revenue": 261190.31,
+      "revenue_share_pct": 5.15,
+      "avg_recency_days": 247.3,
       "avg_frequency": 1.96,
-      "avg_monetary": 1162.55
+      "avg_monetary": 1166.03
     },
     {
       "rfm_segment": "Hibernating / Lost",
-      "customer_count": 454,
-      "customer_share_pct": 16.93,
-      "total_revenue": 168395.6,
-      "revenue_share_pct": 3.32,
-      "avg_recency_days": 211.5,
+      "customer_count": 453,
+      "customer_share_pct": 16.9,
+      "total_revenue": 167900.46,
+      "revenue_share_pct": 3.31,
+      "avg_recency_days": 211.9,
       "avg_frequency": 1.0,
-      "avg_monetary": 370.92
+      "avg_monetary": 370.64
     },
     {
       "rfm_segment": "Recent Customers",
-      "customer_count": 83,
-      "customer_share_pct": 3.1,
-      "total_revenue": 37944.98,
-      "revenue_share_pct": 0.75,
-      "avg_recency_days": 30.5,
+      "customer_count": 84,
+      "customer_share_pct": 3.13,
+      "total_revenue": 38440.12,
+      "revenue_share_pct": 0.76,
+      "avg_recency_days": 30.8,
       "avg_frequency": 1.0,
-      "avg_monetary": 457.17
+      "avg_monetary": 457.62
     }
   ],
   "baskets": [
@@ -1318,8 +1320,9 @@
       "channel": "Paid Search",
       "customers": 1514,
       "orders": 2525,
+      "net_orders": 2401,
       "revenue": 1290826.44,
-      "aov": 511.22,
+      "aov": 537.62,
       "return_rate_pct": 4.91,
       "avg_shipping_days": 4.04
     },
@@ -1327,8 +1330,9 @@
       "channel": "Social",
       "customers": 1531,
       "orders": 2566,
+      "net_orders": 2435,
       "revenue": 1289453.49,
-      "aov": 502.52,
+      "aov": 529.55,
       "return_rate_pct": 5.11,
       "avg_shipping_days": 4.0
     },
@@ -1336,8 +1340,9 @@
       "channel": "Email",
       "customers": 1477,
       "orders": 2474,
+      "net_orders": 2351,
       "revenue": 1283397.97,
-      "aov": 518.75,
+      "aov": 545.89,
       "return_rate_pct": 4.97,
       "avg_shipping_days": 3.96
     },
@@ -1345,8 +1350,9 @@
       "channel": "Organic",
       "customers": 1443,
       "orders": 2435,
+      "net_orders": 2311,
       "revenue": 1209071.35,
-      "aov": 496.54,
+      "aov": 523.18,
       "return_rate_pct": 5.09,
       "avg_shipping_days": 4.02
     }

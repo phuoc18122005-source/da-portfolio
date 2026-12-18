@@ -1,5 +1,5 @@
-channel,customers,orders,revenue,aov,return_rate_pct,avg_shipping_days
-Paid Search,1514,2525,1290826.44,511.22,4.91,4.04
-Social,1531,2566,1289453.49,502.52,5.11,4.0
-Email,1477,2474,1283397.97,518.75,4.97,3.96
-Organic,1443,2435,1209071.35,496.54,5.09,4.02
+channel,customers,orders,net_orders,revenue,aov,return_rate_pct,avg_shipping_days
+Paid Search,1514,2525,2401,1290826.44,537.62,4.91,4.04
+Social,1531,2566,2435,1289453.49,529.55,5.11,4.0
+Email,1477,2474,2351,1283397.97,545.89,4.97,3.96
+Organic,1443,2435,2311,1209071.35,523.18,5.09,4.02

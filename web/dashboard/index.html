@@ -274,7 +274,7 @@
         coh_ins_h: 'Phát hiện chính & Đề xuất',
         rfm_t: 'Phân tích Pareto RFM: % Khách hàng vs. % Doanh thu', rfm_s: 'Nhóm Champions (20.7% khách) tạo ra gần một nửa tổng doanh thu (47.4%)',
         opp_h: 'Định lượng Cơ hội Tăng doanh thu',
-        rfm_tbl_t: 'Chi tiết 8 Phân khúc RFM & Kế hoạch Hành động (Playbook)', rfm_tbl_s: 'Chấm điểm bằng SQL NTILE(5) theo Recency, Frequency, Monetary',
+        rfm_tbl_t: 'Chi tiết 8 Phân khúc RFM & Kế hoạch Hành động (Playbook)', rfm_tbl_s: 'Chấm điểm bằng SQL NTILE(5) trên 2,681 khách có doanh thu thuần > $0 (loại 32 khách chỉ có đơn hoàn trả so với tổng 2,713 khách).',
         th_seg: 'Phân khúc', th_cust: 'Số khách', th_cshr: '% Khách', th_rev: 'Doanh thu ($)', th_rshr: '% Doanh thu', th_rec: 'Recency TB', th_freq: 'Đơn TB', th_ltv: 'LTV TB ($)', th_act: 'Hành động đề xuất',
         flt_lbl: 'Khách đã mua Danh mục (A):', all_cats: 'Tất cả danh mục',
         bsk_t: 'Bản đồ Gợi ý Bán chéo (Cross-Category Next-Best-Offer Affinity)', bsk_s: 'Tính bằng Pure SQL Self-Join: Xác suất khách đã mua Danh mục A sẽ mua thêm Danh mục B',
@@ -296,7 +296,7 @@
         coh_ins_h: 'Key Findings & Recommendations',
         rfm_t: 'RFM Pareto Analysis: Customer Share vs. Revenue Share (%)', rfm_s: 'Champions (20.7% of buyers) generate nearly half of total revenue (47.4%)',
         opp_h: 'Quantified Revenue Uplift Opportunity',
-        rfm_tbl_t: 'RFM Segment Breakdown & Action Playbook', rfm_tbl_s: 'Scored via SQL NTILE(5) across Recency, Frequency, and Monetary value',
+        rfm_tbl_t: 'RFM Segment Breakdown & Action Playbook', rfm_tbl_s: 'Scored via SQL NTILE(5) across 2,681 net-positive buyers (excludes 32 return-only customers with $0 net spend from the 2,713 total).',
         th_seg: 'Segment', th_cust: 'Customers', th_cshr: 'Cust %', th_rev: 'Revenue ($)', th_rshr: 'Rev %', th_rec: 'Avg Recency', th_freq: 'Avg Orders', th_ltv: 'Avg LTV ($)', th_act: 'Recommended Action',
         flt_lbl: 'Anchor Category (A):', all_cats: 'All Categories',
         bsk_t: 'Cross-Category Next-Best-Offer Affinity Map', bsk_s: 'Computed via Pure SQL Self-Join: Probability that a Category A buyer also purchases Category B',
@@ -361,12 +361,12 @@
 
       const kpiCards = LANG === 'vi' ? [
         { label: 'Doanh thu thuần (Net)', val: fmtUSD(k.total_revenue), sub: `Gộp: ${fmtUSD(k.gross_revenue)} · Hoàn: <strong>-${fmtUSD(k.returned_revenue_loss)}</strong>` },
-        { label: 'Tổng đơn hàng & AOV', val: fmtNum(k.total_orders), sub: `Giá trị TB/đơn (AOV): <strong>${fmtUSD2(k.aov)}</strong>` },
+        { label: 'Tổng đơn hàng & Net AOV', val: fmtNum(k.total_orders), sub: `Net AOV: <strong>${fmtUSD2(k.aov)}</strong> (${fmtNum(k.net_orders)} đơn không hoàn)` },
         { label: 'Tỷ lệ khách quay lại', val: `${k.repeat_rate_pct}%`, sub: `<strong>${fmtNum(k.repeat_customers)}</strong> / ${fmtNum(k.total_customers)} khách (LTV: ${fmtUSD(k.avg_ltv)})` },
         { label: 'Hoàn đơn & Giao hàng', val: `${k.return_rate_pct}%`, sub: `Giao hàng TB: <strong>${k.avg_shipping_days} ngày</strong>` },
       ] : [
         { label: 'Net Revenue', val: fmtUSD(k.total_revenue), sub: `Gross: ${fmtUSD(k.gross_revenue)} · Returns: <strong>-${fmtUSD(k.returned_revenue_loss)}</strong>` },
-        { label: 'Total Orders & AOV', val: fmtNum(k.total_orders), sub: `Avg Order Value (AOV): <strong>${fmtUSD2(k.aov)}</strong>` },
+        { label: 'Total Orders & Net AOV', val: fmtNum(k.total_orders), sub: `Net AOV: <strong>${fmtUSD2(k.aov)}</strong> (${fmtNum(k.net_orders)} non-returned)` },
         { label: 'Repeat Purchase Rate', val: `${k.repeat_rate_pct}%`, sub: `<strong>${fmtNum(k.repeat_customers)}</strong> / ${fmtNum(k.total_customers)} buyers (LTV: ${fmtUSD(k.avg_ltv)})` },
         { label: 'Return Rate & SLA', val: `${k.return_rate_pct}%`, sub: `Avg Shipping: <strong>${k.avg_shipping_days} days</strong>` },
       ];
@@ -436,15 +436,18 @@
     function renderCohort() {
       document.getElementById('m1Badge').textContent = `M+1: ${k.avg_m1_retention}% · M+3: ${k.avg_m3_retention}% · M+6: ${k.avg_m6_retention}%`;
       const cohorts = [...new Set(D.cohort.map(x => x.cohort_label))];
+      const cohortSizes = {};
+      D.cohort.forEach(x => { if (x.month_index === 0) cohortSizes[x.cohort_label] = x.cohort_size; });
+      const cohortAxisLabels = cohorts.map(c => `${c} (n=${cohortSizes[c] || 0})`);
       const months = [...new Set(D.cohort.map(x => x.month_index))].sort((a, b) => a - b);
       const data = D.cohort.map(x => [months.indexOf(x.month_index), cohorts.indexOf(x.cohort_label), x.retention_rate_pct, x.active_customers, x.cohort_size]);
 
       initChart('chartCohort', {
         tooltip: { position: 'top', formatter: p => { const [mi, ci, rate, act, size] = p.data; return `<b>Cohort ${cohorts[ci]}</b> (n=${size})<br/>M+${months[mi]}: <b>${rate}%</b> (${act})`; } },
-        grid: { left: 82, right: 20, top: 18, bottom: 55 },
+        grid: { left: 128, right: 20, top: 18, bottom: 58 },
         xAxis: { type: 'category', data: months.map(m => 'M+' + m), axisLabel: { color: textColor } },
-        yAxis: { type: 'category', data: cohorts, inverse: true, axisLabel: { color: '#e2e8f0' } },
-        visualMap: { dimension: 2, min: 0, max: 35, calculable: false, orient: 'horizontal', left: 'center', bottom: 4, inRange: { color: ['#131c2e', '#1e3a8a', '#2563eb', '#38bdf8', '#10b981'] }, textStyle: { color: textColor } },
+        yAxis: { type: 'category', data: cohortAxisLabels, inverse: true, axisLabel: { color: '#e2e8f0', fontSize: 11 } },
+        visualMap: { dimension: 2, min: 0, max: 35, text: ['≥35%', '0%'], calculable: false, orient: 'horizontal', left: 'center', bottom: 4, inRange: { color: ['#131c2e', '#1e3a8a', '#2563eb', '#38bdf8', '#10b981'] }, textStyle: { color: textColor } },
         series: [{ type: 'heatmap', data, label: { show: true, formatter: p => p.data[2].toFixed(0) + '%', fontSize: 11, color: '#fff' }, itemStyle: { borderColor: '#0b0f19', borderWidth: 2, borderRadius: 4 } }]
       });
 
@@ -463,7 +466,7 @@
       'Champions': 'Khách VIP · mua mới, nhiều & chi đậm',
       'Loyal Customers': 'Khách quen trung thành',
       'Needs Attention': 'Khách trung bình · cần nhắc nhẹ',
-      'At Risk (High Value)': 'Khách sộp sắp bỏ đi · ưu tiên cứu',
+      'At Risk (High Value)': 'Khách chi tiêu cao có nguy cơ rời bỏ',
       'Potential Loyalists': 'Khách mới tiềm năng',
       'About to Sleep': 'Sắp quên shop · lâu chưa mua lại',
       'Hibernating / Lost': 'Khách đã rời bỏ lâu ngày',
@@ -497,12 +500,14 @@
         <div style="font-size: 1.75rem; font-weight: 800; color: #6ee7b7;">+${fmtUSD(opp.winback_15pct_impact + opp.return_reduction_20pct_impact)} / năm</div>
         <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px; line-height: 1.5;">
           • <strong>+${fmtUSD(opp.winback_15pct_impact)}</strong> từ việc kéo lại 15% nhóm <strong>${fmtNum(opp.at_risk_customers)}</strong> khách At-Risk / About to Sleep.<br/>
-          • <strong>+${fmtUSD(opp.return_reduction_20pct_impact)}</strong> từ việc giảm 20% tỷ lệ hoàn hàng (từ 5.02% xuống ~4.0%).
+          • <strong>+${fmtUSD(opp.return_reduction_20pct_impact)}</strong> từ việc giảm 20% tỷ lệ hoàn hàng (từ 5.02% xuống ~4.0%).<br/>
+          <em style="font-size:0.76rem;color:var(--text-subtle);">* Ước tính kịch bản minh họa (chưa trừ chi phí chiết khấu & biên lợi nhuận).</em>
         </div>` : `
         <div style="font-size: 1.75rem; font-weight: 800; color: #6ee7b7;">+${fmtUSD(opp.winback_15pct_impact + opp.return_reduction_20pct_impact)} / yr</div>
         <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px; line-height: 1.5;">
           • <strong>+${fmtUSD(opp.winback_15pct_impact)}</strong> from a conservative 15% win-back across <strong>${fmtNum(opp.at_risk_customers)}</strong> At-Risk / About-to-Sleep buyers.<br/>
-          • <strong>+${fmtUSD(opp.return_reduction_20pct_impact)}</strong> from a 20% return-rate reduction (5.02% → ~4.0%).
+          • <strong>+${fmtUSD(opp.return_reduction_20pct_impact)}</strong> from a 20% return-rate reduction (5.02% → ~4.0%).<br/>
+          <em style="font-size:0.76rem;color:var(--text-subtle);">* Illustrative scenario estimate (excludes discount costs & gross margin).</em>
         </div>`;
 
       document.getElementById('rfmBullets').innerHTML = LANG === 'vi' ? `
@@ -549,12 +554,13 @@
           type: 'scatter',
           symbolSize: d => Math.max(18, (d[2] - 0.98) * 280),
           itemStyle: { color: 'rgba(16, 185, 129, 0.72)', borderColor: '#6ee7b7', borderWidth: 1.5 },
+          labelLayout: { hideOverlap: true },
           label: {
             show: true,
             position: 'top',
             fontSize: 10,
             color: '#cbd5e1',
-            formatter: p => p.data.raw.confidence_a_to_b_pct >= 43.5 ? `${p.data.raw.item_a_name}→${p.data.raw.item_b_name}` : ''
+            formatter: p => (cat !== 'ALL' || p.data.raw.confidence_a_to_b_pct >= 43.5) ? `${p.data.raw.item_a_name}→${p.data.raw.item_b_name}` : ''
           },
           data: filtered.map(b => ({ value: [b.support_pct, b.confidence_a_to_b_pct, b.lift], raw: b }))
         }]
@@ -591,11 +597,14 @@
         ['Invalid Shipping Date Rows (< Order Date)', fmtNum(dq.invalid_ship_date_rows)],
         ['Clean Rows Retained in fact_orders', `${fmtNum(dq.clean_fact_rows)} (100% valid)`]
       ];
+      const caveat = LANG === 'vi'
+        ? '<p style="margin-top:14px;font-size:0.78rem;color:var(--text-subtle);line-height:1.5;"><strong>Lưu ý phương pháp luận:</strong> Bộ dữ liệu công khai (<code>millat/e-commerce-orders</code>) là tập mẫu cân bằng đồng đều giữa các danh mục và kênh. Trong môi trường sản xuất thực tế, cần kiểm định ý nghĩa thống kê (p-value) và biên lợi nhuận trước khi triển khai chiến dịch. Ngoài ra, 513 đơn <em>Pending</em> hiện vẫn được tính trong Net Revenue.</p>'
+        : '<p style="margin-top:14px;font-size:0.78rem;color:var(--text-subtle);line-height:1.5;"><strong>Analytical Caveat:</strong> This public dataset (<code>millat/e-commerce-orders</code>) is synthetically balanced across categories and channels. In production, statistical significance testing and margin impact would be verified prior to campaign rollout. Note that 513 <em>Pending</em> orders remain included in Net Revenue.</p>';
       document.getElementById('dqRows').innerHTML = items.map(([kLabel, v], i) => `
         <div class="dq-stat" style="${i === items.length - 1 ? 'color:#6ee7b7;font-weight:700;' : ''}">
           <span>${kLabel}</span><span style="font-family: var(--font-mono);">${v}</span>
         </div>
-      `).join('');
+      `).join('') + caveat;
     }
 
     function renderActiveTab() {

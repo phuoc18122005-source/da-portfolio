@@ -16,7 +16,8 @@ WITH monthly AS (
         SUM(f.quantity) AS units_sold,
         ROUND(SUM(f.gross_revenue), 2) AS gross_revenue,
         ROUND(SUM(f.net_revenue), 2) AS revenue,
-        ROUND(SUM(f.net_revenue) / NULLIF(COUNT(DISTINCT f.order_id), 0), 2) AS aov,
+        COUNT(DISTINCT CASE WHEN NOT f.is_returned THEN f.order_id END) AS net_orders,
+        ROUND(SUM(f.net_revenue) / NULLIF(COUNT(DISTINCT CASE WHEN NOT f.is_returned THEN f.order_id END), 0), 2) AS aov,
         ROUND(100.0 * SUM(CASE WHEN f.is_returned THEN 1 ELSE 0 END) / COUNT(*), 2) AS return_rate_pct,
         ROUND(AVG(f.shipping_days), 2) AS avg_shipping_days
     FROM fact_orders f
@@ -214,8 +215,9 @@ SELECT
     channel,
     COUNT(DISTINCT customer_key) AS customers,
     COUNT(DISTINCT order_id) AS orders,
+    COUNT(DISTINCT CASE WHEN NOT is_returned THEN order_id END) AS net_orders,
     ROUND(SUM(net_revenue), 2) AS revenue,
-    ROUND(SUM(net_revenue) / NULLIF(COUNT(DISTINCT order_id), 0), 2) AS aov,
+    ROUND(SUM(net_revenue) / NULLIF(COUNT(DISTINCT CASE WHEN NOT is_returned THEN order_id END), 0), 2) AS aov,
     ROUND(100.0 * SUM(CASE WHEN is_returned THEN 1 ELSE 0 END) / COUNT(*), 2) AS return_rate_pct,
     ROUND(AVG(shipping_days), 2) AS avg_shipping_days
 FROM fact_orders

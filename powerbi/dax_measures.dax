@@ -10,7 +10,14 @@ Returned Revenue Loss = [Gross Revenue] - [Net Revenue]
 Total Orders = DISTINCTCOUNT ( fact_orders[order_id] )
 Active Customers = DISTINCTCOUNT ( fact_orders[customer_key] )
 Total Units Sold = SUM ( fact_orders[quantity] )
-Average Order Value (AOV) = DIVIDE ( [Net Revenue], [Total Orders], 0 )
+Net Orders (Non-Returned) =
+CALCULATE (
+    DISTINCTCOUNT ( fact_orders[order_id] ),
+    fact_orders[is_returned] = FALSE ()
+)
+
+Average Order Value (Net AOV) = DIVIDE ( [Net Revenue], [Net Orders (Non-Returned)], 0 )
+Gross AOV = DIVIDE ( [Gross Revenue], [Total Orders], 0 )
 Avg Shipping Days = AVERAGE ( fact_orders[shipping_days] )
 
 Returned Orders =

@@ -1,55 +1,99 @@
-# E-Commerce Retention, Return Rate & Cross-Sell Analytics (2024–2025 End-to-End Portfolio)
+# E-Commerce Retention, Return Rate & Cross-Sell Analytics (2024–2025)
 
-Dự án **Data Analytics End-to-End** sử dụng bộ dữ liệu TMĐT công khai **04/2024 – 04/2025** (`millat/e-commerce-orders` trên HuggingFace — **10,000 đơn hàng**, **2,713 khách hàng**, **999 SKU**, **4 kênh Marketing** và **5 phương thức thanh toán**).
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio%20(VI%2FEN)-2563eb?style=for-the-badge)](https://phuoc18122005-source.github.io/da-portfolio/)
+[![Live Dashboard](https://img.shields.io/badge/Live-Interactive%20Dashboard-10b981?style=for-the-badge)](https://phuoc18122005-source.github.io/da-portfolio/dashboard/)
+
+An end-to-end **Data Analytics** project built on **10,000 e-commerce orders (Apr 2024 – Apr 2025)** from the public HuggingFace dataset (`millat/e-commerce-orders`). It covers the full analytical workflow: **Python ingestion (ZSTD Parquet) → DuckDB SQL Star Schema modeling → Cohort Retention, RFM Segmentation & Cross-Category Affinity → Bilingual (VI/EN) Interactive Web Dashboard & Power BI DAX Kit**.
+
+- **Live Portfolio:** https://phuoc18122005-source.github.io/da-portfolio/
+- **Live Interactive Dashboard (5 Tabs):** https://phuoc18122005-source.github.io/da-portfolio/dashboard/
+- **Author:** Phan Thị Như Phước · [LinkedIn](https://www.linkedin.com/in/ph%C6%B0%E1%BB%9Bc-phan-856931411/) · phuoc18122005@gmail.com
 
 ---
 
-## 1. Tóm tắt Kết quả Kinh doanh (100% số liệu thật từ Pipeline)
+## 1. Executive Summary & Key Findings
 
-| Chủ đề | Phát hiện chính | Đề xuất hành động |
+| Area | Key Metric / Finding | Recommended Action |
 | :--- | :--- | :--- |
-| **Doanh thu & Hoàn đơn** | Doanh thu gộp **$5.33M**, thất thoát do hoàn đơn (502 đơn · **5.02%**) là **$262.2K** → Doanh thu thuần **$5.07M** (AOV: **$507.27**, giao hàng TB **4.01 ngày**). | Giảm 20% tỷ lệ hoàn đơn (xuống ~4.0%) giúp bảo toàn trực tiếp **+$52,437/năm**. |
-| **Phân khúc RFM (Pareto)** | Nhóm **Champions (20.7% khách)** đóng góp **47.4% doanh thu ($2.40M)**; Champions + Loyal đóng góp **62.1% ($3.15M)**. | Giữ chân VIP bằng ưu tiên mở bán & tích điểm thay vì giảm giá đại trà. |
-| **Cơ hội Win-Back** | **432 khách** nhóm *At Risk* & *About to Sleep* từng chi **$786.8K**. | Kéo lại **15%** qua chuỗi email tự động Day-60 mang về thêm **+$118,026**. |
-| **Cohort Retention** | Tỷ lệ quay lại sau tháng đầu (M+1) đạt **20.2%**, sau đó giữ ổn định **20.3% (M+3)** và **21.9% (M+6)**; tổng tỷ lệ mua lại cả năm đạt **79.1%**. | Tập trung chăm sóc & gửi voucher đơn thứ 2 trong **30 ngày đầu** sau khi mua lần đầu. |
-| **Bán chéo (Cross-Sell)** | Pure-SQL Self-Join cho thấy khách mua **Books** có **44.2%** mua thêm **Home** và **44.0%** mua thêm **Clothing** (Lift 1.10x). | Áp dụng ma trận Next-Best-Offer cho mục gợi ý mua thêm & email cross-sell. |
+| **Revenue & Returns** | **$5.33M** gross revenue across **10,000 orders** (`2,713` customers). **502 returned orders (5.02%)** resulted in **$262.2K** lost revenue → **$5.07M net revenue**. **Net AOV: $534.09** (across `9,498` non-returned orders; Gross AOV: `$533.49`). Avg shipping: **4.01 days**. | Reduce return rate by 20% (5.02% → ~4.0%) via better product clarity & QC → **+$52.4K** illustrative gross recovery/yr. |
+| **RFM Segmentation (Pareto)** | Across **2,681 net-positive customers** *(32 return-only buyers with $0 net spend excluded)*, **Champions (20.7%)** generate **47.4% ($2.40M)** of net revenue; Champions + Loyal combine for **62.1% ($3.15M)**. | Protect VIPs with early-access & loyalty perks rather than blanket discounting. |
+| **Win-Back Sizing** | **432 customers** in *At Risk (High Value)* and *About to Sleep* represent **$786.8K** in historical net spend. | Launch automated Day-60 win-back sequences; a **15% illustrative reactivation scenario** sizes **+$118.0K** *(pre-discount/margin)*. |
+| **Cohort Retention** | Month +1 retention averages **20.2%**, stabilizing at **20.3% (M+3)** and **21.9% (M+6)**; overall annual repeat rate is **79.1%**. | Focus onboarding and 2nd-order incentives within the **first 30 days** post-purchase. |
+| **Cross-Category Affinity** | Pure-SQL lifecycle self-join shows *Books* buyers have **44.2%** confidence to also buy *Home* and **44.0%** *Clothing* (`1.10x` lift). | Use the Next-Best-Offer matrix to prioritize cross-sell recommendations and test lift via A/B testing. |
 
 ---
 
-## 2. Kiến trúc End-to-End
+## 2. End-to-End Architecture
 
-```mermaid
-flowchart LR
-    A["Raw 2024–2025 CSV\n(10,000 orders)"] -->|Python + ZSTD| B["Staging Parquet\n(raw_orders.parquet)"]
-    B -->|SQL Audit & SLA| C["stg_orders_clean\nGross vs Net Revenue"]
-    C -->|DuckDB Star Schema| D["Data Warehouse\nfact_orders + 3 Dims"]
-    D -->|Window & Self-Join| E["Analytics Marts\nCohort · RFM · Channel · Cross-Sell"]
-    E --> F["Interactive Web Dashboard\n(Apache ECharts)"]
-    E --> G["Power BI Export\n(12 CSVs + 25+ DAX)"]
+```text
+[Raw CSV: 10,000 orders (Apr 2024 – Apr 2025)]
+          │  Python Ingestion (type enforcement + ZSTD Parquet)
+          ▼
+[stg_orders_clean: Gross vs. Net Revenue + Shipping SLA]
+          │  DuckDB SQL Star Schema (sql/02_star_schema_modeling.sql)
+          ├──► dim_date       (365 days)
+          ├──► dim_customer   (2,713 unique customers)
+          ├──► dim_product    (999 SKUs · 6 categories)
+          └──► fact_orders    (10,000 orders · 9,498 non-returned)
+                    │  Window Functions & Self-Join (sql/03_analytics_marts.sql)
+                    ├──► mart_cohort_retention
+                    ├──► mart_rfm_customers / mart_rfm_summary
+                    ├──► mart_channel_performance / mart_category_performance
+                    └──► mart_market_basket (Cross-Category Affinity)
+                              │
+                              ├──► Interactive Web Dashboard (web/dashboard/index.html)
+                              └──► Power BI Export (12 CSVs + 25+ DAX measures)
 ```
 
 ---
 
-## 3. Chạy lại toàn bộ Pipeline (~2 giây)
+## 3. Repository Structure
+
+```text
+da-portfolio/
+├── .github/workflows/deploy-pages.yml   # Automated GitHub Pages deployment
+├── data/
+│   ├── raw/                             # Source CSV (Apr 2024 – Apr 2025)
+│   ├── staging/                         # ZSTD-compressed Parquet
+│   ├── warehouse/                       # ecommerce_dw.duckdb + dashboard_summary.json
+│   └── powerbi_export/                  # 12 clean Star Schema & Mart CSVs
+├── sql/
+│   ├── 01_staging_cleaning.sql          # Data quality audit & Gross/Net separation
+│   ├── 02_star_schema_modeling.sql      # Dimensional modeling (Fact + 3 Dims)
+│   └── 03_analytics_marts.sql           # Cohort, RFM, Channel & Cross-Sell SQL
+├── src/
+│   ├── 01_ingest_to_parquet.py
+│   ├── 02_run_sql_warehouse.py
+│   ├── 03_export_dashboard_data.py
+│   └── run_pipeline.py                  # Single-command end-to-end runner (~2s)
+├── powerbi/
+│   ├── dax_measures.dax                 # 25+ ready-to-use DAX measures
+│   └── PowerBI_Implementation_Guide.md  # Step-by-step Star Schema & report setup
+└── web/
+    ├── index.html                       # Bilingual (VI/EN) Portfolio landing page
+    ├── styles.css                       # Bento-grid dark theme
+    └── dashboard/
+        ├── index.html                   # 5-tab interactive dashboard (Apache ECharts)
+        └── data.js                      # Auto-generated JSON payload from DuckDB
+```
+
+---
+
+## 4. Analytical Caveats & Data Hygiene
+
+- **Partial Boundary Months:** Data spans `2024-04-20` to `2025-04-19`, so `Apr 2024` and `Apr 2025` are partial months and appear lower in monthly volume charts.
+- **Pending Orders & Net Revenue:** `502` `Returned` orders are excluded from Net Revenue and Net AOV (`9,498` non-returned orders). `513` `Pending` orders remain included in Net Revenue for top-line reporting and are tracked transparently in Tab 5 (Data Quality).
+- **RFM Customer Count (`2,681` vs. `2,713`):** `32` customers whose only orders were returned (`$0` net spend) are excluded from RFM scoring.
+- **Public Dataset Distribution:** `millat/e-commerce-orders` is synthetically balanced across categories (~16–17% each), channels (~5% return rate each), and cross-category lifts (`0.98x–1.10x`). All uplift numbers (`+$170.5K/yr` combined) are **illustrative scenario estimates** (pre-discount/margin); in production, statistical significance testing and margin impact would be verified before rollout.
+
+---
+
+## 5. Run Locally
 
 ```bash
 pip install pandas duckdb
 python src/run_pipeline.py
+
+# Preview the web folder locally (matches GitHub Pages output)
 python -m http.server 8765 --directory web
 ```
-
----
-
-## 4. Mẫu viết vào CV (Tiếng Anh & Tiếng Việt)
-
-### English (Resume)
-> **E-Commerce Retention, Return Rate & Cross-Sell Analytics (2024–2025 End-to-End)** | *Python, DuckDB SQL, Power BI, DAX, ECharts*
-> - Engineered an end-to-end ETL & Star Schema warehouse in Python and DuckDB SQL on **10,000 e-commerce orders (Apr 2024 – Apr 2025)**, auditing Gross vs. Net Revenue ($5.33M gross / $5.07M net), delivery SLA (4.01 days), and return rates (5.02%).
-> - Built SQL-native **Cohort Retention**, **RFM Segmentation**, and **Cross-Category Affinity** marts, revealing that Champions (20.7% of buyers) drive 47.4% of revenue and quantifying **+$170.5K** in combined annual uplift from a 15% at-risk win-back (+$118K) and 20% return reduction (+$52.4K).
-> - Delivered a **5-tab interactive web dashboard** (Apache ECharts) and a **Power BI Star Schema & DAX kit (25+ measures)** for executive decision-making.
-
-### Tiếng Việt (CV)
-> **Phân tích Giữ chân Khách hàng, Hoàn đơn & Bán chéo TMĐT 2024–2025 (End-to-End)** | *Python, DuckDB SQL, Power BI, DAX, ECharts*
-> - Xây dựng pipeline ETL & mô hình **Star Schema** (Python + DuckDB SQL) trên **10.000 đơn hàng TMĐT giai đoạn 04/2024 – 04/2025**, tách bạch Doanh thu gộp ($5.33M) / thuần ($5.07M), đo lường SLA giao hàng (4.01 ngày) và tỷ lệ hoàn đơn (5.02%).
-> - Triển khai **Cohort Retention**, **RFM Segmentation** và **Cross-Category Affinity** thuần SQL, phát hiện nhóm Champions (20.7% khách) tạo 47.4% doanh thu và định lượng cơ hội tăng thêm **+$170.5K/năm** từ chiến dịch Win-Back (+$118K) và giảm 20% hoàn đơn (+$52.4K).
-> - Đóng gói **Interactive Web Dashboard 5 tab** (ECharts) cùng bộ **Power BI Star Schema + 25 công thức DAX** phục vụ báo cáo quản trị.
