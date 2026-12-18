@@ -444,7 +444,7 @@
         grid: { left: 82, right: 20, top: 18, bottom: 55 },
         xAxis: { type: 'category', data: months.map(m => 'M+' + m), axisLabel: { color: textColor } },
         yAxis: { type: 'category', data: cohorts, inverse: true, axisLabel: { color: '#e2e8f0' } },
-        visualMap: { min: 0, max: 35, calculable: false, orient: 'horizontal', left: 'center', bottom: 4, inRange: { color: ['#131c2e', '#1e3a8a', '#2563eb', '#38bdf8', '#10b981'] }, textStyle: { color: textColor } },
+        visualMap: { dimension: 2, min: 0, max: 35, calculable: false, orient: 'horizontal', left: 'center', bottom: 4, inRange: { color: ['#131c2e', '#1e3a8a', '#2563eb', '#38bdf8', '#10b981'] }, textStyle: { color: textColor } },
         series: [{ type: 'heatmap', data, label: { show: true, formatter: p => p.data[2].toFixed(0) + '%', fontSize: 11, color: '#fff' }, itemStyle: { borderColor: '#0b0f19', borderWidth: 2, borderRadius: 4 } }]
       });
 
